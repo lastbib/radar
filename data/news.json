@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:00:00+07:00",
+ "updated": "2026-11-30T07:00:00+07:00",
  "items": [
   {
    "date": "2026-10-15",
@@ -1414,6 +1414,125 @@
    "raceId": "arugam-bay-half-marathon-2027",
    "text": "New: Arugam Bay Half Marathon (15 Aug) - flat beach course in Sri Lanka's surf capital.",
    "text_de": "Neu: Arugam Bay Half Marathon (15. August) - flache Strandstrecke in Sri Lankas Surf-Hauptstadt."
+  },
+  {
+   "date": "2026-11-30",
+   "type": "closing",
+   "raceId": "brunei-international-half-marathon-2026",
+   "text": "Registration for the BMW Brunei International Half Marathon (6 Dec 2026) closes today, 30 November.",
+   "text_de": "Die Anmeldung zum BMW Brunei International Half Marathon (6. Dez. 2026) endet heute, am 30. November."
+  },
+  {
+   "date": "2026-11-30",
+   "type": "price",
+   "raceId": "singlife-cagayan-de-oro-marathon-2026",
+   "text": "Late entry fees now apply for the Singlife Cagayan de Oro Marathon (13 Dec 2026): PHP 3,535 for the 42K, through race day.",
+   "text_de": "Für den Singlife Cagayan de Oro Marathon (13. Dez. 2026) gelten ab sofort die Spätmelde-Gebühren: PHP 3.535 für die 42 km, bis zum Renntag."
+  },
+  {
+   "date": "2026-11-30",
+   "type": "closing",
+   "raceId": "ho-chi-minh-city-marathon-2027",
+   "text": "Registration for the Eximbank HCMC Marathon (17 Jan 2027) via World's Marathons closes today, 30 November 2026.",
+   "text_de": "Die Anmeldung zum Eximbank HCMC Marathon (17. Jan. 2027) über World's Marathons endet heute, am 30. November 2026."
+  },
+  {
+   "date": "2026-11-30",
+   "type": "closing",
+   "raceId": "amazing-chiang-rai-marathon-2027",
+   "text": "Registration for the Amazing Chiang Rai Marathon (31 Jan 2027) via World's Marathons closes today, 30 November 2026.",
+   "text_de": "Die Anmeldung zum Amazing Chiang Rai Marathon (31. Jan. 2027) über World's Marathons endet heute, am 30. November 2026."
+  },
+  {
+   "date": "2026-11-30",
+   "type": "price",
+   "raceId": "amazing-phrae-marathon-2027",
+   "text": "The early-bird price for the Amazing Phrae Marathon (30 May 2027) ends today, 30 November 2026; World's Marathons prices rise from €31 to €33 for the marathon.",
+   "text_de": "Der Frühbucherpreis für den Amazing Phrae Marathon (30. Mai 2027) endet heute, am 30. November 2026; bei World's Marathons steigt der Marathonpreis von 31 € auf 33 €."
+  },
+  {
+   "date": "2026-11-30",
+   "type": "closing",
+   "raceId": "pantai-malindo-half-marathon-2027",
+   "text": "Registration for the Pantai Malindo Half Marathon (Penang, 31 Jan 2027) closes on 15 Dec 2026, and only 1,000 places are available.",
+   "text_de": "Die Anmeldung zum Pantai Malindo Half Marathon (Penang, 31. Jan. 2027) endet am 15. Dez. 2026; es gibt nur 1.000 Startplätze."
+  },
+  {
+   "date": "2026-11-30",
+   "type": "price",
+   "raceId": "vang-vieng-half-marathon-2027",
+   "text": "Vangvieng Half Marathon (21 Feb 2027): discounted World's Marathons prices end today, 30 Nov 2026; regular prices are €27/€19/€15 from tomorrow.",
+   "text_de": "Vangvieng Half Marathon (21. Feb. 2027): Die ermäßigten Preise bei World's Marathons enden heute, am 30. Nov. 2026; ab morgen gelten die regulären Preise von 27/19/15 €."
+  },
+  {
+   "date": "2026-11-30",
+   "type": "price",
+   "raceId": "2xu-singapore-compression-run-2027",
+   "text": "2XU Singapore Compression Run (21 Mar 2027): early-bird prices end today, 30 Nov 2026; from 1 Dec the half marathon costs S$145, 10K S$115 and 5K S$105.",
+   "text_de": "2XU Singapore Compression Run (21. März 2027): Die Frühbucherpreise enden heute, am 30. Nov. 2026; ab 1. Dez. kostet der Halbmarathon 145 S$, 10 km 115 S$ und 5 km 105 S$."
+  },
+  {
+   "date": "2026-11-30",
+   "type": "price",
+   "raceId": "rama-8-half-marathon-2027",
+   "text": "Rama 8 Half Marathon (16 May 2027): discounted World's Marathons prices end today, 30 Nov 2026; regular prices are €26/€19/€16 from tomorrow.",
+   "text_de": "Rama 8 Half Marathon (16. Mai 2027): Die ermäßigten Preise bei World's Marathons enden heute, am 30. Nov. 2026; ab morgen gelten die regulären Preise von 26/19/16 €."
+  },
+  {
+   "date": "2026-11-30",
+   "type": "price",
+   "raceId": "vnexpress-marathon-hai-phong-2026",
+   "text": "VnExpress Marathon Hai Phong (27 Dec 2026): regular prices end on 2 Dec, after which late-tier fees of up to ₫1,600,000 for the marathon apply until registration closes on 16 Dec.",
+   "text_de": "VnExpress Marathon Hai Phong (27. Dez. 2026): Die regulären Preise gelten nur noch bis 2. Dez., danach gelten bis zum Anmeldeschluss am 16. Dez. Spätanmeldepreise von bis zu ₫1.600.000 für den Marathon."
+  },
+  {
+   "date": "2026-11-30",
+   "type": "new",
+   "raceId": "tien-phong-marathon-2027",
+   "text": "New: Tien Phong Marathon (21 Mar) - Vietnam's oldest race, running since 1958, heads to Bac Ninh as the national championship.",
+   "text_de": "Neu: Tien Phong Marathon (21. März) - Vietnams ältestes Rennen seit 1958 kommt als nationale Meisterschaft nach Bac Ninh."
+  },
+  {
+   "date": "2026-11-30",
+   "type": "new",
+   "raceId": "hai-phong-legacy-marathon-2027",
+   "text": "New: Hai Phong Legacy Marathon (16 May) - 11,000 runners and a 02:30 marathon start in Vietnam's port city, from ₫259,000.",
+   "text_de": "Neu: Hai Phong Legacy Marathon (16. Mai) - 11.000 Läufer und Marathonstart um 2:30 Uhr in Vietnams Hafenstadt, ab ₫259.000."
+  },
+  {
+   "date": "2026-11-30",
+   "type": "new",
+   "raceId": "tra-co-half-marathon-2026",
+   "text": "New: Trà Cổ Half Marathon (19 Dec) - a beach half at Vietnam's north-eastern frontier, entries close 12 Dec.",
+   "text_de": "Neu: Trà Cổ Half Marathon (19. Dez.) - Strand-Halbmarathon an Vietnams nordöstlicher Grenze, Anmeldeschluss 12. Dez."
+  },
+  {
+   "date": "2026-11-30",
+   "type": "new",
+   "raceId": "terengganu-marathon-2027",
+   "text": "New: Terengganu Marathon (30 Apr) - a night marathon on Malaysia's east coast, entries from RM59.",
+   "text_de": "Neu: Terengganu Marathon (30. Apr.) - Nachtmarathon an Malaysias Ostküste, Startplätze ab RM59."
+  },
+  {
+   "date": "2026-11-30",
+   "type": "new",
+   "raceId": "khao-kho-run-through-mist-marathon-2027",
+   "text": "New: Khao Kho Run Through Mist Marathon (8 Aug) - run through the clouds of Phetchabun's highlands, marathon for ฿990.",
+   "text_de": "Neu: Khao Kho Run Through Mist Marathon (8. Aug.) - durch die Wolken im Hochland von Phetchabun, Marathon für ฿990."
+  },
+  {
+   "date": "2026-11-30",
+   "type": "results",
+   "raceId": "amazing-thailand-marathon-bangkok-2026",
+   "text": "Results: Ethiopians swept the men's podium at the Amazing Thailand Marathon Bangkok (29 Nov 2026), led by Kure Ebisa Takele in 2:17:27.",
+   "text_de": "Ergebnisse: Beim Amazing Thailand Marathon Bangkok (29. Nov. 2026) belegten Äthiopier alle drei Podestplätze der Männer, angeführt von Kure Ebisa Takele in 2:17:27."
+  },
+  {
+   "date": "2026-11-30",
+   "type": "results",
+   "raceId": "vnexpress-hanoi-midnight-2026",
+   "text": "Results: Phạm Đức Thọ won the 42K at VnExpress Marathon Hanoi Midnight (29 Nov 2026) in 2:28:39; Huỳnh Anh Khôi (1:12:09) and Đoàn Thu Hằng (1:23:54) won the 21K.",
+   "text_de": "Ergebnisse: Phạm Đức Thọ gewann die 42 km beim VnExpress Marathon Hanoi Midnight (29. Nov. 2026) in 2:28:39; über 21 km siegten Huỳnh Anh Khôi (1:12:09) und Đoàn Thu Hằng (1:23:54)."
   }
  ]
 }
