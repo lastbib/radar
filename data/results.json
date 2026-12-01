@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:00:00+07:00",
+ "updated": "2026-12-01T07:00:00+07:00",
  "note": "Past winners per race. Keyed by race id prefix (without year). Places listed as published by organisers or press; fill up to top 10 per gender when official results are readable.",
  "results": {
   "hcmc-marathon": {
@@ -6047,6 +6047,32 @@
        "n": "小野寺美麗",
        "c": "Japan",
        "t": "1:00:43"
+      }
+     ]
+    }
+   }
+  },
+  "tamba-sasayama-abc-marathon": {
+   "edition": "2026",
+   "date": "2026-03-01",
+   "source": "https://zutto-sports.com/sasayama-abc-marathon-result",
+   "fullResults": "",
+   "distances": {
+    "42K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "山田 祐生",
+       "c": "",
+       "t": "2:21:36"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "横田 歩",
+       "c": "",
+       "t": "2:45:35"
       }
      ]
     }

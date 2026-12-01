@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:00:00+07:00",
+ "updated": "2026-12-01T07:00:00+07:00",
  "items": [
   {
    "date": "2026-10-15",
@@ -1533,6 +1533,62 @@
    "raceId": "vnexpress-hanoi-midnight-2026",
    "text": "Results: Phạm Đức Thọ won the 42K at VnExpress Marathon Hanoi Midnight (29 Nov 2026) in 2:28:39; Huỳnh Anh Khôi (1:12:09) and Đoàn Thu Hằng (1:23:54) won the 21K.",
    "text_de": "Ergebnisse: Phạm Đức Thọ gewann die 42 km beim VnExpress Marathon Hanoi Midnight (29. Nov. 2026) in 2:28:39; über 21 km siegten Huỳnh Anh Khôi (1:12:09) und Đoàn Thu Hằng (1:23:54)."
+  },
+  {
+   "date": "2026-12-01",
+   "type": "closing",
+   "raceId": "tra-co-half-marathon-2026",
+   "text": "The Culture Day price for the Trà Cổ Half Marathon (19 Dec 2026) ends on 3 Dec; late prices apply from 4 Dec until registration closes on 12 Dec.",
+   "text_de": "Der Culture-Day-Preis für den Trà Cổ Half Marathon (19.12.2026) gilt nur noch bis 3. Dezember; ab 4. Dezember gelten Spätmeldepreise bis zum Anmeldeschluss am 12. Dezember."
+  },
+  {
+   "date": "2026-12-01",
+   "type": "opened",
+   "raceId": "chiang-mai-marathon-2026",
+   "text": "Charity-tier registration for foreign runners at the Muang Thai Chiang Mai Marathon (20 Dec 2026) opened on 1 Dec, from ฿1,000 (10K) to ฿2,500 (marathon).",
+   "text_de": "Die Charity-Anmeldung für ausländische Läufer beim Muang Thai Chiang Mai Marathon (20.12.2026) ist seit 1. Dezember geöffnet, von ฿1.000 (10 km) bis ฿2.500 (Marathon)."
+  },
+  {
+   "date": "2026-12-01",
+   "type": "price",
+   "raceId": "armynavy-run-2027",
+   "text": "ArmyNavy Run (7 Feb 2027, Makati): the half marathon entry on World's Marathons rose from €31 to €32.",
+   "text_de": "ArmyNavy Run (7. Feb. 2027, Makati): Der Startplatz für den Halbmarathon kostet bei World's Marathons jetzt 32 € statt 31 €."
+  },
+  {
+   "date": "2026-12-01",
+   "type": "opened",
+   "raceId": "tien-phong-marathon-2027",
+   "text": "Registration for the Tien Phong Marathon 2027 in Bac Ninh (21 Mar 2027) opened on 29 Nov 2026, with early-bird prices until 15 Jan.",
+   "text_de": "Die Anmeldung für den Tien Phong Marathon 2027 in Bac Ninh (21. März 2027) ist seit dem 29. November 2026 geöffnet, Frühbucherpreise gelten bis 15. Januar."
+  },
+  {
+   "date": "2026-12-01",
+   "type": "opened",
+   "raceId": "kasumigaura-marathon-2027",
+   "text": "Kasumigaura Marathon (18 Apr 2027): entries opened on 1 Dec 2026 on a first-come, first-served basis; the full marathon costs ¥12,000.",
+   "text_de": "Kasumigaura-Marathon (18. Apr. 2027): Die Anmeldung ist seit dem 1. Dez. 2026 geöffnet, nach dem Prinzip „Wer zuerst kommt“; der Marathon kostet 12.000 ¥."
+  },
+  {
+   "date": "2026-12-01",
+   "type": "closing",
+   "raceId": "borneo-international-marathon-2027",
+   "text": "Alliance Bank Borneo International Marathon (9 May 2027): early-bird prices (from RM100) end on 14 Dec 2026, and the Normal tier starts on 15 Dec.",
+   "text_de": "Alliance Bank Borneo International Marathon (9. Mai 2027): Die Frühbucherpreise (ab 100 RM) enden am 14. Dez. 2026, ab 15. Dez. gilt der Normaltarif."
+  },
+  {
+   "date": "2026-12-01",
+   "type": "new",
+   "raceId": "tottori-marathon-2027",
+   "text": "New: Tottori Marathon (14 Mar) - start at the sand dunes, first-come entry closes 11 Dec.",
+   "text_de": "Neu: Tottori-Marathon (14. März) - Start an den Sanddünen, Anmeldung nach Eingang bis 11. Dez."
+  },
+  {
+   "date": "2026-12-01",
+   "type": "new",
+   "raceId": "mana-hyderabad-half-marathon-2027",
+   "text": "New: Mana Hyderabad Half Marathon (7 Mar) - Women's Day run at Gachibowli, entries from ₹699.",
+   "text_de": "Neu: Mana Hyderabad Half Marathon (7. März) - Frauentagslauf in Gachibowli, Startplätze ab 699 ₹."
   }
  ]
 }
