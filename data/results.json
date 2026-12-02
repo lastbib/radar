@@ -6077,6 +6077,159 @@
      ]
     }
    }
+  },
+  "tien-phong-marathon": {
+   "edition": "2026 (67th National Marathon Championship)",
+   "date": "2026-03-29",
+   "source": "https://tuoitre.vn/hoang-nguyen-thanh-pham-thi-hong-le-vo-dich-42-195km-giai-marathon-quoc-gia-2026-20260329102512663.htm",
+   "fullResults": "",
+   "distances": {
+    "42K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Hoàng Nguyên Thanh",
+       "c": "Vietnam",
+       "t": "2:22:19"
+      },
+      {
+       "p": 2,
+       "n": "Phạm Ngọc Phan",
+       "c": "Vietnam",
+       "t": "2:24:17"
+      },
+      {
+       "p": 3,
+       "n": "Nguyễn Văn Lai",
+       "c": "Vietnam",
+       "t": "2:25:30"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Phạm Thị Hồng Lệ",
+       "c": "Vietnam",
+       "t": "2:42:06"
+      },
+      {
+       "p": 2,
+       "n": "Hoàng Thị Ngọc Hoa",
+       "c": "Vietnam",
+       "t": "2:44:13"
+      },
+      {
+       "p": 3,
+       "n": "Phạm Huỳnh Yến Thư",
+       "c": "Vietnam",
+       "t": "2:51:06"
+      }
+     ]
+    },
+    "21K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Dương Minh Hùng",
+       "c": "Vietnam",
+       "t": "1:10:03"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Lê Thị Lam",
+       "c": "Vietnam",
+       "t": "1:21:18"
+      }
+     ]
+    },
+    "10K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Lương Đức Phước",
+       "c": "Vietnam",
+       "t": "31:55"
+      }
+     ],
+     "women": []
+    }
+   }
+  },
+  "ayala-philippine-marathon": {
+   "edition": "2026",
+   "date": "2026-02-22",
+   "source": "https://www.gmanetwork.com/news/sports/othersports/977666/international-runners-dominate-ayala-philippine-marathon/story",
+   "fullResults": "",
+   "distances": {
+    "42K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Anderson Saitoti",
+       "c": "Kenya",
+       "t": "2:19:22"
+      },
+      {
+       "p": 2,
+       "n": "Abdi Asefa Kabede",
+       "c": "Ethiopia",
+       "t": "2:20:22"
+      },
+      {
+       "p": 3,
+       "n": "Edsel Moral",
+       "c": "Philippines",
+       "t": "2:25:42"
+      },
+      {
+       "p": 4,
+       "n": "Eduard Flores",
+       "c": "Philippines",
+       "t": "2:28:46"
+      },
+      {
+       "p": 5,
+       "n": "Eric Chepsiror",
+       "c": "Kenya",
+       "t": "2:29:11"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Beshadu Bekele Bedane",
+       "c": "Ethiopia",
+       "t": "2:44:52"
+      },
+      {
+       "p": 2,
+       "n": "Truphena Chepchichir",
+       "c": "Kenya",
+       "t": "2:47:30"
+      },
+      {
+       "p": 3,
+       "n": "Sifen Kidane Melka",
+       "c": "Ethiopia",
+       "t": "2:52:53"
+      },
+      {
+       "p": 4,
+       "n": "Pamela Chepkoech",
+       "c": "Kenya",
+       "t": "2:58:01"
+      },
+      {
+       "p": 5,
+       "n": "Eloisa Cusi",
+       "c": "Philippines",
+       "t": "3:00:52"
+      }
+     ]
+    }
+   }
   }
  }
 }

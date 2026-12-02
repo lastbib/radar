@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:00:00+07:00",
+ "updated": "2026-12-02T07:00:00+07:00",
  "items": [
   {
    "date": "2026-10-15",
@@ -1589,6 +1589,48 @@
    "raceId": "mana-hyderabad-half-marathon-2027",
    "text": "New: Mana Hyderabad Half Marathon (7 Mar) - Women's Day run at Gachibowli, entries from ₹699.",
    "text_de": "Neu: Mana Hyderabad Half Marathon (7. März) - Frauentagslauf in Gachibowli, Startplätze ab 699 ₹."
+  },
+  {
+   "date": "2026-12-02",
+   "type": "price",
+   "raceId": "vang-vieng-half-marathon-2027",
+   "text": "Vangvieng Half Marathon (21 Feb 2027): the discount has ended and entry now costs €28 for the half, €19 for the 10K and €16 for the 5K.",
+   "text_de": "Vangvieng Half Marathon (21. Feb. 2027): Der Rabatt ist ausgelaufen, die Startgebühr beträgt jetzt 28 € für den Halbmarathon, 19 € für 10 km und 16 € für 5 km."
+  },
+  {
+   "date": "2026-12-02",
+   "type": "closing",
+   "raceId": "tottori-marathon-2027",
+   "text": "Tottori Marathon (14 Mar 2027): first-come entry via RUNNET closes 11 Dec 2026, or earlier if the 4,200 places fill.",
+   "text_de": "Tottori-Marathon (14. März 2027): Die Anmeldung über RUNNET nach dem Prinzip „Wer zuerst kommt“ endet am 11. Dezember 2026 – oder früher, wenn die 4.200 Plätze vergeben sind."
+  },
+  {
+   "date": "2026-12-02",
+   "type": "new",
+   "raceId": "ladakh-marathon-2027",
+   "text": "New: Ladakh Marathon 2027 (2027-09-12) - the 'world's highest marathon' in Leh adds a 180 km Siachen Ultra; registration opening soon.",
+   "text_de": "Neu: Ladakh-Marathon 2027 (12.09.2027) – der „höchste Marathon der Welt“ in Leh ergänzt einen 180-km-Siachen-Ultra; Anmeldung startet bald."
+  },
+  {
+   "date": "2026-12-02",
+   "type": "new",
+   "raceId": "kuching-marathon-2027",
+   "text": "New: Kuching Marathon 2027 (2027-10-17) - AIMS-listed Borneo race returns after the 2026 edition was cancelled by haze; registration opening soon.",
+   "text_de": "Neu: Kuching-Marathon 2027 (17.10.2027) – das AIMS-gelistete Rennen auf Borneo kehrt nach der smogbedingten Absage 2026 zurück; Anmeldung startet bald."
+  },
+  {
+   "date": "2026-12-02",
+   "type": "new",
+   "raceId": "jakarta-running-festival-2027",
+   "text": "New: Jakarta Running Festival 2027 (2027-10-24) - four-day festival at Gelora Bung Karno whose half marathon held a World Athletics Gold Label in 2026; registration opening soon.",
+   "text_de": "Neu: Jakarta Running Festival 2027 (24.10.2027) – viertägiges Festival am Gelora Bung Karno, dessen Halbmarathon 2026 ein World Athletics Gold Label trug; Anmeldung startet bald."
+  },
+  {
+   "date": "2026-12-02",
+   "type": "new",
+   "raceId": "lactacyd-womens-run-ph-davao-2027",
+   "text": "New: Lactacyd Women's Run PH Davao 2027 (2027-01-17) - women-only 5K, 10K and 16K at SM Lanang; registration open until 10 January.",
+   "text_de": "Neu: Lactacyd Women's Run PH Davao 2027 (17.01.2027) – reiner Frauenlauf über 5, 10 und 16 km an der SM Lanang; Anmeldung offen bis 10. Januar."
   }
  ]
 }
