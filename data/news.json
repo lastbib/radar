@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:00:00+07:00",
+ "updated": "2026-12-03T07:00:00+07:00",
  "items": [
   {
    "date": "2026-10-15",
@@ -1631,6 +1631,62 @@
    "raceId": "lactacyd-womens-run-ph-davao-2027",
    "text": "New: Lactacyd Women's Run PH Davao 2027 (2027-01-17) - women-only 5K, 10K and 16K at SM Lanang; registration open until 10 January.",
    "text_de": "Neu: Lactacyd Women's Run PH Davao 2027 (17.01.2027) – reiner Frauenlauf über 5, 10 und 16 km an der SM Lanang; Anmeldung offen bis 10. Januar."
+  },
+  {
+   "date": "2026-12-03",
+   "type": "closing",
+   "raceId": "promise-run-the-dam-khun-dan-2027",
+   "text": "Promise Run The Dam - Khun Dan Half Marathon (31 Jan 2027): regular prices end on 10 Dec, and registration closes on 16 Dec 2026.",
+   "text_de": "Promise Run The Dam - Khun Dan Halbmarathon (31. Jan. 2027): Die regulären Preise gelten nur noch bis 10. Dez., die Anmeldung schließt am 16. Dez. 2026."
+  },
+  {
+   "date": "2026-12-03",
+   "type": "price",
+   "raceId": "amazing-phrae-marathon-2027",
+   "text": "Amazing Phrae Marathon (30 May 2027): the early bird has ended, and World's Marathons now charges €34 for the marathon, €25 for the half and €17 for the 10K and 5K.",
+   "text_de": "Amazing Phrae Marathon (30. Mai 2027): Der Frühbucherpreis ist vorbei, bei World's Marathons kostet der Marathon jetzt 34 €, der Halbmarathon 25 € und 10 km sowie 5 km je 17 €."
+  },
+  {
+   "date": "2026-12-03",
+   "type": "closing",
+   "raceId": "vnexpress-marathon-hai-phong-2026",
+   "text": "Registration for VnExpress Marathon Hai Phong (27 Dec 2026) closes on 16 Dec, and late-tier fees now apply, from ₫850,000 for the 5K to ₫1,600,000 for the marathon.",
+   "text_de": "Die Anmeldung zum VnExpress Marathon Hai Phong (27. Dez. 2026) schließt am 16. Dezember; es gelten jetzt die Spätmeldegebühren von 850.000 ₫ für 5 km bis 1.600.000 ₫ für den Marathon."
+  },
+  {
+   "date": "2026-12-03",
+   "type": "closing",
+   "raceId": "hai-phong-legacy-marathon-2027",
+   "text": "Super early-bird prices for the Hai Phong Legacy Marathon (16 May 2027) end on 10 Dec: ₫399,000 for the marathon or half and ₫259,000 for 10K or 5K, rising to ₫459,000 for the long distances.",
+   "text_de": "Die Super-Frühbucherpreise für den Hai Phong Legacy Marathon (16. Mai 2027) enden am 10. Dezember: 399.000 ₫ für Marathon oder Halbmarathon und 259.000 ₫ für 10 oder 5 km, danach steigen die langen Distanzen auf 459.000 ₫."
+  },
+  {
+   "date": "2026-12-03",
+   "type": "new",
+   "raceId": "i-run-goa-marathon-2027",
+   "text": "New: I-Run Goa Marathon 2027 (10 Jan) - seafront charity half marathon from Goa University past Dona Paula and Miramar; entries open.",
+   "text_de": "Neu: I-Run Goa Marathon 2027 (10. Jan.) – Benefiz-Halbmarathon von der Goa University an der Küste entlang über Dona Paula und Miramar; Anmeldung offen."
+  },
+  {
+   "date": "2026-12-03",
+   "type": "new",
+   "raceId": "empire-heritage-walk-run-2027",
+   "text": "New: Empire Heritage Walk | Run 2027 (17 Jan) - timed half marathon, 10K and 5K in Bengaluru's Cubbon Park, launch prices from ₹599 for the first 1,000.",
+   "text_de": "Neu: Empire Heritage Walk | Run 2027 (17. Jan.) – Halbmarathon, 10 km und 5 km mit Zeitnahme im Cubbon Park in Bengaluru, Startpreise ab ₹599 für die ersten 1.000."
+  },
+  {
+   "date": "2026-12-03",
+   "type": "new",
+   "raceId": "times-internet-delhi-half-marathon-2027",
+   "text": "New: Times Internet Delhi Half Marathon 2027 (28 Mar) - pre-dawn 21.1K, 10K and 5K in Delhi, tickets from ₹1,799.",
+   "text_de": "Neu: Times Internet Delhi Half Marathon 2027 (28. März) – 21,1 km, 10 km und 5 km vor Sonnenaufgang in Delhi, Tickets ab ₹1.799."
+  },
+  {
+   "date": "2026-12-03",
+   "type": "new",
+   "raceId": "give-green-cbd-bangkok-marathon-2027",
+   "text": "New: GIVE GREEN CBD Bangkok Marathon 2027 (31 Jan) - first certified full marathon through Bangkok's business district and along the Chao Phraya; fees not yet announced.",
+   "text_de": "Neu: GIVE GREEN CBD Bangkok Marathon 2027 (31. Jan.) – erster vermessener Marathon durch Bangkoks Geschäftsviertel und am Chao Phraya entlang; Startgebühren noch nicht bekannt."
   }
  ]
 }
