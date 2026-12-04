@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:00:00+07:00",
+ "updated": "2026-12-04T07:00:00+07:00",
  "items": [
   {
    "date": "2026-10-15",
@@ -1687,6 +1687,41 @@
    "raceId": "give-green-cbd-bangkok-marathon-2027",
    "text": "New: GIVE GREEN CBD Bangkok Marathon 2027 (31 Jan) - first certified full marathon through Bangkok's business district and along the Chao Phraya; fees not yet announced.",
    "text_de": "Neu: GIVE GREEN CBD Bangkok Marathon 2027 (31. Jan.) – erster vermessener Marathon durch Bangkoks Geschäftsviertel und am Chao Phraya entlang; Startgebühren noch nicht bekannt."
+  },
+  {
+   "date": "2026-12-04",
+   "type": "price",
+   "raceId": "ayala-philippine-marathon-2027",
+   "text": "Ayala Philippine Marathon (4 Apr 2027): early-bird pricing has ended and regular fees now apply until 21 Mar - ₱3,000 for the marathon, ₱2,600 for the half, ₱1,800 for 10K and ₱1,600 for 5K.",
+   "text_de": "Ayala Philippine Marathon (4. April 2027): Die Frühbucherpreise sind vorbei, bis 21. März gelten die regulären Gebühren - 3.000 ₱ für den Marathon, 2.600 ₱ für den Halbmarathon, 1.800 ₱ für 10 km und 1.600 ₱ für 5 km."
+  },
+  {
+   "date": "2026-12-04",
+   "type": "new",
+   "raceId": "singapore-half-marathon-2027",
+   "text": "New: Singapore Half Marathon 2027 (21 Feb) - JomRun's Marina Barrage half returns after the 2026 haze cancellation, super early bird from S$98.88.",
+   "text_de": "Neu: Singapore Half Marathon 2027 (21. Feb.) - JomRuns Halbmarathon an der Marina Barrage kehrt nach der Smog-Absage 2026 zurück, Super-Early-Bird ab 98,88 S$."
+  },
+  {
+   "date": "2026-12-04",
+   "type": "new",
+   "raceId": "munnar-marathon-2027",
+   "text": "New: Munnar Marathon 2027 (28 Feb) - hilly marathon and half through Kerala's tea country, entry from about EUR 10.",
+   "text_de": "Neu: Munnar Marathon 2027 (28. Feb.) - hügeliger Marathon und Halbmarathon durch Keralas Teeplantagen, Startgeld ab etwa 10 EUR."
+  },
+  {
+   "date": "2026-12-04",
+   "type": "new",
+   "raceId": "muvattupuzha-marathon-2027",
+   "text": "New: DentCare Muvattupuzha Marathon 2027 (7 Feb) - pre-dawn Kerala town race with 42K, 21K and 10K, tickets from Rs 400.",
+   "text_de": "Neu: DentCare Muvattupuzha Marathon 2027 (7. Feb.) - Stadtlauf in Kerala vor Sonnenaufgang mit 42, 21 und 10 km, Tickets ab 400 Rupien."
+  },
+  {
+   "date": "2026-12-04",
+   "type": "new",
+   "raceId": "geumsan-ginseng-wellbeing-marathon-2027",
+   "text": "New: Geumsan Ginseng Wellbeing Marathon 2027 (13 Mar) - half, 10K and 5K in Korea's ginseng capital, entry open at KRW 50,000.",
+   "text_de": "Neu: Geumsan Ginseng Wellbeing Marathon 2027 (13. März) - Halbmarathon, 10 und 5 km in Koreas Ginseng-Hauptstadt, Anmeldung offen für 50.000 Won."
   }
  ]
 }

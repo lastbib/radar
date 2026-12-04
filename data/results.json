@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:00:00+07:00",
+ "updated": "2026-12-04T07:00:00+07:00",
  "note": "Past winners per race. Keyed by race id prefix (without year). Places listed as published by organisers or press; fill up to top 10 per gender when official results are readable.",
  "results": {
   "hcmc-marathon": {
@@ -6226,6 +6226,160 @@
        "n": "Eloisa Cusi",
        "c": "Philippines",
        "t": "3:00:52"
+      }
+     ]
+    }
+   }
+  },
+  "ladakh-marathon": {
+   "edition": "2026 (13th edition)",
+   "date": "2026-09-13",
+   "source": "https://khelnow.com/uncategorized/nikhil-singh-stanzin-dolkar-winners-ladakh-marathon-202609",
+   "fullResults": "",
+   "distances": {
+    "42K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Nikhil Singh",
+       "c": "India",
+       "t": "2:44:36"
+      },
+      {
+       "p": 2,
+       "n": "Vipul Kumar",
+       "c": "India",
+       "t": "2:50:37"
+      },
+      {
+       "p": 3,
+       "n": "Hans Raj",
+       "c": "India",
+       "t": "2:53:03"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Stanzin Dolkar",
+       "c": "India",
+       "t": "3:32:58"
+      },
+      {
+       "p": 2,
+       "n": "Sarswati Rai",
+       "c": "India",
+       "t": "3:33:41"
+      },
+      {
+       "p": 3,
+       "n": "Disket Dolma",
+       "c": "India",
+       "t": "3:37:57"
+      }
+     ]
+    },
+    "21K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Tsetan Namgyal",
+       "c": "India",
+       "t": "1:14:13"
+      },
+      {
+       "p": 2,
+       "n": "Dhola Ram",
+       "c": "India",
+       "t": "1:20:32"
+      },
+      {
+       "p": 3,
+       "n": "Sarfaraz Hussain",
+       "c": "India",
+       "t": "1:23:25"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Gargi Sharma",
+       "c": "India",
+       "t": "1:42:04"
+      },
+      {
+       "p": 2,
+       "n": "Stanzin Yangdol",
+       "c": "India",
+       "t": "1:52:57"
+      },
+      {
+       "p": 3,
+       "n": "Simta Sharma",
+       "c": "India",
+       "t": "1:54:51"
+      }
+     ]
+    }
+   }
+  },
+  "great-wall-marathon": {
+   "edition": "2026",
+   "date": "2026-05-16",
+   "source": "https://mybestruns.com/results/GreatWallMarathon",
+   "fullResults": "",
+   "distances": {
+    "42K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Antonio Jose Ramirez Hernandez",
+       "c": "Mexico",
+       "t": "3:27:06"
+      },
+      {
+       "p": 2,
+       "n": "Daley Van De Sande",
+       "c": "Netherlands",
+       "t": "4:04:53"
+      },
+      {
+       "p": 3,
+       "n": "Vadim Yangirov",
+       "c": "",
+       "t": "4:12:28"
+      },
+      {
+       "p": 4,
+       "n": "Adam Leigh Humphryson",
+       "c": "Australia",
+       "t": "4:14:38"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Stephanie Ruland",
+       "c": "Germany",
+       "t": "4:03:35"
+      },
+      {
+       "p": 2,
+       "n": "Charlotte Anne Casebourne",
+       "c": "United Kingdom",
+       "t": "4:08:44"
+      },
+      {
+       "p": 3,
+       "n": "Sabina Martinez León",
+       "c": "Mexico",
+       "t": "4:44:42"
+      },
+      {
+       "p": 4,
+       "n": "Olivia Johnson",
+       "c": "Australia",
+       "t": "4:54:25"
       }
      ]
     }

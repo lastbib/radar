@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:00:00+07:00",
+ "updated": "2026-12-04T07:00:00+07:00",
  "races": [
   {
    "id": "bangkok-marathon-2027",
@@ -88,7 +88,7 @@
    "facts": "Starts at Tha Phae Gate and runs past the old city moat and Lanna temples, with Doi Suthep as the backdrop. It closes Thailand's marathon series in the cool, misty northern December.",
    "url": "https://www.chiangmaimarathon.com/",
    "source": "https://www.chiangmaimarathon.com",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Tha_Phae_Gate",
     "Wat_Phra_That_Doi_Suthep",
@@ -272,7 +272,7 @@
    "facts": "Phuket's largest sporting event and a Boston qualifier, running past rubber and pineapple plantations, villages and Nai Yang beach. The 5K and 10K are Saturday sunset runs; the marathon and half are Sunday sunrise runs.",
    "url": "https://www.phuketmarathon.com",
    "source": "https://fatmarathoner.com/?p=10223",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Laguna_Phuket",
     "Bang_Tao_Beach",
@@ -316,7 +316,7 @@
    "facts": "The island's main road race, starting at Central Samui in Chaweng and heading out to Laem Chengmon and Bangrak pier. Run by Bangkok Airways as part of its boutique race series.",
    "url": "https://www.bangkokairways.run",
    "source": "https://worldsmarathons.com/marathon/bangkok-airways-samui-half-marathon",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Chaweng_Beach",
     "Ko_Samui"
@@ -353,7 +353,7 @@
    "facts": "A neon-lit night run starting at 7pm from Central Samui along Chaweng Road and South Chaweng Beach. Over 3,000 runners took part in 2026, up more than 30% on the year before.",
    "url": "https://www.runlah.com",
    "source": "https://worldsmarathons.com/marathon/neon-run-samui",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Ko_Samui",
     "Chaweng_Beach"
@@ -925,7 +925,7 @@
    "facts": "A winter race through Rajasthan's Pink City.",
    "url": "https://werun.world/courses/?country=IN",
    "source": "https://www.district.in/events/au-jaipur-marathon-2027-buy-tickets",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Hawa_Mahal",
     "Jaipur"
@@ -1013,7 +1013,7 @@
    "url": "https://jtbsports.jp/en/detail/gd3q7",
    "regUrl": "https://jtbsports.jp/en/detail/gd3q7",
    "source": "https://jtbsports.jp/en/detail/gd3q7",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Katsuren_Castle",
     "Okinawa_City"
@@ -1530,7 +1530,7 @@
    "url": "https://www.nyrr.org/tcsnycmarathon",
    "regUrl": "https://www.nyrr.org/tcsnycmarathon",
    "source": "https://fatmarathoner.com/new-york-city-marathon-2027-entry/",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Verrazzano-Narrows_Bridge",
     "Central_Park"
@@ -1627,7 +1627,7 @@
      "cur": "USD"
     }
    ],
-   "priceNote": "Also a 4K fun run (US$50). First come, first served until sold out; World's Marathons lists 3 Jan 2027 as the registration close (EUR 138 / 78 / 46 there).",
+   "priceNote": "Also a 4K fun run (US$50). First come, first served until sold out; World's Marathons lists 3 Jan 2027 as the registration close (EUR 134 / 76 / 45 there).",
    "status": "open",
    "regOpens": "",
    "regCloses": "2027-01-03",
@@ -1641,7 +1641,7 @@
    "url": "https://www.dubaimarathon.org",
    "regUrl": "https://www.dubaimarathon.org",
    "source": "https://worldsmarathons.com/marathon/dubai-marathon",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Burj_Al_Arab",
     "Dubai"
@@ -1735,7 +1735,7 @@
    "facts_de": "Auf dieser flachen Inselstrecke wurden vier Weltrekorde gelaufen; Jacob Kiplimo lief hier 2022 57:56. Am Renntag ist es morgens angenehm kühl mit 10–15 °C.",
    "url": "https://www.rakhalfmarathon.com",
    "source": "https://fatmarathoner.com/ras-al-khaimah-half-marathon-guide/",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Al_Marjan_Island",
     "Ras_Al_Khaimah"
@@ -2189,7 +2189,7 @@
    "url": "https://ryukyushimpo.jp/sports/entry-5529756.html",
    "regUrl": "https://www.sportsentry.ne.jp/",
    "source": "https://ryukyushimpo.jp/sports/entry-5529756.html",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Tokashiki,_Okinawa",
     "Kerama_Islands"
@@ -2238,7 +2238,7 @@
    "url": "https://vadodaramarathon.com/race_categories",
    "regUrl": "https://racesregistrations.com/event/453",
    "source": "https://worldsmarathons.com/marathon/vadodara-international-half-marathon",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Vadodara",
     "Laxmi_Vilas_Palace,_Vadodara"
@@ -2489,7 +2489,7 @@
      "cur": "EUR"
     }
    ],
-   "priceNote": "Current tier on World's Marathons until 18 Dec 2026; standard €80/€73/€46. World's Marathons does not offer a 5K for this edition.",
+   "priceNote": "Current tier on World's Marathons until 18 Dec 2026; standard €81/€73/€46. World's Marathons does not offer a 5K for this edition.",
    "status": "open",
    "regOpens": "",
    "regCloses": "2027-01-31",
@@ -2499,7 +2499,7 @@
    "url": "https://www.rundanang.com",
    "regUrl": "https://worldsmarathons.com/marathon/da-nang-international-marathon",
    "source": "https://worldsmarathons.com/marathon/da-nang-international-marathon",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Da_Nang",
     "Dragon_Bridge_(Da_Nang)",
@@ -2649,7 +2649,7 @@
    "url": "https://kochimarathon.in",
    "regUrl": "https://www.district.in/events/federal-bank-kochi-marathon-2027-buy-tickets",
    "source": "https://www.district.in/events/federal-bank-kochi-marathon-2027-buy-tickets",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Kochi",
     "Marine_Drive,_Kochi"
@@ -2696,7 +2696,7 @@
    "url": "https://kasumigaura-marathon.jp/english",
    "regUrl": "https://kasumigaura-marathon.jp/english",
    "source": "https://kasumigaura-marathon.jp/english",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Lake_Kasumigaura",
     "Tsuchiura"
@@ -2739,7 +2739,7 @@
    "url": "https://www.everestmarathon.com/",
    "regUrl": "https://everestmarathon.com/registration-payment",
    "source": "https://everestmarathon.com/registration-payment",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Everest_base_camps",
     "Namche_Bazaar",
@@ -2825,8 +2825,8 @@
    "facts_de": "Indiens wichtigster 10-km-Lauf ist ein Straßenrennen mit World-Athletics-Gold-Label, das Elitefelder aus Ostafrika nach Bengaluru lockt. Die Ausgabe 2027 ist für den 25. April angekündigt, Startgebühren und Anmeldezeitraum stehen noch aus.",
    "url": "https://tcsworld10k.procam.in/",
    "regUrl": "https://tcsworld10k.procam.in/",
-   "source": "https://fatmarathoner.com/tcs-world-10k-bangalore-2026/",
-   "checked": "2026-12-03",
+   "source": "https://tcsworld10k.procam.in/race-categories/open-10k/information",
+   "checked": "2026-12-04",
    "wiki": [
     "Bangalore",
     "TCS_World_10K_Bengaluru"
@@ -3021,7 +3021,7 @@
    "url": "https://scenicmarathon.com/event.html?event=PSMH",
    "regUrl": "https://scenicmarathon.com/event.html?event=PSMH",
    "source": "https://worldsmarathons.com/marathon/scenic-half-marathon-pranburi",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Pran_Buri_district",
     "Khao_Sam_Roi_Yot_National_Park"
@@ -3114,7 +3114,7 @@
      "price": ""
     }
    ],
-   "priceNote": "Early-bird fees (live since 11 Sep 2026 on district.in) per fatmarathoner.com; standard tiers not yet announced. District.in now lists tickets from ₹550 onwards (1 Dec 2026), no sold-out notice. No closing date published.",
+   "priceNote": "Early-bird fees (live since 11 Sep 2026 on district.in) per fatmarathoner.com; standard tiers and early-bird end date not yet announced. District.in now shows tickets from ₹708 onwards (4 Dec 2026; was ₹550 on 1 Dec), no sold-out notice. No closing date published.",
    "status": "open",
    "regOpens": "2026-09-11",
    "regCloses": "",
@@ -3124,7 +3124,7 @@
    "url": "https://fatmarathoner.com/guwahati-international-marathon/",
    "regUrl": "https://www.district.in/events/guwahati-international-marathon-buy-tickets",
    "source": "https://www.district.in/events/guwahati-international-marathon-buy-tickets",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Guwahati",
     "Kumar_Bhaskar_Varma_Setu",
@@ -4003,7 +4003,7 @@
    "url": "https://www.regis.run/event/phrae2027",
    "regUrl": "https://www.regis.run/event/phrae2027",
    "source": "https://worldsmarathons.com/marathon/amazing-phrae-marathon",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Phrae",
     "Phrae_province"
@@ -4056,7 +4056,7 @@
     "Bangkok"
    ],
    "cert": [],
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   {
    "id": "huahin-hero-run-mini-marathon-2027",
@@ -4097,7 +4097,7 @@
     "Prachuap_Khiri_Khan_province"
    ],
    "cert": [],
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   {
    "id": "indian-navy-half-marathon-2027",
@@ -4185,7 +4185,7 @@
     "Chandigarh"
    ],
    "cert": [],
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   {
    "id": "uwsm-ftc-run-singapore-2027",
@@ -4216,7 +4216,7 @@
      "cur": "SGD"
     }
    ],
-   "priceNote": "Early-bird prices until 22 Jan 2027, then S$105/S$95/S$85. A 3K costs S$65 (then S$75) and a virtual run S$20. Sales close by distance: 21K 21 May, 10K 16 May, 5K 13 May, 3K 15 May, virtual 22 May. About 3,979 spots remaining.",
+   "priceNote": "Early-bird prices until 22 Jan 2027, then S$105/S$95/S$85. A 3K costs S$65 (then S$75) and a virtual run S$20. Sales close by distance: 21K 21 May, 10K 16 May, 5K 13 May, 3K 15 May, virtual 22 May. About 3,978 spots remaining.",
    "status": "open",
    "regOpens": "2026-10-25",
    "regOpensNote": "",
@@ -4232,7 +4232,7 @@
     "Singapore"
    ],
    "cert": [],
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   {
    "id": "great-wall-marathon-2027",
@@ -4274,7 +4274,7 @@
    "url": "https://great-wall-marathon.com/race",
    "regUrl": "https://great-wall-marathon.com/package/great-wall-marathon-6-day-package",
    "source": "https://great-wall-marathon.com/race",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Great_Wall_of_China",
     "Huangyaguan",
@@ -4310,7 +4310,7 @@
    "url": "https://tambasasayama-abc-marathon.jp/entry/",
    "regUrl": "https://tambasasayama-abc-marathon.jp/entry/",
    "source": "https://rundida.com/ja/marathon/tamba-sasayama/",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Sasayama_Castle",
     "Tamba-Sasayama",
@@ -4356,7 +4356,7 @@
    "url": "https://worldsmarathons.com/marathon/hua-hin-marathon",
    "regUrl": "https://www.runlah.com/en/huahin2027",
    "source": "https://worldsmarathons.com/marathon/hua-hin-marathon",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Hua_Hin",
     "Gulf_of_Thailand"
@@ -4449,7 +4449,7 @@
    "url": "https://cambodia-events.org/events/8",
    "regUrl": "https://worldsmarathons.com/marathon/sihanoukville-international-half-marathon",
    "source": "https://worldsmarathons.com/marathon/sihanoukville-international-half-marathon",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Sihanoukville_(city)",
     "Sihanoukville_province"
@@ -4492,7 +4492,7 @@
    "priceNote": "Foreign-runner early-bird rates (17 Jan - 29 Apr 2027), rising to $75/$65/$50 from 30 Apr; excluding 7% handling fee and VAT. Cambodian rates from $35 (42K). A 3K fun run is also offered.",
    "status": "soon",
    "regOpens": "",
-   "regOpensNote": "Organiser page shows 'Registration link coming soon'; early-bird pricing runs from 17 Jan 2027.",
+   "regOpensNote": "Organiser page shows 'Registration link coming soon'; early-bird pricing runs from 17 Jan 2027. World's Marathons (worldsmarathons.com/marathon/the-angkor-empire-marathon) already lists 2027 prices (42K €55, 21K €46, 10K €32, 3K €14, valid until 28 Feb 2027; closes 23 Jul), but the same page also says tickets cannot be bought there yet.",
    "regCloses": "2027-06-25",
    "relevance": 70,
    "facts": "The only full marathon at Angkor starts in front of Angkor Wat and loops past nearly 40 temples, much of it through the forest of the World Heritage park. Proceeds go to disabled people and poor children in Cambodia, and race packs must be picked up before race day as there is no collection on the morning.",
@@ -4500,7 +4500,7 @@
    "url": "https://cambodia-events.org/events/11",
    "regUrl": "https://cambodia-events.org/events/11",
    "source": "https://cambodia-events.org/events/11",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Angkor_Wat",
     "Angkor",
@@ -4548,7 +4548,7 @@
    "url": "https://cambodia-events.org/events/4",
    "regUrl": "https://worldsmarathons.com/marathon/phnom-penh-half-marathon",
    "source": "https://worldsmarathons.com/marathon/phnom-penh-half-marathon",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Phnom_Penh",
     "Royal_Palace,_Phnom_Penh"
@@ -4591,7 +4591,7 @@
    "url": "https://www.district.in/events/telangana-half-marathon-2k27-jan23-2027-buy-tickets",
    "regUrl": "https://www.district.in/events/telangana-half-marathon-2k27-jan23-2027-buy-tickets",
    "source": "https://www.district.in/events/telangana-half-marathon-2k27-jan23-2027-buy-tickets",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Hyderabad",
     "HITEC_City"
@@ -4747,7 +4747,7 @@
    "url": "https://worldsmarathons.com/marathon/vang-vieng-half-marathon",
    "regUrl": "https://worldsmarathons.com/marathon/vang-vieng-half-marathon",
    "source": "https://worldsmarathons.com/marathon/vang-vieng-half-marathon",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Vang_Vieng",
     "Nam_Song_River"
@@ -4795,7 +4795,7 @@
    "url": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets",
    "regUrl": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets",
    "source": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Bangalore",
     "NICE_Road"
@@ -4838,7 +4838,7 @@
    "url": "https://howei.com/event_details/pantaimalindohalfmarathon2027",
    "regUrl": "https://howei.com/event_details/pantaimalindohalfmarathon2027",
    "source": "https://howei.com/event_details/pantaimalindohalfmarathon2027",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Penang"
    ],
@@ -4884,7 +4884,7 @@
    "url": "https://www.borneomarathon.com",
    "regUrl": "https://borneomarathon.com/register",
    "source": "https://borneomarathon.com/",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Kota_Kinabalu",
     "Sabah"
@@ -4931,7 +4931,7 @@
    "url": "https://bao-ming.com/eb/content/7221",
    "regUrl": "https://bao-ming.com/eb/content/7221",
    "source": "https://www.peoplenews.tw/?p=66380",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Dahu,_Miaoli",
     "Miaoli_County"
@@ -4973,7 +4973,7 @@
      "cur": "USD"
     }
    ],
-   "priceNote": "Prices as listed on Ahotu (3 km run from US$5.50). Part of the fees supports nearby villages.",
+   "priceNote": "Prices as listed on Ahotu (3 km run from US$5.50). World's Marathons lists 42K €22, 21K €17, 10K €11, 5K €8, 3K €5 (plus a €143 3K Cause Run incl. charity donation). Part of the fees supports nearby villages.",
    "status": "open",
    "regOpens": "",
    "regOpensNote": "Ahotu shows 'Register now' with a 'Registration just opened' label; World's Marathons still says tickets cannot be bought there yet and lists options closing 7 Feb 2027.",
@@ -4984,7 +4984,7 @@
    "url": "https://bodhgayamarathon.com/",
    "regUrl": "https://worldsmarathons.com/marathon/bodhgaya-marathon-run-for-global-peace",
    "source": "https://www.ahotu.com/event/bodhgaya-marathon-run-for-global-peace",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Bodh_Gaya",
     "Mahabodhi_Temple"
@@ -5029,7 +5029,7 @@
    "url": "https://jakim.id/",
    "regUrl": "https://jakim.id/",
    "source": "https://www.finishers.com/en/event/jakarta-international-marathon",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Jakarta",
     "National_Monument_(Indonesia)",
@@ -5074,7 +5074,7 @@
    "url": "https://iemuemkolkatamarathon.org/",
    "regUrl": "https://www.district.in/events/iem---uem-kolkata-marathon-2027-buy-tickets",
    "source": "https://www.district.in/events/iem---uem-kolkata-marathon-2027-buy-tickets",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Kolkata",
     "Bidhannagar"
@@ -5133,7 +5133,7 @@
    "url": "https://koratmarathon-web.pages.dev/en/",
    "regUrl": "https://koratmarathon-web.pages.dev/en/",
    "source": "https://koratmarathon-web.pages.dev/en/",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Nakhon_Ratchasima",
     "Thao_Suranari"
@@ -5186,7 +5186,7 @@
    "url": "https://bromomarathon.id",
    "regUrl": "https://worldsmarathons.com/marathon/bromo-marathon/register",
    "source": "https://worldsmarathons.com/marathon/bromo-marathon",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Mount_Bromo",
     "Bromo_Tengger_Semeru_National_Park"
@@ -5364,7 +5364,7 @@
    "url": "https://www.thehansindia.com/news/national/aizawl-international-half-marathon-2027-targets-5000-runners-announces-rs-20-lakh-prize-pool-1139515",
    "regUrl": "",
    "source": "https://newsable.asianetnews.com/india/mizoram-sets-stage-for-third-aizawl-international-half-marathon-2027-articleshow-529xzy6",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Aizawl",
     "Mizoram"
@@ -5383,30 +5383,30 @@
    "distances": [
     {
      "d": "42K",
-     "price": "€37",
-     "amt": 37,
-     "cur": "EUR"
+     "price": "₱3,000",
+     "amt": 3000,
+     "cur": "PHP"
     },
     {
      "d": "21K",
-     "price": "€31",
-     "amt": 31,
-     "cur": "EUR"
+     "price": "₱2,600",
+     "amt": 2600,
+     "cur": "PHP"
     },
     {
      "d": "10K",
-     "price": "€23",
-     "amt": 23,
-     "cur": "EUR"
+     "price": "₱1,800",
+     "amt": 1800,
+     "cur": "PHP"
     },
     {
      "d": "5K",
-     "price": "€20",
-     "amt": 20,
-     "cur": "EUR"
+     "price": "₱1,600",
+     "amt": 1600,
+     "cur": "PHP"
     }
    ],
-   "priceNote": "Discounted prices as listed on World's Marathons (valid until 1 Dec 2026; full prices €50/€43/€31/€29). PHP fees on Race Roster not published on the event page; registration is first come, first served.",
+   "priceNote": "Regular rates on Race Roster 2 Dec 2026 - 21 Mar 2027, plus processing/web fees (early bird ₱2,600/₱2,200/₱1,600/₱1,400 ended 1 Dec). Late rates 22 Mar - 4 Apr: ₱3,500/₱3,000/₱2,200/₱2,000. World's Marathons full prices €50/€43/€31/€29.",
    "status": "open",
    "regOpens": "",
    "regOpensNote": "",
@@ -5416,8 +5416,8 @@
    "facts_de": "Die zweite Ausgabe wird von RunRio mit Ayala als Titelsponsor veranstaltet und startet und endet an den Ayala Triangle Gardens an der Ayala Avenue im Geschäftsviertel von Makati. Sie ist die erste Etappe der Philippine Marathon Majors und führt über einen welligen Stadtkurs mit Verpflegung etwa alle 2 bis 2,5 km.",
    "url": "https://raceroster.com/events/2027/167164/ayala-philippine-marathon-2027",
    "regUrl": "https://raceroster.com/events/2027/167164/ayala-philippine-marathon-2027",
-   "source": "https://worldsmarathons.com/marathon/philippine-marathon-makati",
-   "checked": "2026-12-03",
+   "source": "https://raceroster.com/events/2027/167164/ayala-philippine-marathon-2027/page/faqs",
+   "checked": "2026-12-04",
    "wiki": [
     "Ayala_Avenue",
     "Makati"
@@ -5510,7 +5510,7 @@
    "url": "https://worldsmarathons.com/marathon/armynavy-run",
    "regUrl": "https://worldsmarathons.com/marathon/armynavy-run",
    "source": "https://worldsmarathons.com/marathon/armynavy-run",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Makati",
     "Ayala_Triangle_Gardens",
@@ -5552,7 +5552,7 @@
    "url": "https://www.taipeifreewaymarathon.com/",
    "regUrl": "https://www.sportsnet.org.tw/online_reg.php",
    "source": "https://www.peoplenews.tw/?p=66722",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Taipei",
     "Sun_Yat-sen_Freeway"
@@ -5604,7 +5604,7 @@
    "url": "https://worldsmarathons.com/marathon/kamphaeng-phet-marathon",
    "regUrl": "https://worldsmarathons.com/marathon/kamphaeng-phet-marathon",
    "source": "https://worldsmarathons.com/marathon/kamphaeng-phet-marathon",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Kamphaeng_Phet",
     "Kamphaeng_Phet_Historical_Park"
@@ -5656,7 +5656,7 @@
    "url": "https://worldsmarathons.com/marathon/lahaul-marathon",
    "regUrl": "https://worldsmarathons.com/marathon/lahaul-marathon/register",
    "source": "https://worldsmarathons.com/marathon/lahaul-marathon",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Jispa",
     "Lahaul_and_Spiti_district"
@@ -5702,7 +5702,7 @@
    "url": "https://worldsmarathons.com/marathon/arugambay-half-marathon",
    "regUrl": "https://worldsmarathons.com/marathon/arugambay-half-marathon/register",
    "source": "https://worldsmarathons.com/marathon/arugambay-half-marathon",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Arugam_Bay",
     "Pottuvil"
@@ -5824,24 +5824,24 @@
    "distances": [
     {
      "d": "21K",
-     "price": "₫549,000",
-     "amt": 549000,
+     "price": "₫899,000",
+     "amt": 899000,
      "cur": "VND"
     },
     {
      "d": "10K",
-     "price": "₫449,000",
-     "amt": 449000,
+     "price": "₫699,000",
+     "amt": 699000,
      "cur": "VND"
     },
     {
      "d": "5K",
-     "price": "₫399,000",
-     "amt": 399000,
+     "price": "₫599,000",
+     "amt": 599000,
      "cur": "VND"
     }
    ],
-   "priceNote": "Culture Day prices until 3 Dec; Late phase 4-12 Dec (21K ₫899,000, 10K ₫699,000, 5K ₫599,000).",
+   "priceNote": "Late phase 4–12 Dec (Culture Day prices ₫549,000 / ₫449,000 / ₫399,000 ended 3 Dec). Registration closes 12 Dec.",
    "status": "open",
    "regOpens": "2026-10-25",
    "regCloses": "2026-12-12",
@@ -5947,7 +5947,7 @@
    "url": "https://patrunning.com/en/events/%e0%b9%80%e0%b8%82%e0%b8%b2%e0%b8%84%e0%b9%89%e0%b8%ad%e0%b8%a7%e0%b8%b4%e0%b9%88%e0%b8%87%e0%b8%97%e0%b8%b0%e0%b8%a5%e0%b8%b8%e0%b8%ab%e0%b8%a1%e0%b8%ad%e0%b8%81-%e0%b8%a1%e0%b8%b2%e0%b8%a3-3/",
    "regUrl": "https://www.runlah.com/th/kkrtmm2027",
    "source": "https://www.runlah.com/en/calendar/type/half",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Khao_Kho_district",
     "Phetchabun_province"
@@ -5983,7 +5983,7 @@
    "url": "https://tottori-marathon.jp/",
    "regUrl": "https://tottori-marathon.jp/about/",
    "source": "https://rundida.com/ja/marathon/tottori/",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Tottori_Sand_Dunes",
     "Tottori_Castle",
@@ -6024,7 +6024,7 @@
    "url": "https://www.district.in/events/international-womens-day-run-mana-hyderabad-half-marathon-2027-mar6-2027-buy-tickets",
    "regUrl": "https://www.district.in/events/international-womens-day-run-mana-hyderabad-half-marathon-2027-mar6-2027-buy-tickets",
    "source": "https://www.district.in/events/international-womens-day-run-mana-hyderabad-half-marathon-2027-mar6-2027-buy-tickets",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Hyderabad",
     "Gachibowli"
@@ -6064,7 +6064,7 @@
    "url": "https://ladakhmarathon.com",
    "regUrl": "https://ladakhmarathon.com/races/marathon",
    "source": "https://ladakhmarathon.com/races/marathon",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Leh",
     "Ladakh",
@@ -6109,7 +6109,7 @@
    "url": "https://www.marathonkuching.com",
    "regUrl": "https://www.marathonkuching.com",
    "source": "https://aims-worldrunning.org/races/10127.html",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Kuching",
     "Sarawak"
@@ -6156,7 +6156,7 @@
    "url": "https://jakartarunningfestival.id/",
    "regUrl": "https://jakartarunningfestival.id/",
    "source": "https://jakartarunningfestival.id/",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Gelora_Bung_Karno_Sports_Complex",
     "Jakarta"
@@ -6200,8 +6200,8 @@
    "facts_de": "Das reine Frauenrennen wird von Femme Strides und RunRio als zweite Station der Lactacyd Women's Run PH Serie organisiert und startet und endet um 5 Uhr morgens an der SM Lanang in Davao City. Die Distanzen reichen vom 1-km-Kinderlauf bis zu 16 km, mit Kilometermarkierungen entlang der Strecke und B-Tag-Chipzeitmessung.",
    "url": "https://raceroster.com/events/2027/130746/lactacyd-womens-run-ph-davao",
    "regUrl": "https://raceroster.com/events/2027/130746/lactacyd-womens-run-ph-davao",
-   "source": "https://worldsmarathons.com/marathon/womens-run-ph-davao",
-   "checked": "2026-12-03",
+   "source": "https://raceroster.com/events/2027/130746/lactacyd-womens-run-ph-davao",
+   "checked": "2026-12-04",
    "wiki": [
     "Davao_City"
    ]
@@ -6245,8 +6245,8 @@
    "facts_de": "Der Wohltätigkeitslauf in der 8. Auflage startet und endet am Stadion der Goa University in Taleigao, die Wendepunktstrecke führt über die Küstenstraßen von Dona Paula und Miramar Richtung Panjim. Die I-Help Foundation verwendet den Erlös für die Schulbildung von Kindern in Waisenhäusern in ganz Goa, erwartet werden über 3.000 Läufer.",
    "url": "https://www.district.in/events/irun-goa-marathon-2027-jan9-2027-buy-tickets",
    "regUrl": "https://www.district.in/events/irun-goa-marathon-2027-jan9-2027-buy-tickets",
-   "source": "https://worldsmarathons.com/marathon/i-run-goa-marathon",
-   "checked": "2026-12-03",
+   "source": "https://www.district.in/events/irun-goa-marathon-2027-jan9-2027-buy-tickets",
+   "checked": "2026-12-04",
    "wiki": [
     "Panaji",
     "Dona_Paula",
@@ -6296,7 +6296,7 @@
    "url": "https://www.district.in/events/empire-heritage-walk-run-pedal-2027-jan16-2027-buy-tickets",
    "regUrl": "https://www.district.in/events/empire-heritage-walk-run-pedal-2027-jan16-2027-buy-tickets",
    "source": "https://www.district.in/events/empire-heritage-walk-run-pedal-2027-jan16-2027-buy-tickets",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "Cubbon_Park",
     "Vidhana_Soudha"
@@ -6336,7 +6336,7 @@
    "url": "https://www.district.in/events/times-internet-half-marathon--delhi-buy-tickets",
    "regUrl": "https://www.district.in/events/times-internet-half-marathon--delhi-buy-tickets",
    "source": "https://www.district.in/events/times-internet-half-marathon--delhi-buy-tickets",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "wiki": [
     "India_Gate",
     "New_Delhi"
@@ -6385,6 +6385,185 @@
    "wiki": [
     "Sathon_district",
     "Chao_Phraya_River"
+   ],
+   "cert": []
+  },
+  {
+   "id": "singapore-half-marathon-2027",
+   "name": "Singapore Half Marathon 2027",
+   "city": "Singapore",
+   "country": "Singapore",
+   "lat": 1.2805,
+   "lon": 103.8711,
+   "date": "2027-02-21",
+   "dateTentative": false,
+   "distances": [
+    {
+     "d": "21K",
+     "price": "S$98.88",
+     "amt": 98.88,
+     "cur": "SGD",
+     "qual": "from"
+    },
+    {
+     "d": "10K",
+     "price": "S$88.88",
+     "amt": 88.88,
+     "cur": "SGD",
+     "qual": "from"
+    },
+    {
+     "d": "5K",
+     "price": "S$78.88",
+     "amt": 78.88,
+     "cur": "SGD",
+     "qual": "from"
+    }
+   ],
+   "priceNote": "Super early bird prices on sale; early bird S$108.88/98.88/88.88 and normal S$128.88/118.88/98.88 (21K/10K/5K) follow, tier end dates not published. Only the 21.1K is chip-timed.",
+   "status": "open",
+   "regOpens": "",
+   "regOpensNote": "",
+   "regCloses": "2027-02-20",
+   "relevance": 35,
+   "facts": "Organised by JomRun and unrelated to the December Singapore Marathon, the race starts and finishes at Marina Barrage with a 4am flag-off for the 21.1K, the only timed and ranked distance. The 2026 edition was cancelled because of haze, so this is the event's comeback, and half marathon finishers get a Puma finisher jersey on top of the medal.",
+   "facts_de": "Der von JomRun veranstaltete Lauf hat nichts mit dem Singapur-Marathon im Dezember zu tun; Start und Ziel ist die Marina Barrage, und die 21,1 km starten um 4 Uhr morgens als einzige Distanz mit Zeitmessung und Wertung. Die Ausgabe 2026 fiel wegen Smog aus, daher ist dies das Comeback der Veranstaltung, und Halbmarathon-Finisher erhalten neben der Medaille ein Puma-Finisher-Shirt.",
+   "url": "https://littlebigreddot.com/singapore-half-marathon-2027-jomrun-marina-barrage-21-february-prices/",
+   "regUrl": "https://littlebigreddot.com/singapore-half-marathon-2027-jomrun-marina-barrage-21-february-prices/",
+   "source": "https://littlebigreddot.com/singapore-half-marathon-2027-jomrun-marina-barrage-21-february-prices/",
+   "checked": "2026-12-04",
+   "wiki": [
+    "Marina_Barrage",
+    "Marina_Bay,_Singapore"
+   ],
+   "cert": []
+  },
+  {
+   "id": "munnar-marathon-2027",
+   "name": "Munnar Marathon 2027",
+   "city": "Munnar",
+   "country": "India",
+   "lat": 10.0889,
+   "lon": 77.0595,
+   "date": "2027-02-28",
+   "dateTentative": false,
+   "distances": [
+    {
+     "d": "42K",
+     "price": "€15",
+     "amt": 15,
+     "cur": "EUR"
+    },
+    {
+     "d": "21K",
+     "price": "€10",
+     "amt": 10,
+     "cur": "EUR"
+    }
+   ],
+   "priceNote": "Fees as listed on World's Marathons; veterans (60+) pay €12/€8. Also a 71K ultra on 27 Feb (€22) and a 7K fun run. Full marathon requires two half marathons in the past two years.",
+   "status": "open",
+   "regOpens": "",
+   "regOpensNote": "",
+   "regCloses": "2027-02-26",
+   "relevance": 35,
+   "facts": "This high-altitude race in Kerala's Western Ghats climbs through tea plantations, shola forest and eucalyptus groves, with the marathon topping out at about 1,850 m on the way to a finish on the Munnar-Udumalpet road at Nullatanni. It is a hilly, mixed-surface course run by Kestrel Adventures, and the weekend opens with a 71K ultra the day before.",
+   "facts_de": "Dieser Höhenlauf in den Westghats von Kerala führt durch Teeplantagen, Shola-Wald und Eukalyptushaine, wobei der Marathon auf etwa 1.850 m seinen höchsten Punkt erreicht, bevor er an der Straße Munnar-Udumalpet in Nullatanni endet. Die hügelige Strecke mit gemischtem Untergrund wird von Kestrel Adventures organisiert, und am Vortag eröffnet ein 71-km-Ultralauf das Wochenende.",
+   "url": "https://worldsmarathons.com/marathon/munnar-marathon",
+   "regUrl": "https://worldsmarathons.com/marathon/munnar-marathon",
+   "source": "https://worldsmarathons.com/marathon/munnar-marathon",
+   "checked": "2026-12-04",
+   "wiki": [
+    "Munnar",
+    "Western_Ghats"
+   ],
+   "cert": []
+  },
+  {
+   "id": "muvattupuzha-marathon-2027",
+   "name": "DentCare Muvattupuzha Marathon 2027",
+   "city": "Muvattupuzha",
+   "country": "India",
+   "lat": 9.9894,
+   "lon": 76.579,
+   "date": "2027-02-07",
+   "dateTentative": false,
+   "distances": [
+    {
+     "d": "42K",
+     "price": ""
+    },
+    {
+     "d": "21K",
+     "price": ""
+    },
+    {
+     "d": "10K",
+     "price": ""
+    }
+   ],
+   "priceNote": "Tickets on District listed from ₹400; per-distance fees not shown. Also a 4K fun run.",
+   "status": "open",
+   "regOpens": "",
+   "regOpensNote": "",
+   "regCloses": "",
+   "relevance": 25,
+   "facts": "Organised by the Muvattupuzha Town Club, this Kerala town race starts from the private bus stand with a 3am gun for the full marathon and 3:30am for the half, beating the heat of the day. All categories close at 8:30am, and the field also gets a 10K and a 4K fun run.",
+   "facts_de": "Der vom Muvattupuzha Town Club organisierte Stadtlauf in Kerala startet am privaten Busbahnhof, der Marathon bereits um 3 Uhr und der Halbmarathon um 3:30 Uhr, um der Tageshitze zuvorzukommen. Alle Kategorien schließen um 8:30 Uhr, außerdem gibt es einen 10-km-Lauf und einen 4-km-Fun-Run.",
+   "url": "https://www.district.in/events/dentcare-muvattupuzha-marathon-2027-feb6-2027-buy-tickets",
+   "regUrl": "https://www.district.in/events/dentcare-muvattupuzha-marathon-2027-feb6-2027-buy-tickets",
+   "source": "https://www.district.in/events/dentcare-muvattupuzha-marathon-2027-feb6-2027-buy-tickets",
+   "checked": "2026-12-04",
+   "wiki": [
+    "Muvattupuzha",
+    "Ernakulam_district"
+   ],
+   "cert": []
+  },
+  {
+   "id": "geumsan-ginseng-wellbeing-marathon-2027",
+   "name": "2027 Geumsan Ginseng Wellbeing Marathon",
+   "city": "Geumsan",
+   "country": "South Korea",
+   "lat": 36.1087,
+   "lon": 127.488,
+   "date": "2027-03-13",
+   "dateTentative": false,
+   "distances": [
+    {
+     "d": "21K",
+     "price": "₩50,000",
+     "amt": 50000,
+     "cur": "KRW"
+    },
+    {
+     "d": "10K",
+     "price": "₩50,000",
+     "amt": 50000,
+     "cur": "KRW"
+    },
+    {
+     "d": "5K",
+     "price": "₩40,000",
+     "amt": 40000,
+     "cur": "KRW"
+    }
+   ],
+   "priceNote": "5K is ₩15,000 for Geumsan County residents.",
+   "status": "open",
+   "regOpens": "2026-10-29",
+   "regOpensNote": "",
+   "regCloses": "",
+   "relevance": 25,
+   "facts": "Run by the Korea Nationwide Marathon Association, this Saturday race starts at 9am from the Geumsan Ginseng Expo grounds in South Chungcheong, the county known as the heart of Korean ginseng growing. It offers a half marathon, 10K and 5K, with a cut-price 5K entry for local residents.",
+   "facts_de": "Der vom Nationalen Marathonverband Koreas ausgerichtete Samstagslauf startet um 9 Uhr am Ginseng-Expo-Gelände in Geumsan in Süd-Chungcheong, dem Landkreis, der als Herz des koreanischen Ginseng-Anbaus gilt. Angeboten werden Halbmarathon, 10 km und 5 km, wobei Einheimische für die 5 km einen ermäßigten Preis zahlen.",
+   "url": "https://mara1080.com/event/6397382b-be8d-4aee-b724-68f9fad03f29",
+   "regUrl": "https://mara1080.com/event/6397382b-be8d-4aee-b724-68f9fad03f29",
+   "source": "https://runningwikii.com/entry/geumsan-ginseng-wellbeing-marathon-2027/",
+   "checked": "2026-12-04",
+   "wiki": [
+    "Geumsan_County",
+    "Korean_ginseng"
    ],
    "cert": []
   }
