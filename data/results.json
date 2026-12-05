@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:00:00+07:00",
+ "updated": "2026-12-05T07:00:00+07:00",
  "note": "Past winners per race. Keyed by race id prefix (without year). Places listed as published by organisers or press; fill up to top 10 per gender when official results are readable.",
  "results": {
   "hcmc-marathon": {
@@ -3809,7 +3809,7 @@
   "amazing-thailand-marathon-bangkok": {
    "edition": "2026",
    "date": "2026-11-29",
-   "source": "https://www.siamsport.co.th/other-sports/sports-world/112652/",
+   "source": "https://mybestruns.com/running-news.php?lnk=15689",
    "fullResults": "",
    "distances": {
     "42K": {
@@ -3818,19 +3818,133 @@
        "p": 1,
        "n": "Kure Ebisa Takele",
        "c": "Ethiopia",
-       "t": "2:17:27"
+       "t": "2:17:28"
       },
       {
        "p": 2,
-       "n": "Birhanu Teshome Demise",
+       "n": "Birhanu Teshome Demisie",
        "c": "Ethiopia",
-       "t": "2:19:02"
+       "t": "2:19:04"
       },
       {
        "p": 3,
-       "n": "Habtemariam Tekle Girma",
+       "n": "Habtemariyam Takele Girma",
        "c": "Ethiopia",
-       "t": "2:19:38"
+       "t": "2:19:39"
+      },
+      {
+       "p": 4,
+       "n": "Kindu Tiruneh",
+       "c": "Ethiopia",
+       "t": "2:20:31"
+      },
+      {
+       "p": 5,
+       "n": "Aman Kadi",
+       "c": "Ethiopia",
+       "t": "2:22:43"
+      },
+      {
+       "p": 6,
+       "n": "Damte Wendwesen Tilahun",
+       "c": "Ethiopia",
+       "t": "2:24:05"
+      },
+      {
+       "p": 7,
+       "n": "Bilign Yimer",
+       "c": "Ethiopia",
+       "t": "2:24:23"
+      },
+      {
+       "p": 8,
+       "n": "Muhia Kennedy",
+       "c": "Kenya",
+       "t": "2:25:00"
+      },
+      {
+       "p": 9,
+       "n": "Nattawat Innum",
+       "c": "Thailand",
+       "t": "2:31:05"
+      },
+      {
+       "p": 10,
+       "n": "Thanathip Dichiim",
+       "c": "Thailand",
+       "t": "2:39:33"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Seble Tadese Wondimu",
+       "c": "Ethiopia",
+       "t": "2:43:12"
+      },
+      {
+       "p": 2,
+       "n": "Lydia Naliaka Wamalwa",
+       "c": "Kenya",
+       "t": "2:47:57"
+      },
+      {
+       "p": 3,
+       "n": "Zeyituna Husan Roba",
+       "c": "Ethiopia",
+       "t": "2:53:57"
+      },
+      {
+       "p": 4,
+       "n": "Nguse Yeshimebet Taso",
+       "c": "Ethiopia",
+       "t": "2:56:06"
+      },
+      {
+       "p": 5,
+       "n": "Ornanong Wongsorn",
+       "c": "Thailand",
+       "t": "2:57:58"
+      },
+      {
+       "p": 6,
+       "n": "Saron Molla",
+       "c": "Ethiopia",
+       "t": "2:59:29"
+      },
+      {
+       "p": 7,
+       "n": "Lodkeo Inthakoumman",
+       "c": "Laos",
+       "t": "3:02:56"
+      },
+      {
+       "p": 8,
+       "n": "Alemteshay Adbaru",
+       "c": "Ethiopia",
+       "t": "3:07:28"
+      },
+      {
+       "p": 9,
+       "n": "Monthian Fravi",
+       "c": "Thailand",
+       "t": "3:11:13"
+      }
+     ]
+    },
+    "21K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Collins Kipkosgei",
+       "c": "Kenya",
+       "t": "1:03:25"
+      },
+      {
+       "p": 2,
+       "n": "Abel Chebet",
+       "c": "Uganda",
+       "t": "1:03:25"
       }
      ]
     }
@@ -6380,6 +6494,292 @@
        "n": "Olivia Johnson",
        "c": "Australia",
        "t": "4:54:25"
+      }
+     ]
+    }
+   }
+  },
+  "tenzing-hillary-everest-marathon": {
+   "edition": "2026",
+   "date": "2026-05-29",
+   "source": "https://everestmarathon.com/results",
+   "fullResults": "https://everestmarathon.com/results",
+   "distances": {
+    "42K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Ramesh Limbu",
+       "c": "Nepal",
+       "t": "3:35:59"
+      },
+      {
+       "p": 2,
+       "n": "Arjun Kulung",
+       "c": "Nepal",
+       "t": "3:45:08"
+      },
+      {
+       "p": 3,
+       "n": "Suman Kulung",
+       "c": "Nepal",
+       "t": "3:47:16"
+      },
+      {
+       "p": 4,
+       "n": "Lokendra Rai",
+       "c": "Nepal",
+       "t": "4:01:13"
+      },
+      {
+       "p": 5,
+       "n": "Suresh Kulung",
+       "c": "Nepal",
+       "t": "4:30:42"
+      },
+      {
+       "p": 6,
+       "n": "Milan Tamang",
+       "c": "Nepal",
+       "t": "4:33:45"
+      },
+      {
+       "p": 7,
+       "n": "Pemba Sherpa",
+       "c": "Nepal",
+       "t": "4:37:01"
+      },
+      {
+       "p": 8,
+       "n": "Christian Hoffman",
+       "c": "Austria",
+       "t": "4:41:05"
+      },
+      {
+       "p": 9,
+       "n": "Harkaraj Rai",
+       "c": "Nepal",
+       "t": "4:47:07"
+      },
+      {
+       "p": 10,
+       "n": "Deepak Tamang",
+       "c": "Nepal",
+       "t": "5:04:37"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Lakpa Ngima Sherpa",
+       "c": "Nepal",
+       "t": "4:34:43"
+      },
+      {
+       "p": 2,
+       "n": "Dilkala Kulung",
+       "c": "Nepal",
+       "t": "5:32:03"
+      },
+      {
+       "p": 3,
+       "n": "Annie Hughes",
+       "c": "United States",
+       "t": "5:41:27"
+      },
+      {
+       "p": 4,
+       "n": "Mirosalva Jirkova",
+       "c": "Czech Republic",
+       "t": "6:15:40"
+      },
+      {
+       "p": 5,
+       "n": "Elena Chigrinova",
+       "c": "Russia",
+       "t": "6:51:39"
+      },
+      {
+       "p": 6,
+       "n": "Simona Mandova",
+       "c": "Czech Republic",
+       "t": "7:01:42"
+      },
+      {
+       "p": 7,
+       "n": "Myriam Savary",
+       "c": "Switzerland",
+       "t": "7:12:54"
+      },
+      {
+       "p": 8,
+       "n": "Charlotte Lucinda Esther Mills",
+       "c": "United Kingdom",
+       "t": "7:23:21"
+      },
+      {
+       "p": 9,
+       "n": "Mikayla Jervis",
+       "c": "Australia",
+       "t": "7:41:16"
+      },
+      {
+       "p": 10,
+       "n": "Stefanie Schafer Zimmernann",
+       "c": "Germany",
+       "t": "7:43:49"
+      }
+     ]
+    },
+    "21K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Ding Zhijian",
+       "c": "China",
+       "t": "2:06:45"
+      },
+      {
+       "p": 2,
+       "n": "Aleksandr Smirnov",
+       "c": "United States",
+       "t": "2:17:20"
+      },
+      {
+       "p": 3,
+       "n": "Aman Verma",
+       "c": "India",
+       "t": "4:16:09"
+      },
+      {
+       "p": 4,
+       "n": "Brandon John Banks",
+       "c": "New Zealand",
+       "t": "4:28:19"
+      },
+      {
+       "p": 5,
+       "n": "Matthew David Morrow",
+       "c": "Australia",
+       "t": "4:52:22"
+      },
+      {
+       "p": 6,
+       "n": "Barry John Ellis",
+       "c": "Australia",
+       "t": "4:52:22"
+      },
+      {
+       "p": 7,
+       "n": "Shiping Su",
+       "c": "Hong Kong",
+       "t": "4:53:53"
+      },
+      {
+       "p": 8,
+       "n": "Jyoti Pratap Singh",
+       "c": "India",
+       "t": "5:32:29"
+      },
+      {
+       "p": 9,
+       "n": "Monowar Hossain Zahid",
+       "c": "Bangladesh",
+       "t": "6:43:12"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Victoria Kocherzhenko",
+       "c": "Russia",
+       "t": "3:55:54"
+      },
+      {
+       "p": 2,
+       "n": "Louise Anne Taylor",
+       "c": "United Kingdom",
+       "t": "4:53:53"
+      },
+      {
+       "p": 3,
+       "n": "Tuo Yin",
+       "c": "China",
+       "t": "5:32:40"
+      },
+      {
+       "p": 4,
+       "n": "Christie Sophia Jean McGrath",
+       "c": "Australia",
+       "t": "5:41:48"
+      },
+      {
+       "p": 5,
+       "n": "Chloe Jane Cooke",
+       "c": "Australia",
+       "t": "5:41:48"
+      },
+      {
+       "p": 6,
+       "n": "Ulrike Barbara Ziegler Weber",
+       "c": "Germany",
+       "t": "7:02:30"
+      }
+     ]
+    }
+   }
+  },
+  "cidb-half-marathon": {
+   "edition": "2025",
+   "date": "2025-12-14",
+   "source": "https://asianathletics.com/wp-content/uploads/2026/04/ResultsofAsia23Nov2025to17Dec2025.pdf",
+   "fullResults": "",
+   "distances": {
+    "21K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Willy Koech",
+       "c": "Kenya",
+       "t": "1:13:53"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Teresiah Kabui",
+       "c": "Kenya",
+       "t": "1:26:05"
+      },
+      {
+       "p": 2,
+       "n": "Lucy Liavoga",
+       "c": "Kenya",
+       "t": "1:26:11"
+      },
+      {
+       "p": 4,
+       "n": "Nelly Jeptanui Kipkesio",
+       "c": "Kenya",
+       "t": "1:32:07"
+      },
+      {
+       "p": 5,
+       "n": "Chua Mei Yin",
+       "c": "Malaysia",
+       "t": "1:34:01"
+      },
+      {
+       "p": 6,
+       "n": "Tan Li Hoon",
+       "c": "Malaysia",
+       "t": "1:34:05"
+      },
+      {
+       "p": 7,
+       "n": "Michelle Chua Khit Yang",
+       "c": "Malaysia",
+       "t": "1:35:59"
       }
      ]
     }

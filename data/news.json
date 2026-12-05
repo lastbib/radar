@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:00:00+07:00",
+ "updated": "2026-12-05T07:00:00+07:00",
  "items": [
   {
    "date": "2026-10-15",
@@ -1722,6 +1722,34 @@
    "raceId": "geumsan-ginseng-wellbeing-marathon-2027",
    "text": "New: Geumsan Ginseng Wellbeing Marathon 2027 (13 Mar) - half, 10K and 5K in Korea's ginseng capital, entry open at KRW 50,000.",
    "text_de": "Neu: Geumsan Ginseng Wellbeing Marathon 2027 (13. März) - Halbmarathon, 10 und 5 km in Koreas Ginseng-Hauptstadt, Anmeldung offen für 50.000 Won."
+  },
+  {
+   "date": "2026-12-05",
+   "type": "new",
+   "raceId": "polar-bear-marathon-seoul-2027",
+   "text": "New: Polar Bear Marathon (23 Jan) - icy winter half along Seoul's Anyangcheon, entry from ₩50,000.",
+   "text_de": "Neu: Polar Bear Marathon (23. Jan.) - eisiger Winter-Halbmarathon am Anyangcheon in Seoul, Startgeld ab ₩50.000."
+  },
+  {
+   "date": "2026-12-05",
+   "type": "new",
+   "raceId": "hope-dream-winter-marathon-2027",
+   "text": "New: Hope Dream Winter Marathon (27 Feb) - flat 32K/half on the Han River at Yeouido, entries close 10 Jan.",
+   "text_de": "Neu: Hope Dream Winter Marathon (27. Feb.) - flache 32 km/Halbmarathon am Han-Fluss in Yeouido, Anmeldeschluss 10. Jan."
+  },
+  {
+   "date": "2026-12-05",
+   "type": "new",
+   "raceId": "indian-ocean-challenge-phnom-penh-marathon-2027",
+   "text": "New: Phnom Penh Marathon - Indian Ocean Challenge (17 Feb) - 20-runner sunrise marathon on the riverfront, entry from US$60.",
+   "text_de": "Neu: Phnom Penh Marathon - Indian Ocean Challenge (17. Feb.) - Marathon bei Sonnenaufgang am Flussufer für nur 20 Läufer, Startgeld ab US$60."
+  },
+  {
+   "date": "2026-12-05",
+   "type": "new",
+   "raceId": "indian-ocean-challenge-colombo-marathon-2027",
+   "text": "New: Colombo Marathon - Indian Ocean Challenge (21 Feb) - laps of Viharamahadevi Park for country collectors, entry from US$60.",
+   "text_de": "Neu: Colombo Marathon - Indian Ocean Challenge (21. Feb.) - Runden im Viharamahadevi Park für Ländersammler, Startgeld ab US$60."
   }
  ]
 }
