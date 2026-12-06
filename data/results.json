@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:00:00+07:00",
+ "updated": "2026-12-06T07:00:00+07:00",
  "note": "Past winners per race. Keyed by race id prefix (without year). Places listed as published by organisers or press; fill up to top 10 per gender when official results are readable.",
  "results": {
   "hcmc-marathon": {
@@ -6780,6 +6780,102 @@
        "n": "Michelle Chua Khit Yang",
        "c": "Malaysia",
        "t": "1:35:59"
+      }
+     ]
+    }
+   }
+  },
+  "korat-marathon": {
+   "edition": "2026",
+   "date": "2026-11-08",
+   "source": "https://today.line.me/th/v3/article/GgNNqeL",
+   "fullResults": "https://my.raceresult.com/421965/results",
+   "distances": {
+    "42K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Thanatip Dichim (ธนาทิพย์ ดีฉิม)",
+       "c": "Thailand",
+       "t": "2:36:50"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Kawinthida Thadased (กวินธิดา ธาดาเศรษฐ์)",
+       "c": "Thailand",
+       "t": "3:04:04"
+      }
+     ]
+    }
+   }
+  },
+  "taipei-freeway-marathon": {
+   "edition": "2026",
+   "date": "2026-03-08",
+   "source": "https://running.biji.co/index.php?act=info&id=113736&q=news",
+   "fullResults": "",
+   "distances": {
+    "42K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "David Mbogo Mugo",
+       "c": "Kenya",
+       "t": "2:36:48"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Lin Chi-yu (林琪淯)",
+       "c": "Taiwan",
+       "t": "3:10:04"
+      }
+     ]
+    },
+    "21K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Huang Hua-fan (黃華凡)",
+       "c": "",
+       "t": "1:13:45"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "You Ya-chun (游雅君)",
+       "c": "",
+       "t": "1:25:40"
+      }
+     ]
+    }
+   }
+  },
+  "tokashiki-marathon": {
+   "edition": "2025 (16th edition)",
+   "date": "2025-02-01",
+   "source": "https://ryukyushimpo.jp/sports/entry-3922363.html",
+   "fullResults": "",
+   "distances": {
+    "21K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Nashiro (名城優飛)",
+       "c": "Japan",
+       "t": "1:16:37"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Shiori Morita (森田詩織)",
+       "c": "Japan",
+       "t": "1:36:02"
       }
      ]
     }

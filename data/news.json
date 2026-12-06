@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:00:00+07:00",
+ "updated": "2026-12-06T07:00:00+07:00",
  "items": [
   {
    "date": "2026-10-15",
@@ -1750,6 +1750,62 @@
    "raceId": "indian-ocean-challenge-colombo-marathon-2027",
    "text": "New: Colombo Marathon - Indian Ocean Challenge (21 Feb) - laps of Viharamahadevi Park for country collectors, entry from US$60.",
    "text_de": "Neu: Colombo Marathon - Indian Ocean Challenge (21. Feb.) - Runden im Viharamahadevi Park für Ländersammler, Startgeld ab US$60."
+  },
+  {
+   "date": "2026-12-06",
+   "type": "price",
+   "raceId": "lahaul-marathon-2027",
+   "text": "The half marathon entry for the Lahaul Marathon on 8 August 2027 now costs €30 on World's Marathons, up from €29.",
+   "text_de": "Der Halbmarathon beim Lahaul Marathon am 8. August 2027 kostet auf World's Marathons jetzt 30 €, zuvor waren es 29 €."
+  },
+  {
+   "date": "2026-12-06",
+   "type": "closing",
+   "raceId": "okinawa-marathon-2027",
+   "text": "Okinawa Marathon (21 Feb 2027): entries close on 13 Dec 2026, and the Lawson ticket channel has already reached its quota.",
+   "text_de": "Okinawa-Marathon (21. Feb. 2027): Die Anmeldung endet am 13. Dez. 2026, das Kontingent beim Ticketanbieter Lawson ist bereits ausgeschöpft."
+  },
+  {
+   "date": "2026-12-06",
+   "type": "closing",
+   "raceId": "tamba-sasayama-abc-marathon-2027",
+   "text": "Tamba-Sasayama ABC Marathon (7 Mar 2027): first-come entry closes on 20 Dec 2026, or earlier if the 10,000 places fill.",
+   "text_de": "Tamba-Sasayama ABC Marathon (7. März 2027): Die Anmeldung nach Eingang endet am 20. Dez. 2026 oder früher, wenn die 10.000 Plätze vergeben sind."
+  },
+  {
+   "date": "2026-12-06",
+   "type": "sold_out",
+   "raceId": "vasai-virar-mayors-marathon-2026",
+   "text": "Registration for the 13th Vasai-Virar Mayor's Marathon (13 Dec 2026) closed on 15 Nov 2026.",
+   "text_de": "Die Anmeldung zum 13. Vasai-Virar Mayor's Marathon (13. Dez. 2026) wurde am 15. Nov. 2026 geschlossen."
+  },
+  {
+   "date": "2026-12-06",
+   "type": "new",
+   "raceId": "muang-ngoa-marathon-2027",
+   "text": "New: Muang Ngoa Marathon (21 Feb) - 3 a.m. canal-side marathon in Surat Thani with a First Marathon category, from ฿1,000.",
+   "text_de": "Neu: Muang Ngoa Marathon (21. Feb) - Marathon um 3 Uhr nachts am Kanal in Surat Thani mit Erstmarathon-Wertung, ab ฿1.000."
+  },
+  {
+   "date": "2026-12-06",
+   "type": "new",
+   "raceId": "nakhonsawan-dragon-run-2027",
+   "text": "New: Nakhonsawan Dragon Run (14 Feb) - half marathon where the Chao Phraya begins, from ฿500.",
+   "text_de": "Neu: Nakhonsawan Dragon Run (14. Feb) - Halbmarathon am Ursprung des Chao Phraya, ab ฿500."
+  },
+  {
+   "date": "2026-12-06",
+   "type": "new",
+   "raceId": "kuala-kangsar-half-marathon-2027",
+   "text": "New: Kuala Kangsar Half Marathon (2 May) - 2 a.m. start in Perak's royal town, RM79 until 31 Jan.",
+   "text_de": "Neu: Kuala Kangsar Halbmarathon (2. Mai) - Start um 2 Uhr in Peraks Königsstadt, RM79 bis 31. Jan."
+  },
+  {
+   "date": "2026-12-06",
+   "type": "new",
+   "raceId": "jeonmahyeop-new-year-winter-marathon-2027",
+   "text": "New: Jeonmahyeop New Year Winter Marathon, Geumsan (10 Jan) - frosty half in Korea's ginseng capital, entries close 30 Dec.",
+   "text_de": "Neu: Jeonmahyeop Neujahrs-Wintermarathon, Geumsan (10. Jan) - frostiger Halbmarathon in Koreas Ginseng-Hauptstadt, Anmeldung bis 30. Dez."
   }
  ]
 }
