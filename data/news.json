@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:00:00+07:00",
+ "updated": "2026-12-07T07:00:00+07:00",
  "items": [
   {
    "date": "2026-10-15",
@@ -1806,6 +1806,83 @@
    "raceId": "jeonmahyeop-new-year-winter-marathon-2027",
    "text": "New: Jeonmahyeop New Year Winter Marathon, Geumsan (10 Jan) - frosty half in Korea's ginseng capital, entries close 30 Dec.",
    "text_de": "Neu: Jeonmahyeop Neujahrs-Wintermarathon, Geumsan (10. Jan) - frostiger Halbmarathon in Koreas Ginseng-Hauptstadt, Anmeldung bis 30. Dez."
+  },
+  {
+   "date": "2026-12-07",
+   "type": "opened",
+   "raceId": "hua-hin-marathon-2027",
+   "text": "Registration for the Hua Hin Marathon on 9 May 2027 is now open on RUNLAH.",
+   "text_de": "Die Anmeldung für den Hua Hin Marathon am 9. Mai 2027 ist jetzt auf RUNLAH geöffnet."
+  },
+  {
+   "date": "2026-12-07",
+   "type": "price",
+   "raceId": "give-green-cbd-bangkok-marathon-2027",
+   "text": "Entry fees for the GIVE GREEN CBD Bangkok Marathon on 31 January 2027 are now published: ฿1,250 for the marathon, ฿950 half, ฿850 10K and ฿650 5K.",
+   "text_de": "Die Startgebühren für den GIVE GREEN CBD Bangkok Marathon am 31. Januar 2027 stehen fest: 1.250 ฿ für den Marathon, 950 ฿ Halbmarathon, 850 ฿ 10 km und 650 ฿ 5 km."
+  },
+  {
+   "date": "2026-12-07",
+   "type": "price",
+   "raceId": "huahin-hero-run-mini-marathon-2027",
+   "text": "The Huahin Hero Run Mini Marathon on 14 March 2027 now costs ฿690 for 10K and ฿590 for 5K after the early bird ended.",
+   "text_de": "Der Huahin Hero Run Mini Marathon am 14. März 2027 kostet nach Ende des Frühbucherpreises jetzt 690 ฿ für 10 km und 590 ฿ für 5 km."
+  },
+  {
+   "date": "2026-12-07",
+   "type": "price",
+   "raceId": "iem-uem-kolkata-marathon-2027",
+   "text": "IEM-UEM Kolkata Marathon (21 Feb 2027): the District discount has ended and entries now start at ₹700 instead of ₹600.",
+   "text_de": "IEM-UEM Kolkata Marathon (21. Feb. 2027): Der Rabatt bei District ist ausgelaufen, die Anmeldung kostet jetzt ab 700 ₹ statt 600 ₹."
+  },
+  {
+   "date": "2026-12-07",
+   "type": "new",
+   "raceId": "khoi-song-binh-minh-half-marathon-2027",
+   "text": "New: Khơi Sóng Bình Minh Half Marathon (3 Jan) - a 3 a.m. seafront start in Vũng Tàu that finishes at sunrise; 21K ₫1,199,000, late-entry window ends 30 Dec.",
+   "text_de": "Neu: Khơi Sóng Bình Minh Half Marathon (3. Jan.) - Start um 3 Uhr an der Küste von Vũng Tàu, Zieleinlauf zum Sonnenaufgang; 21 km ₫1.199.000, Nachmeldephase bis 30. Dez."
+  },
+  {
+   "date": "2026-12-07",
+   "type": "new",
+   "raceId": "nongkhai-marathon-2027",
+   "text": "New: Nongkhai Marathon (28 Feb) - full, half and 10K on the Mekong opposite Vientiane; marathon just ฿1,000.",
+   "text_de": "Neu: Nongkhai Marathon (28. Feb.) - Marathon, Halbmarathon und 10 km am Mekong gegenüber von Vientiane; Marathon nur ฿1.000."
+  },
+  {
+   "date": "2026-12-07",
+   "type": "new",
+   "raceId": "tata-steel-kapilash-half-marathon-2027",
+   "text": "New: Tata Steel Kapilash Half Marathon (9 Jan) - through the Kapilash wildlife sanctuary in Odisha for ₹400; entries close 15 Dec, capped at 5,000.",
+   "text_de": "Neu: Tata Steel Kapilash Half Marathon (9. Jan.) - durch das Kapilash-Wildschutzgebiet in Odisha für ₹400; Meldeschluss 15. Dez., maximal 5.000 Starter."
+  },
+  {
+   "date": "2026-12-07",
+   "type": "new",
+   "raceId": "fucheng-hero-marathon-2027",
+   "text": "New: Fucheng Hero Marathon (21 Feb) - Tainan's Anping coast and Taijiang National Park; marathon NT$1,100, only 800 places, closes 21 Jan.",
+   "text_de": "Neu: Fucheng Hero Marathon (21. Feb.) - Anping-Küste und Taijiang-Nationalpark in Tainan; Marathon NT$1.100, nur 800 Plätze, Meldeschluss 21. Jan."
+  },
+  {
+   "date": "2026-12-07",
+   "type": "results",
+   "raceId": "singapore-marathon-2026",
+   "text": "Singapore Marathon (6 Dec): Ethiopia's Dechasa Alemu won in 2:17:09, 11 seconds ahead of 2025 champion Abel Sikowo, while Belarus's Volha Mazuronak took the women's race by six minutes in 2:33:03. Both course records (2:11:25 / 2:28:54) stand.",
+   "text_de": "Singapore Marathon (6. Dez.): Der Äthiopier Dechasa Alemu siegte in 2:17:09, elf Sekunden vor Vorjahressieger Abel Sikowo; bei den Frauen gewann die Belarussin Volha Mazuronak mit sechs Minuten Vorsprung in 2:33:03. Beide Streckenrekorde (2:11:25 / 2:28:54) bleiben bestehen."
+  },
+  {
+   "date": "2026-12-07",
+   "type": "results",
+   "raceId": "hcmc-marathon-2026",
+   "text": "HCMC Marathon (6 Dec): Ethiopian sweep at the 9th Techcombank edition - Bekele Zebene Alemayehu won in 2:28:03 ahead of defending champion Ayalew Seleshi Simaneh, and Aregu Workie Abeja led an all-Ethiopian women's podium in 2:42:48. Hoàng Nguyên Thanh was best Vietnamese in 5th (2:35:24).",
+   "text_de": "HCMC Marathon (6. Dez.): Äthiopischer Doppelsieg bei der 9. Techcombank-Ausgabe - Bekele Zebene Alemayehu gewann in 2:28:03 vor Titelverteidiger Ayalew Seleshi Simaneh, Aregu Workie Abeja führte ein rein äthiopisches Frauenpodium in 2:42:48 an. Bester Vietnamese war Hoàng Nguyên Thanh als Fünfter (2:35:24)."
+  },
+  {
+   "date": "2026-12-07",
+   "type": "results",
+   "raceId": "pune-marathon-2026",
+   "text": "Pune Marathon (6 Dec): Ethiopia's Dejene Bonsa won the 40th edition's marathon in 2:17:32; Lovepreet Singh won the men's half. Official results are still pending.",
+   "text_de": "Pune Marathon (6. Dez.): Der Äthiopier Dejene Bonsa gewann den Marathon der 40. Ausgabe in 2:17:32; den Halbmarathon der Männer gewann Lovepreet Singh. Offizielle Ergebnisse stehen noch aus."
   }
  ]
 }

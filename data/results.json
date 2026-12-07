@@ -1,95 +1,60 @@
 {
- "updated": "2026-12-06T07:00:00+07:00",
+ "updated": "2026-12-07T07:00:00+07:00",
  "note": "Past winners per race. Keyed by race id prefix (without year). Places listed as published by organisers or press; fill up to top 10 per gender when official results are readable.",
  "results": {
   "hcmc-marathon": {
-   "edition": "2025 (8th edition)",
-   "date": "2025-12-07",
-   "source": "https://vietnamnews.vn/sports/1731386/simaneh-le-win-techcombank-hcm-city-international-marathon.html",
+   "edition": "2026 (9th edition)",
+   "date": "2026-12-06",
+   "source": "https://thanhnienviet.vn/giai-marathon-quoc-te-thanh-pho-ho-chi-minh-techcombank-lan-thu-9-nam-2026-khep-lai-huong-toi-dau-moc-mot-thap-ky-209261206200834016.htm",
    "fullResults": "",
    "distances": {
     "42K": {
      "men": [
       {
        "p": 1,
-       "n": "Ayalew Seleshi Simaneh",
+       "n": "Bekele Zebene Alemayehu",
        "c": "Ethiopia",
-       "t": "2:23:13"
+       "t": "2:28:03"
       },
       {
        "p": 2,
-       "n": "Wondale Melsew Baye",
+       "n": "Ayalew Seleshi Simaneh",
        "c": "Ethiopia",
-       "t": "2:23:25"
+       "t": "2:28:42"
       },
       {
        "p": 3,
-       "n": "Kebede Leta Girma",
-       "c": "Ethiopia",
-       "t": "2:23:34"
-      },
-      {
-       "p": 4,
-       "n": "Damte Wendwesen Tilahun",
-       "c": "Ethiopia",
-       "t": "2:23:54"
+       "n": "Kiptoo Edwin",
+       "c": "",
+       "t": "2:30:40"
       },
       {
        "p": 5,
-       "n": "Hosea Kogei",
-       "c": "Kenya",
-       "t": "2:24:34"
+       "n": "Hoàng Nguyên Thanh",
+       "c": "Vietnam",
+       "t": "2:35:24"
       }
      ],
      "women": [
       {
        "p": 1,
-       "n": "Phạm Thị Hồng Lệ",
-       "c": "Vietnam",
-       "t": "2:48:10"
+       "n": "Aregu Workie Abeja",
+       "c": "Ethiopia",
+       "t": "2:42:48"
       },
       {
        "p": 2,
-       "n": "Mohamed Yenework Husen",
+       "n": "Agtew Genet Adeke",
        "c": "Ethiopia",
-       "t": ""
+       "t": "2:43:39"
       },
       {
        "p": 3,
-       "n": "Birehan Marta Tinsae",
+       "n": "Banata Alemitu Heroye",
        "c": "Ethiopia",
-       "t": ""
-      },
-      {
-       "p": 4,
-       "n": "Zega Mestu Sirabzu",
-       "c": "Ethiopia",
-       "t": ""
-      },
-      {
-       "p": 5,
-       "n": "Doãn Oanh",
-       "c": "Vietnam",
-       "t": ""
+       "t": "2:46:21"
       }
      ]
-    },
-    "21K": {
-     "men": [
-      {
-       "p": 1,
-       "n": "Dương Minh Hùng",
-       "c": "Vietnam",
-       "t": "1:09:25"
-      },
-      {
-       "p": 2,
-       "n": "Phạm Ngọc Phan",
-       "c": "Vietnam",
-       "t": ""
-      }
-     ],
-     "women": []
     }
    }
   },
@@ -1810,10 +1775,10 @@
    "distances": {}
   },
   "singapore-marathon": {
-   "edition": "2025",
-   "date": "2025-12-07",
-   "source": "https://www.sportsidioten.no/resultater/singapore-marathon-2025/",
-   "fullResults": "https://www.sportsidioten.no/resultater/singapore-marathon-2025/",
+   "edition": "2026",
+   "date": "2026-12-06",
+   "source": "https://world-track.org/2026/12/2026-singapore-international-marathon-results/",
+   "fullResults": "https://results.singaporeinternationalmarathon.com/e/2026-byd-singapore-international-marathon-presented-by-adidas",
    "records": {
     "men": {
      "t": "2:11:25",
@@ -1833,125 +1798,101 @@
      "men": [
       {
        "p": 1,
-       "n": "Abel Boniface Sikowo",
-       "c": "Uganda",
-       "t": "2:15:40"
+       "n": "Dechasa Alemu",
+       "c": "Ethiopia",
+       "t": "2:17:09"
       },
       {
        "p": 2,
-       "n": "Mathew Samperu",
-       "c": "Kenya",
-       "t": "2:15:46"
+       "n": "Abel Sikowo",
+       "c": "Uganda",
+       "t": "2:17:20"
       },
       {
        "p": 3,
-       "n": "Wisley Kimeli",
-       "c": "Kenya",
-       "t": "2:15:53"
+       "n": "Damtew Dechasa",
+       "c": "Ethiopia",
+       "t": "2:18:23"
       },
       {
        "p": 4,
        "n": "Mathew Job Chekwurui",
        "c": "Uganda",
-       "t": "2:16:08"
+       "t": "2:18:41"
       },
       {
        "p": 5,
-       "n": "Laban Kipngetich Korir",
+       "n": "Stephen Kibor",
        "c": "Kenya",
-       "t": "2:17:20"
+       "t": "2:19:05"
       },
       {
        "p": 6,
-       "n": "Mica Kiplagat Cheserek",
+       "n": "Kelvin Kiptoo Kororia",
        "c": "Kenya",
-       "t": "2:17:40"
+       "t": "2:19:33"
       },
       {
        "p": 7,
-       "n": "Moses Kibet",
-       "c": "Kenya",
-       "t": "2:19:20"
+       "n": "Tesfamichael Haftom",
+       "c": "Ethiopia",
+       "t": "2:20:13"
       },
       {
        "p": 8,
-       "n": "Munyo Solomon Mutai",
-       "c": "Uganda",
-       "t": "2:20:07"
-      },
-      {
-       "p": 9,
-       "n": "Kodai Ogawa",
-       "c": "Japan",
-       "t": "2:24:53"
-      },
-      {
-       "p": 10,
-       "n": "Yuma Morii",
-       "c": "Japan",
-       "t": "2:29:44"
+       "n": "Sylas Chebii",
+       "c": "Kenya",
+       "t": "2:21:11"
       }
      ],
      "women": [
       {
        "p": 1,
-       "n": "Shuko Genemo",
-       "c": "Ethiopia",
-       "t": "2:41:24"
+       "n": "Volha Mazuronak",
+       "c": "Belarus",
+       "t": "2:33:03"
       },
       {
        "p": 2,
-       "n": "Rodah Jepkorir Tanui",
+       "n": "Jackline Chepngeno",
        "c": "Kenya",
-       "t": "2:41:33"
+       "t": "2:39:09"
       },
       {
        "p": 3,
-       "n": "Faith Chepkoech",
-       "c": "Kenya",
-       "t": "2:41:39"
+       "n": "Almenesh Herpa",
+       "c": "Ethiopia",
+       "t": "2:39:38"
       },
       {
        "p": 4,
-       "n": "Dalila Abdulkadir Gosa",
-       "c": "Bahrain",
-       "t": "2:42:13"
+       "n": "Hellen Chepkorir",
+       "c": "Kenya",
+       "t": "2:39:50"
       },
       {
        "p": 5,
-       "n": "Viola Jelagat Kibiwot",
+       "n": "Peris Jerono",
        "c": "Kenya",
-       "t": "2:42:58"
+       "t": "2:40:05"
       },
       {
        "p": 6,
-       "n": "Sharon Chelimo Arusho",
+       "n": "Ludwina Chepngetich",
        "c": "Kenya",
-       "t": "2:43:16"
+       "t": "2:40:22"
       },
       {
        "p": 7,
-       "n": "Emily Chepkemoi Arusio",
-       "c": "Kenya",
-       "t": "2:43:34"
+       "n": "Lomi Muleta",
+       "c": "Ethiopia",
+       "t": "2:41:15"
       },
       {
        "p": 8,
-       "n": "Yezna Mekonene Ademasu",
-       "c": "Ethiopia",
-       "t": "2:43:48"
-      },
-      {
-       "p": 9,
-       "n": "Sharon Jemutai Cherop",
+       "n": "Faith Chepkoech",
        "c": "Kenya",
-       "t": "2:45:06"
-      },
-      {
-       "p": 10,
-       "n": "Rachel See",
-       "c": "Singapore",
-       "t": "2:58:15"
+       "t": "2:41:21"
       }
      ]
     }
@@ -3303,68 +3244,37 @@
    }
   },
   "pune-marathon": {
-   "edition": "2025",
-   "date": "2025-12-07",
-   "source": "https://newsonair.gov.in/mr/pune-marathon/",
+   "edition": "2026 (40th edition)",
+   "date": "2026-12-06",
+   "source": "https://www.freepressjournal.in/pune/pune-over-18000-runners-participate-in-40th-suresh-kalmadi-pune-international-marathon",
    "fullResults": "",
    "distances": {
     "42K": {
      "men": [
       {
        "p": 1,
-       "n": "Terefe Haimanot",
+       "n": "Dejene Bonsa",
        "c": "Ethiopia",
-       "t": "2:20:08"
-      },
-      {
-       "p": 3,
-       "n": "Tritha Pun",
-       "c": "India",
-       "t": ""
+       "t": "2:17:32"
       }
      ],
-     "women": [
-      {
-       "p": 1,
-       "n": "Sakshi Jadia",
-       "c": "India",
-       "t": "2:39:37"
-      }
-     ]
+     "women": []
     },
     "21K": {
      "men": [
       {
        "p": 1,
-       "n": "Sachin Yadav",
+       "n": "Lovepreet Singh",
        "c": "India",
-       "t": ""
-      },
-      {
-       "p": 2,
-       "n": "Raj Tiwari",
-       "c": "",
-       "t": ""
-      },
-      {
-       "p": 3,
-       "n": "Mukesh Kumar",
-       "c": "",
        "t": ""
       }
      ],
      "women": [
       {
        "p": 1,
-       "n": "Bharti",
-       "c": "",
-       "t": ""
-      },
-      {
-       "p": 2,
-       "n": "Ravina Gaikwad",
-       "c": "",
-       "t": ""
+       "n": "Tsehay Desalegn Adhana",
+       "c": "Ethiopia",
+       "t": "1:16:22"
       }
      ]
     }
