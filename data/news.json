@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:00:00+07:00",
+ "updated": "2026-12-08T07:00:00+07:00",
  "items": [
   {
    "date": "2026-10-15",
@@ -1883,6 +1883,48 @@
    "raceId": "pune-marathon-2026",
    "text": "Pune Marathon (6 Dec): Ethiopia's Dejene Bonsa won the 40th edition's marathon in 2:17:32; Lovepreet Singh won the men's half. Official results are still pending.",
    "text_de": "Pune Marathon (6. Dez.): Der Äthiopier Dejene Bonsa gewann den Marathon der 40. Ausgabe in 2:17:32; den Halbmarathon der Männer gewann Lovepreet Singh. Offizielle Ergebnisse stehen noch aus."
+  },
+  {
+   "date": "2026-12-08",
+   "type": "closing",
+   "raceId": "tata-steel-kapilash-half-marathon-2027",
+   "text": "Tata Steel Kapilash Half Marathon (9 Jan 2027, Dhenkanal): registration closes on 15 Dec 2026, and the 5,000 places go first come, first served.",
+   "text_de": "Tata Steel Kapilash Half Marathon (9. Jan. 2027, Dhenkanal): Die Anmeldung schließt am 15. Dez. 2026, die 5.000 Startplätze werden nach Eingang vergeben."
+  },
+  {
+   "date": "2026-12-08",
+   "type": "closing",
+   "raceId": "tcs-clark-animo-international-marathon-2027",
+   "text": "TCS Clark Animo International Marathon (7 Mar 2027): the regular rate ends on 15 Dec 2026; after that late fees apply (42K ₱2,900, 21K ₱2,300).",
+   "text_de": "TCS Clark Animo International Marathon (7. März 2027): Der reguläre Tarif endet am 15. Dezember 2026, danach gelten Spätmeldegebühren (42 km ₱2.900, 21 km ₱2.300)."
+  },
+  {
+   "date": "2026-12-08",
+   "type": "new",
+   "raceId": "dharamshala-marathon-2026",
+   "text": "New: Dharamshala Marathon 2.0 (27 Dec) - Himalayan-foothill full, half, 10K and 5K at the Kangra Valley Carnival, entry from ₹800.",
+   "text_de": "Neu: Dharamshala Marathon 2.0 (27. Dez.) - Marathon, Halbmarathon, 10K und 5K im Himalaya-Vorland beim Kangra Valley Carnival, Startgeld ab ₹800."
+  },
+  {
+   "date": "2026-12-08",
+   "type": "new",
+   "raceId": "chase-delhi-half-marathon-2027",
+   "text": "New: Chase Delhi Half Marathon (14 Mar) - early-morning 21K/10K/5K in Dwarka, entry from ₹800.",
+   "text_de": "Neu: Chase Delhi Half Marathon (14. März) - 21K/10K/5K am frühen Morgen in Dwarka, Startgeld ab ₹800."
+  },
+  {
+   "date": "2026-12-08",
+   "type": "new",
+   "raceId": "konaseema-half-marathon-2027",
+   "text": "New: Konaseema Half Marathon (31 Jan) - local half in the Godavari delta, entry from ₹300.",
+   "text_de": "Neu: Konaseema Half Marathon (31. Jan.) - lokaler Halbmarathon im Godavari-Delta, Startgeld ab ₹300."
+  },
+  {
+   "date": "2026-12-08",
+   "type": "new",
+   "raceId": "times-internet-half-marathon-mumbai-2027",
+   "text": "New: Times Internet Half Marathon Mumbai (14 Feb) - Valentine's Day 21K/10K/5K, entry from ₹1,799.",
+   "text_de": "Neu: Times Internet Half Marathon Mumbai (14. Feb.) - 21K/10K/5K am Valentinstag, Startgeld ab ₹1.799."
   }
  ]
 }

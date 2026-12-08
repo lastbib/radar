@@ -6790,6 +6790,82 @@
      ]
     }
    }
+  },
+  "angkor-empire-marathon": {
+   "edition": "2026",
+   "date": "2026-08-02",
+   "source": "https://www.chinadailyasia.com/hk/article/637330",
+   "fullResults": "",
+   "distances": {
+    "42K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Vann Pheara",
+       "c": "Cambodia",
+       "t": "2:41:08"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Kan Sreyroth",
+       "c": "Cambodia",
+       "t": "3:10:57"
+      },
+      {
+       "p": 2,
+       "n": "Liu Haiping",
+       "c": "China",
+       "t": "3:13:48"
+      }
+     ]
+    }
+   }
+  },
+  "can-tho-heritage-marathon": {
+   "edition": "2025",
+   "date": "2025-12-21",
+   "source": "https://thethaovanhoa.vn/gan-10000-vdv-tham-du-giai-marathon-quoc-te-di-san-can-tho-20251226190455681.htm",
+   "fullResults": "https://sportstats.one/event/can-tho-heritage-marathon/leaderboard/145679",
+   "distances": {
+    "42K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Huỳnh Anh Khôi",
+       "c": "Vietnam",
+       "t": ""
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Lê Thị Hà",
+       "c": "",
+       "t": ""
+      }
+     ]
+    },
+    "21K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Lý Nhân Tín",
+       "c": "",
+       "t": ""
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Nguyễn Khánh Ly",
+       "c": "",
+       "t": ""
+      }
+     ]
+    }
+   }
   }
  }
 }
