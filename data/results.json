@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:00:00+07:00",
+ "updated": "2026-12-09T07:00:00+07:00",
  "note": "Past winners per race. Keyed by race id prefix (without year). Places listed as published by organisers or press; fill up to top 10 per gender when official results are readable.",
  "results": {
   "hcmc-marathon": {
@@ -6862,6 +6862,192 @@
        "n": "Nguyễn Khánh Ly",
        "c": "",
        "t": ""
+      }
+     ]
+    }
+   }
+  },
+  "indian-navy-half-marathon": {
+   "edition": "2026 (2nd edition)",
+   "date": "2026-02-01",
+   "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc202621776301.pdf",
+   "fullResults": "",
+   "note": "Open categories, top 3 as published by the Indian Navy (PIB). Nationalities not stated in the source.",
+   "distances": {
+    "21K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Dinesh",
+       "c": "",
+       "t": "1:04:54"
+      },
+      {
+       "p": 2,
+       "n": "Vikas Singh",
+       "c": "",
+       "t": "1:06:28"
+      },
+      {
+       "p": 3,
+       "n": "Puneet Yadav",
+       "c": "",
+       "t": "1:07:11"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Rima Patel",
+       "c": "",
+       "t": "1:17:35"
+      },
+      {
+       "p": 2,
+       "n": "Pooja",
+       "c": "",
+       "t": "1:21:11"
+      },
+      {
+       "p": 3,
+       "n": "Rekha Rawat",
+       "c": "",
+       "t": "1:32:07"
+      }
+     ]
+    },
+    "10K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Aaditya Tyagi",
+       "c": "",
+       "t": "30:53"
+      },
+      {
+       "p": 2,
+       "n": "Rijwan Ali",
+       "c": "",
+       "t": "31:29"
+      },
+      {
+       "p": 3,
+       "n": "Bhupi Jat",
+       "c": "",
+       "t": "31:46"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Ramni Patel",
+       "c": "",
+       "t": "38:25"
+      },
+      {
+       "p": 2,
+       "n": "Nishtha Mishra",
+       "c": "",
+       "t": "40:35"
+      },
+      {
+       "p": 3,
+       "n": "Juby George",
+       "c": "",
+       "t": "45:54"
+      }
+     ]
+    },
+    "5K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Chanderpal Maiya",
+       "c": "",
+       "t": "14:54"
+      },
+      {
+       "p": 2,
+       "n": "Hritik Balyan",
+       "c": "",
+       "t": "14:54"
+      },
+      {
+       "p": 3,
+       "n": "Purushottam Malav",
+       "c": "",
+       "t": "15:06"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Anjali",
+       "c": "",
+       "t": "18:26"
+      },
+      {
+       "p": 2,
+       "n": "Bhagwati Deora",
+       "c": "",
+       "t": "18:32"
+      },
+      {
+       "p": 3,
+       "n": "Neha",
+       "c": "",
+       "t": "19:11"
+      }
+     ]
+    }
+   }
+  },
+  "aizawl-international-half-marathon": {
+   "edition": "2026 (2nd edition)",
+   "date": "2026-02-14",
+   "source": "https://www.indiatodayne.in/mizoram/story/aizawl-international-half-marathon-sees-participation-double-draws-global-field-1346760-2026-02-16",
+   "fullResults": "",
+   "note": "21K open, chip times. Nationalities from EastMojo (Kenya/Ethiopia/Bahrain); Renu Singh's nationality not stated in sources.",
+   "distances": {
+    "21K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Kemboi Kevin Kiprono",
+       "c": "Kenya",
+       "t": "1:06:28"
+      },
+      {
+       "p": 2,
+       "n": "Nafsen Ejeta Balcha",
+       "c": "Ethiopia",
+       "t": "1:06:38"
+      },
+      {
+       "p": 3,
+       "n": "Clinton Kibet Mutai",
+       "c": "Kenya",
+       "t": "1:06:39"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Renu Singh",
+       "c": "",
+       "t": "1:21:22"
+      },
+      {
+       "p": 2,
+       "n": "Tsige Debay Tadese",
+       "c": "Ethiopia",
+       "t": "1:21:35"
+      },
+      {
+       "p": 3,
+       "n": "Marta Hirpato Yota",
+       "c": "Bahrain",
+       "t": "1:21:36"
       }
      ]
     }

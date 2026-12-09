@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:00:00+07:00",
+ "updated": "2026-12-09T07:00:00+07:00",
  "items": [
   {
    "date": "2026-10-15",
@@ -1925,6 +1925,41 @@
    "raceId": "times-internet-half-marathon-mumbai-2027",
    "text": "New: Times Internet Half Marathon Mumbai (14 Feb) - Valentine's Day 21K/10K/5K, entry from ₹1,799.",
    "text_de": "Neu: Times Internet Half Marathon Mumbai (14. Feb.) - 21K/10K/5K am Valentinstag, Startgeld ab ₹1.799."
+  },
+  {
+   "date": "2026-12-09",
+   "type": "new",
+   "raceId": "subang-jaya-half-marathon-2027",
+   "text": "New: Subang Jaya Half Marathon (31 Jan) - 21K/10K/5K from Arena MBSJ, early tiers sold out, now RM98 for the half; registration closes 31 Dec.",
+   "text_de": "Neu: Subang Jaya Half Marathon (31. Jan.) - 21K/10K/5K ab Arena MBSJ, frühe Preisstufen ausverkauft, Halbmarathon jetzt RM98; Anmeldeschluss 31. Dez."
+  },
+  {
+   "date": "2026-12-09",
+   "type": "new",
+   "raceId": "bandra-half-marathon-2027",
+   "text": "New: Bandra Half Marathon (14 Feb) - seafront 21K along Bandstand and Carter Road, entry from ₹850.",
+   "text_de": "Neu: Bandra Half Marathon (14. Feb.) - 21K an der Uferpromenade über Bandstand und Carter Road, Startgeld ab ₹850."
+  },
+  {
+   "date": "2026-12-09",
+   "type": "new",
+   "raceId": "changnyeong-bugok-oncheon-marathon-2027",
+   "text": "New: Changnyeong Bugok Oncheon Marathon (13 Mar) - Nakdong River half with a free hot-spring bath ticket, entry from ₩25,000; registration closes 8 Jan.",
+   "text_de": "Neu: Changnyeong Bugok Oncheon Marathon (13. März) - Halbmarathon am Nakdong-Fluss mit Gratis-Thermalbad, Startgeld ab ₩25.000; Anmeldeschluss 8. Jan."
+  },
+  {
+   "date": "2026-12-09",
+   "type": "new",
+   "raceId": "udonthani-half-marathon-2027",
+   "text": "New: Udonthani Half Marathon (31 Jan) - local half around Nong Prajak lake park, entry from ฿500.",
+   "text_de": "Neu: Udonthani Half Marathon (31. Jan.) - lokaler Halbmarathon rund um den Seepark Nong Prajak, Startgeld ab ฿500."
+  },
+  {
+   "date": "2026-12-09",
+   "type": "new",
+   "raceId": "georgetown-half-marathon-2027",
+   "text": "New: Georgetown Half Marathon (25 Apr) - pre-dawn 21K from Gurney Drive in Penang, super early bird now on sale.",
+   "text_de": "Neu: Georgetown Half Marathon (25. Apr.) - 21K vor Sonnenaufgang ab Gurney Drive in Penang, Super-Early-Bird jetzt im Verkauf."
   }
  ]
 }
