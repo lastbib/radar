@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:00:00+07:00",
+ "updated": "2026-12-10T07:00:00+07:00",
  "items": [
   {
    "date": "2026-10-15",
@@ -1960,6 +1960,48 @@
    "raceId": "georgetown-half-marathon-2027",
    "text": "New: Georgetown Half Marathon (25 Apr) - pre-dawn 21K from Gurney Drive in Penang, super early bird now on sale.",
    "text_de": "Neu: Georgetown Half Marathon (25. Apr.) - 21K vor Sonnenaufgang ab Gurney Drive in Penang, Super-Early-Bird jetzt im Verkauf."
+  },
+  {
+   "date": "2026-12-10",
+   "type": "price",
+   "raceId": "munnar-marathon-2027",
+   "text": "Munnar Marathon (28 Feb 2027): World's Marathons now lists the marathon at €18 and the half at €13, up from €15 and €10.",
+   "text_de": "Munnar Marathon (28. Feb. 2027): Bei World's Marathons kostet der Marathon jetzt 18 € und der Halbmarathon 13 €, statt bisher 15 € und 10 €."
+  },
+  {
+   "date": "2026-12-10",
+   "type": "new",
+   "raceId": "bangkok-10-2027",
+   "text": "New: Bangkok 10 (14 Mar) - fast 4 a.m. 10K from the Giant Swing, entry from about US$24.",
+   "text_de": "Neu: Bangkok 10 (14. März) - schneller 10-km-Lauf um 4 Uhr morgens ab der Riesenschaukel, Startgeld ab ca. 24 US$."
+  },
+  {
+   "date": "2026-12-10",
+   "type": "new",
+   "raceId": "thai-sikh-run-2027",
+   "text": "New: 31st Thai Sikh Run (31 Jan) - pre-dawn charity half marathon by Bangkok's Little India, entry from ฿500.",
+   "text_de": "Neu: 31. Thai Sikh Run (31. Jan.) - Benefiz-Halbmarathon vor Sonnenaufgang an Bangkoks Little India, Startgeld ab 500 ฿."
+  },
+  {
+   "date": "2026-12-10",
+   "type": "new",
+   "raceId": "bansal-pankh-marathon-bhopal-2027",
+   "text": "New: Bansal Pankh Marathon Bhopal (14 Feb) - full, half and 10K in Madhya Pradesh's capital, entry from ₹400.",
+   "text_de": "Neu: Bansal Pankh Marathon Bhopal (14. Feb.) - Marathon, Halbmarathon und 10 km in der Hauptstadt von Madhya Pradesh, Startgeld ab 400 ₹."
+  },
+  {
+   "date": "2026-12-10",
+   "type": "new",
+   "raceId": "lokmat-mahamarathon-pune-2027",
+   "text": "New: Lokmat MahaMarathon Pune (14 Feb) - half and 10K from the Pune University grounds, entry from ₹501.",
+   "text_de": "Neu: Lokmat MahaMarathon Pune (14. Feb.) - Halbmarathon und 10 km ab dem Gelände der Universität Pune, Startgeld ab 501 ₹."
+  },
+  {
+   "date": "2026-12-10",
+   "type": "new",
+   "raceId": "gifu-half-marathon-2027",
+   "text": "New: Gifu Half Marathon (25 Apr) - World Athletics Label race and East Asian championships, entry from ¥11,000.",
+   "text_de": "Neu: Gifu-Halbmarathon (25. Apr.) - Rennen mit World-Athletics-Label und Ostasienmeisterschaft, Startgeld ab 11.000 ¥."
   }
  ]
 }

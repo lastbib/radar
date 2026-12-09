@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:00:00+07:00",
+ "updated": "2026-12-10T07:00:00+07:00",
  "note": "Past winners per race. Keyed by race id prefix (without year). Places listed as published by organisers or press; fill up to top 10 per gender when official results are readable.",
  "results": {
   "hcmc-marathon": {
@@ -3246,7 +3246,7 @@
   "pune-marathon": {
    "edition": "2026 (40th edition)",
    "date": "2026-12-06",
-   "source": "https://www.freepressjournal.in/pune/pune-over-18000-runners-participate-in-40th-suresh-kalmadi-pune-international-marathon",
+   "source": "https://fatmarathoner.com/pune-international-marathon-2026-results/",
    "fullResults": "",
    "distances": {
     "42K": {
@@ -3256,9 +3256,40 @@
        "n": "Dejene Bonsa",
        "c": "Ethiopia",
        "t": "2:17:32"
+      },
+      {
+       "p": 2,
+       "n": "Srinu Bugatha",
+       "c": "India",
+       "t": "2:18:52"
+      },
+      {
+       "p": 3,
+       "n": "Elija Kibor",
+       "c": "Kenya",
+       "t": "2:19:25"
       }
      ],
-     "women": []
+     "women": [
+      {
+       "p": 1,
+       "n": "Senayit Ayele Alemu",
+       "c": "Ethiopia",
+       "t": "2:49:34"
+      },
+      {
+       "p": 2,
+       "n": "Gladys Koech",
+       "c": "Kenya",
+       "t": "2:49:44"
+      },
+      {
+       "p": 3,
+       "n": "Jane Wanjiru",
+       "c": "Kenya",
+       "t": "2:51:12"
+      }
+     ]
     },
     "21K": {
      "men": [
@@ -3266,6 +3297,18 @@
        "p": 1,
        "n": "Lovepreet Singh",
        "c": "India",
+       "t": ""
+      },
+      {
+       "p": 2,
+       "n": "Harish Sheran",
+       "c": "",
+       "t": ""
+      },
+      {
+       "p": 3,
+       "n": "Rajan Yadav",
+       "c": "",
        "t": ""
       }
      ],
@@ -3275,6 +3318,18 @@
        "n": "Tsehay Desalegn Adhana",
        "c": "Ethiopia",
        "t": "1:16:22"
+      },
+      {
+       "p": 2,
+       "n": "Ravina Vijay",
+       "c": "India",
+       "t": ""
+      },
+      {
+       "p": 3,
+       "n": "Tejaswini Narendra",
+       "c": "India",
+       "t": ""
       }
      ]
     }
@@ -7048,6 +7103,140 @@
        "n": "Marta Hirpato Yota",
        "c": "Bahrain",
        "t": "1:21:36"
+      }
+     ]
+    }
+   }
+  },
+  "tcs-clark-animo-international-marathon": {
+   "edition": "2026 (16th edition)",
+   "date": "2026-03-08",
+   "source": "https://2ndopinion.ph/?p=137063",
+   "fullResults": "",
+   "distances": {
+    "42K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Welfred Esporma",
+       "c": "",
+       "t": "2:44:05"
+      },
+      {
+       "p": 2,
+       "n": "Arjay Navida",
+       "c": "",
+       "t": "2:46:28"
+      },
+      {
+       "p": 3,
+       "n": "Jeremy Enreras",
+       "c": "",
+       "t": "2:50:58"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Jewel De Luna",
+       "c": "",
+       "t": "3:12:05"
+      },
+      {
+       "p": 2,
+       "n": "Hazel Mata",
+       "c": "",
+       "t": "3:23:16"
+      },
+      {
+       "p": 3,
+       "n": "Lady Madonna",
+       "c": "",
+       "t": "3:41:27"
+      }
+     ]
+    },
+    "21K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "John Paul Cumagun",
+       "c": "",
+       "t": "1:22:14"
+      },
+      {
+       "p": 2,
+       "n": "Alfonso Ampalo Jr.",
+       "c": "",
+       "t": "1:22:30"
+      },
+      {
+       "p": 3,
+       "n": "Juan Antonio Damasig",
+       "c": "",
+       "t": "1:22:31"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Krystal Paa",
+       "c": "",
+       "t": "1:38:21"
+      },
+      {
+       "p": 2,
+       "n": "Jenalyn Galvez",
+       "c": "",
+       "t": "1:41:51"
+      },
+      {
+       "p": 3,
+       "n": "Angela David",
+       "c": "",
+       "t": "1:47:11"
+      }
+     ]
+    },
+    "10K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Daniel Esguerra",
+       "c": "",
+       "t": ""
+      },
+      {
+       "p": 2,
+       "n": "Dave Maglaya",
+       "c": "",
+       "t": ""
+      },
+      {
+       "p": 3,
+       "n": "Allorenz Pascual",
+       "c": "",
+       "t": ""
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Merry Joy Trupa",
+       "c": "",
+       "t": ""
+      },
+      {
+       "p": 2,
+       "n": "Angel Mae Saysay",
+       "c": "",
+       "t": ""
+      },
+      {
+       "p": 3,
+       "n": "Aika de Vera",
+       "c": "",
+       "t": ""
       }
      ]
     }
