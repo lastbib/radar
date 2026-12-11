@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:00:00+07:00",
+ "updated": "2026-12-11T07:00:00+07:00",
  "items": [
   {
    "date": "2026-10-15",
@@ -2002,6 +2002,69 @@
    "raceId": "gifu-half-marathon-2027",
    "text": "New: Gifu Half Marathon (25 Apr) - World Athletics Label race and East Asian championships, entry from ¥11,000.",
    "text_de": "Neu: Gifu-Halbmarathon (25. Apr.) - Rennen mit World-Athletics-Label und Ostasienmeisterschaft, Startgeld ab 11.000 ¥."
+  },
+  {
+   "date": "2026-12-11",
+   "type": "sold_out",
+   "raceId": "tottori-marathon-2027",
+   "text": "Tottori Marathon 2027 (14 March 2027) is sold out: domestic entry closed early on 9 December and the overseas category is full.",
+   "text_de": "Der Tottori-Marathon 2027 (14. März 2027) ist ausverkauft: Die Inlandsanmeldung endete vorzeitig am 9. Dezember, und das Kontingent für ausländische Läufer ist voll."
+  },
+  {
+   "date": "2026-12-11",
+   "type": "closing",
+   "raceId": "bac-ninh-legacy-marathon-2027",
+   "text": "The regular price tier for Bắc Ninh Legacy Marathon (10 Jan 2027) ends on 15 Dec 2026, after which late fees apply (42K ₫800,000).",
+   "text_de": "Die reguläre Preisstufe für den Bắc Ninh Legacy Marathon (10.01.2027) endet am 15.12.2026, danach gelten höhere Spätmeldegebühren (42K ₫800.000)."
+  },
+  {
+   "date": "2026-12-11",
+   "type": "price",
+   "raceId": "promise-run-the-dam-khun-dan-2027",
+   "text": "Promise Run The Dam - Khun Dan (31 Jan 2027): the regular tier ended on 10 Dec, so the late rate now applies (21K ฿1,100, 10K ฿850, 5K ฿750).",
+   "text_de": "Promise Run The Dam - Khun Dan (31. Jan. 2027): Die reguläre Preisstufe endete am 10. Dez., jetzt gilt der Spätpreis (21K 1.100 ฿, 10K 850 ฿, 5K 750 ฿)."
+  },
+  {
+   "date": "2026-12-11",
+   "type": "closing",
+   "raceId": "danang-international-marathon-2027",
+   "text": "The current World's Marathons price tier for the Danang International Marathon (21 Mar 2027) ends on 18 Dec 2026: €74 for the marathon, €65 for the half and €41 for the 10K.",
+   "text_de": "Die aktuelle Preisstufe bei World's Marathons für den Danang International Marathon (21.03.2027) endet am 18.12.2026: Marathon 74 €, Halbmarathon 65 €, 10 km 41 €."
+  },
+  {
+   "date": "2026-12-11",
+   "type": "price",
+   "raceId": "lahaul-marathon-2027",
+   "text": "The half-marathon entry for the Lahaul Marathon (8 Aug 2027) on World's Marathons is now €29, down from €30.",
+   "text_de": "Der Halbmarathon-Startplatz beim Lahaul Marathon (08.08.2027) kostet bei World's Marathons jetzt 29 € statt 30 €."
+  },
+  {
+   "date": "2026-12-11",
+   "type": "price",
+   "raceId": "hai-phong-legacy-marathon-2027",
+   "text": "Super Early Bird pricing for the Hai Phong Legacy Marathon (16 May 2027) ended on 10 Dec 2026; the 42K and 21K now cost ₫459,000 until 7 Jan 2027.",
+   "text_de": "Der Super-Early-Bird-Preis für den Hai Phong Legacy Marathon (16. Mai 2027) ist am 10. Dez. 2026 ausgelaufen; 42K und 21K kosten jetzt bis 7. Jan. 2027 ₫459.000."
+  },
+  {
+   "date": "2026-12-11",
+   "type": "new",
+   "raceId": "indian-ocean-challenge-vientiane-marathon-2027",
+   "text": "New: Laos Vientiane Marathon (18 Feb) - small multi-lap marathon by the Mekong, part of the Indian Ocean Challenge, entry from US$60.",
+   "text_de": "Neu: Laos Vientiane Marathon (18. Feb.) - kleiner Rundenmarathon am Mekong im Rahmen der Indian Ocean Challenge, Startgeld ab 60 US$."
+  },
+  {
+   "date": "2026-12-11",
+   "type": "new",
+   "raceId": "indian-ocean-challenge-yangon-marathon-2027",
+   "text": "New: Myanmar Yangon Marathon (15 Feb) - 20-runner lap marathon around Kandawgyi Park, opener of the Indian Ocean Challenge, entry from US$60.",
+   "text_de": "Neu: Myanmar Yangon Marathon (15. Feb.) - Rundenmarathon mit 20 Startern um den Kandawgyi-Park, Auftakt der Indian Ocean Challenge, Startgeld ab 60 US$."
+  },
+  {
+   "date": "2026-12-11",
+   "type": "new",
+   "raceId": "scenic-half-marathon-chanthaburi-2027",
+   "text": "New: Scenic Half Marathon Chanthaburi (6 Jun) - flat coastal-countryside loop on Thailand's east coast, entry fee to be announced.",
+   "text_de": "Neu: Scenic Half Marathon Chanthaburi (6. Juni) - flache Runde zwischen Küste und Land an Thailands Ostküste, Startgeld wird noch bekanntgegeben."
   }
  ]
 }
