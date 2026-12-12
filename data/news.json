@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:00:00+07:00",
+ "updated": "2026-12-12T07:00:00+07:00",
  "items": [
   {
    "date": "2026-10-15",
@@ -217,76 +217,6 @@
    "raceId": "kochi-ryoma-marathon-2027",
    "text": "New: Kochi Ryoma Marathon (21 Feb) on Shikoku, ¥13,000, first come first served until 31 Oct.",
    "text_de": "Neu: Kochi Ryoma Marathon (21. Feb.) auf Shikoku, ¥13.000, Anmeldung nach Eingang bis 31. Okt."
-  },
-  {
-   "date": "2026-10-12",
-   "type": "closing",
-   "raceId": "vnexpress-hanoi-midnight-2026",
-   "text": "Hanoi Midnight early-bird prices end 15 Oct. Each distance goes up ₫130,000–200,000 after that.",
-   "text_de": "Die Frühbucherpreise für den Hanoi Midnight enden am 15. Okt. Danach steigt jede Distanz um ₫130.000–200.000."
-  },
-  {
-   "date": "2026-10-12",
-   "type": "closing",
-   "raceId": "angkor-wat-half-2026",
-   "text": "Angkor Wat Half Marathon registration closes 23 Oct. No late or race-day entries.",
-   "text_de": "Anmeldeschluss für den Angkor Wat Halbmarathon ist der 23. Okt. Keine Nach- oder Renntagsanmeldungen."
-  },
-  {
-   "date": "2026-10-12",
-   "type": "closing",
-   "raceId": "bangkok-marathon-2027",
-   "text": "Bangkok Marathon (10 Jan) registration closes 31 Oct, or earlier if it fills.",
-   "text_de": "Anmeldeschluss für den Bangkok Marathon (10. Jan.) ist der 31. Okt. – oder früher, falls ausgebucht."
-  },
-  {
-   "date": "2026-10-12",
-   "type": "price",
-   "raceId": "chiang-mai-marathon-2026",
-   "text": "Chiang Mai Marathon's current price step ends 31 Oct. Registration closes 20 Nov.",
-   "text_de": "Die aktuelle Preisstufe beim Chiang Mai Marathon endet am 31. Okt. Anmeldeschluss ist der 20. Nov."
-  },
-  {
-   "date": "2026-10-12",
-   "type": "sold_out",
-   "raceId": "amazing-thailand-marathon-bangkok-2026",
-   "text": "Amazing Thailand Marathon Bangkok (29 Nov) is sold out.",
-   "text_de": "Der Amazing Thailand Marathon Bangkok (29. Nov.) ist ausverkauft."
-  },
-  {
-   "date": "2026-10-12",
-   "type": "closing",
-   "raceId": "osaka-marathon-2027",
-   "text": "Osaka Marathon charity entries close 19 Oct. The general lottery is already closed.",
-   "text_de": "Charity-Startplätze für den Osaka Marathon gibt es nur noch bis 19. Okt. Die Lotterie ist bereits geschlossen."
-  },
-  {
-   "date": "2026-10-12",
-   "type": "new",
-   "raceId": "okinawa-marathon-2027",
-   "text": "New: Okinawa Marathon (21 Feb) has entries open until 13 Dec, from ¥11,000.",
-   "text_de": "Neu: Für den Okinawa Marathon (21. Feb.) ist die Anmeldung bis 13. Dez. offen, ab ¥11.000."
-  },
-  {
-   "date": "2026-10-12",
-   "type": "closing",
-   "raceId": "sydney-marathon-2027",
-   "text": "Sydney Marathon 2027 ballot closes 19 Oct.",
-   "text_de": "Das Los-Verfahren für den Sydney Marathon 2027 endet am 19. Okt."
-  },
-  {
-   "date": "2026-10-12",
-   "type": "opened",
-   "raceId": "chicago-marathon-2027",
-   "text": "Chicago Marathon 2027 lottery is open until 29 Oct.",
-   "text_de": "Die Lotterie für den Chicago Marathon 2027 ist bis 29. Okt. offen."
-  },
-  {
-   "date": "2026-10-12",
-   "type": "opened",
-   "raceId": "berlin-marathon-2027",
-   "text": "Berlin Marathon 2027 lottery is open until 12 Nov.",
-   "text_de": "Die Lotterie für den Berlin-Marathon 2027 ist bis 12. Nov. offen."
   },
   {
    "date": "2026-10-16",
@@ -2065,6 +1995,34 @@
    "raceId": "scenic-half-marathon-chanthaburi-2027",
    "text": "New: Scenic Half Marathon Chanthaburi (6 Jun) - flat coastal-countryside loop on Thailand's east coast, entry fee to be announced.",
    "text_de": "Neu: Scenic Half Marathon Chanthaburi (6. Juni) - flache Runde zwischen Küste und Land an Thailands Ostküste, Startgeld wird noch bekanntgegeben."
+  },
+  {
+   "date": "2026-12-12",
+   "type": "sold_out",
+   "raceId": "nakhonsawan-dragon-run-2027",
+   "text": "Nakhonsawan Dragon Run (14 Feb 2027): registration is now shown as closed on RUNLAH, two months before race day.",
+   "text_de": "Nakhonsawan Dragon Run (14. Feb. 2027): Die Anmeldung wird auf RUNLAH bereits als geschlossen angezeigt, zwei Monate vor dem Renntag."
+  },
+  {
+   "date": "2026-12-12",
+   "type": "sold_out",
+   "raceId": "tamba-sasayama-abc-marathon-2027",
+   "text": "Tamba-Sasayama ABC Marathon (7 Mar 2027) sold out on 10 Dec 2026 when all 10,000 full-marathon places were taken; only RUNNET bib transfers remain until 22 Dec.",
+   "text_de": "Der Tamba-Sasayama ABC Marathon (7. März 2027) ist seit dem 10. Dez. 2026 ausgebucht, alle 10.000 Marathonplätze sind vergeben; bis 22. Dez. gibt es nur noch Startplatzübertragungen über RUNNET."
+  },
+  {
+   "date": "2026-12-12",
+   "type": "new",
+   "raceId": "tacbo-run-2027",
+   "text": "New: tACbo Run 2027 (17 Jan) - dog-friendly half marathon on Makati's Ayala Avenue, entry from ₱1,000.",
+   "text_de": "Neu: tACbo Run 2027 (17. Jan.) - hundefreundlicher Halbmarathon auf der Ayala Avenue in Makati, Startgeld ab ₱1.000."
+  },
+  {
+   "date": "2026-12-12",
+   "type": "new",
+   "raceId": "cebu-pacific-run-as-juan-2027",
+   "text": "New: Cebu Pacific Run As Juan (31 Jan) - airline-themed 16K/10K by Manila Bay, registration open.",
+   "text_de": "Neu: Cebu Pacific Run As Juan (31. Jan.) - 16 und 10 km im Airline-Look an der Bucht von Manila, Anmeldung offen."
   }
  ]
 }
