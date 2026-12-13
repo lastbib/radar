@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:00:00+07:00",
+ "updated": "2026-12-13T07:00:00+07:00",
  "items": [
   {
    "date": "2026-10-15",
@@ -133,90 +133,6 @@
    "raceId": "kagawa-marathon-2027",
    "text": "New: Kagawa Marathon (21 Mar) in Takamatsu opens general entry on RUNNET on 15 Oct at 20:00 JST, first come, first served.",
    "text_de": "Neu: Der Kagawa Marathon (21. März) in Takamatsu öffnet die allgemeine Anmeldung auf RUNNET am 15. Okt. um 20:00 Uhr (JST), nach dem Prinzip „wer zuerst kommt“."
-  },
-  {
-   "date": "2026-10-13",
-   "type": "opened",
-   "raceId": "jaipur-marathon-2027",
-   "text": "AU Jaipur Marathon (14 Feb) registration is open until 5 Feb, from ₹599 plus GST.",
-   "text_de": "Die Anmeldung für den AU Jaipur Marathon (14. Feb.) ist bis 5. Feb. offen, ab ₹599 zzgl. GST."
-  },
-  {
-   "date": "2026-10-13",
-   "type": "price",
-   "raceId": "angkor-wat-half-2026",
-   "text": "Angkor Wat Half Marathon now costs US$70 (21K), US$55 (10K) and US$45 (5K) for foreigners until entries close on 23 Oct.",
-   "text_de": "Der Angkor Wat Halbmarathon kostet für Ausländer jetzt US$70 (21K), US$55 (10K) und US$45 (5K), Anmeldeschluss 23. Okt."
-  },
-  {
-   "date": "2026-10-13",
-   "type": "sold_out",
-   "raceId": "penang-bridge-marathon-2026",
-   "text": "Penang Bridge Marathon (13 Dec) is sold out; the last marathon slots closed 11 Oct.",
-   "text_de": "Der Penang Bridge Marathon (13. Dez.) ist ausverkauft; die letzten Marathonplätze gab es bis 11. Okt."
-  },
-  {
-   "date": "2026-10-13",
-   "type": "almost_full",
-   "raceId": "singapore-marathon-2026",
-   "text": "Singapore Marathon (6 Dec) has reopened entries: limited international marathon and half slots, 10K/5K until 31 Oct.",
-   "text_de": "Der Singapore Marathon (6. Dez.) hat die Anmeldung wieder geöffnet: wenige internationale Marathon- und Halbmarathonplätze, 10K/5K bis 31. Okt."
-  },
-  {
-   "date": "2026-10-13",
-   "type": "closing",
-   "raceId": "xiamen-marathon-2027",
-   "text": "Xiamen Marathon (10 Jan) ballot closes 14 Oct at 18:00 China time; results on 22 Oct.",
-   "text_de": "Die Lotterie für den Xiamen Marathon (10. Jan.) endet am 14. Okt. um 18 Uhr chinesischer Zeit; Ergebnisse am 22. Okt."
-  },
-  {
-   "date": "2026-10-13",
-   "type": "opened",
-   "raceId": "seoul-marathon-2027",
-   "text": "Seoul Marathon (21 Mar) overseas marathon entry is open until 30 Nov at US$150; a sub-5:00 marathon is required and the 10K is full.",
-   "text_de": "Für den Seoul Marathon (21. März) ist die Auslandsanmeldung bis 30. Nov. offen, US$150; nötig ist ein Marathon unter 5:00, der 10K ist ausgebucht."
-  },
-  {
-   "date": "2026-10-13",
-   "type": "closing",
-   "raceId": "kaohsiung-fubon-marathon-2027",
-   "text": "Kaohsiung Fubon Marathon registration closes 23 Oct.",
-   "text_de": "Anmeldeschluss für den Kaohsiung Fubon Marathon ist der 23. Okt."
-  },
-  {
-   "date": "2026-10-13",
-   "type": "new",
-   "raceId": "kaohsiung-fubon-marathon-2027",
-   "text": "New: Kaohsiung Fubon Marathon (10 Jan) with a new point-to-point course; entries close 23 Oct.",
-   "text_de": "Neu: Kaohsiung Fubon Marathon (10. Jan.) mit neuer Punkt-zu-Punkt-Strecke; Anmeldeschluss 23. Okt."
-  },
-  {
-   "date": "2026-10-13",
-   "type": "new",
-   "raceId": "vnexpress-marathon-hai-phong-2026",
-   "text": "New: VnExpress Marathon Hai Phong (27 Dec), a flat PB course; early-bird prices end 28 Oct.",
-   "text_de": "Neu: VnExpress Marathon Hai Phong (27. Dez.), flache Bestzeitstrecke; Frühbucherpreise bis 28. Okt."
-  },
-  {
-   "date": "2026-10-13",
-   "type": "new",
-   "raceId": "vizag-navy-marathon-2026",
-   "text": "New: Vizag Navy Marathon (13 Dec), AIMS-accredited, open with early-bird fees until 31 Oct.",
-   "text_de": "Neu: Vizag Navy Marathon (13. Dez.), AIMS-vermessen, Frühbucherpreise bis 31. Okt."
-  },
-  {
-   "date": "2026-10-13",
-   "type": "new",
-   "raceId": "scenic-marathon-nakhon-phanom-2026",
-   "text": "New: Scenic Marathon Nakhon Phanom (13 Dec) along the Mekong, entries until 31 Oct, from €22.",
-   "text_de": "Neu: Scenic Marathon Nakhon Phanom (13. Dez.) am Mekong, Anmeldung bis 31. Okt., ab €22."
-  },
-  {
-   "date": "2026-10-13",
-   "type": "new",
-   "raceId": "kochi-ryoma-marathon-2027",
-   "text": "New: Kochi Ryoma Marathon (21 Feb) on Shikoku, ¥13,000, first come first served until 31 Oct.",
-   "text_de": "Neu: Kochi Ryoma Marathon (21. Feb.) auf Shikoku, ¥13.000, Anmeldung nach Eingang bis 31. Okt."
   },
   {
    "date": "2026-10-16",
@@ -2023,6 +1939,55 @@
    "raceId": "cebu-pacific-run-as-juan-2027",
    "text": "New: Cebu Pacific Run As Juan (31 Jan) - airline-themed 16K/10K by Manila Bay, registration open.",
    "text_de": "Neu: Cebu Pacific Run As Juan (31. Jan.) - 16 und 10 km im Airline-Look an der Bucht von Manila, Anmeldung offen."
+  },
+  {
+   "date": "2026-12-13",
+   "type": "price",
+   "raceId": "danang-international-marathon-2027",
+   "text": "World's Marathons now lists the Danang International Marathon (21 Mar 2027) at €74/€66/€42 for 42K/21K/10K until 18 Jan 2027, and registration there closes on 5 Mar 2027.",
+   "text_de": "World's Marathons führt den Danang International Marathon (21. März 2027) jetzt bis zum 18. Jan. 2027 mit €74/€66/€42 für 42K/21K/10K, und die Anmeldung dort endet am 5. März 2027."
+  },
+  {
+   "date": "2026-12-13",
+   "type": "date_change",
+   "raceId": "vang-vieng-half-marathon-2027",
+   "text": "The Vangvieng Half Marathon 2027 is now listed for 14 February 2027 instead of 21 February, and registration closes on 13 February.",
+   "text_de": "Der Vangvieng Half Marathon 2027 ist jetzt für den 14. Februar 2027 statt den 21. Februar angesetzt; die Anmeldung schließt am 13. Februar."
+  },
+  {
+   "date": "2026-12-13",
+   "type": "new",
+   "raceId": "rakan-muda-half-marathon-selangor-2027",
+   "text": "New: Rakan Muda Half Marathon Series - Selangor Edition 2027 (31 Jan) - This Shah Alam race at Dataran Kemerdekaan kicks off a nationwide Rakan Muda half marathon series of ten events spread over ten months.",
+   "text_de": "Neu: Rakan Muda Half Marathon Series - Selangor Edition 2027 (31. Jan.) - Dieser Lauf am Dataran Kemerdekaan in Shah Alam eröffnet eine landesweite Rakan-Muda-Halbmarathonserie mit zehn Rennen in zehn Monaten."
+  },
+  {
+   "date": "2026-12-13",
+   "type": "new",
+   "raceId": "eastwest-dream-run-clark-2027",
+   "text": "New: EastWest Dream Run Clark (17 Jan) - The Clark leg was moved to January 2027 after a typhoon in September 2026 forced organisers to postpone it.",
+   "text_de": "Neu: EastWest Dream Run Clark (17. Jan.) - Die Etappe in Clark wurde auf Januar 2027 verschoben, nachdem ein Taifun im September 2026 die Veranstalter zur Absage gezwungen hatte."
+  },
+  {
+   "date": "2026-12-13",
+   "type": "new",
+   "raceId": "kuching-half-marathon-heritage-run-2027",
+   "text": "New: Kuching Half Marathon Heritage Run 2027 (18 Apr) - The race starts from Dewan Masyarakat on Jalan Padungan in Sarawak's capital, with the half marathon flagged off at 4am under a four-hour cut-off.",
+   "text_de": "Neu: Kuching Half Marathon Heritage Run 2027 (18. Apr.) - Start ist an der Dewan Masyarakat in der Jalan Padungan in Sarawaks Hauptstadt, der Halbmarathon beginnt um 4 Uhr mit vier Stunden Zeitlimit."
+  },
+  {
+   "date": "2026-12-13",
+   "type": "new",
+   "raceId": "sandakan-half-marathon-2027",
+   "text": "New: Sandakan Half Marathon 2027 (18 Apr) - The race starts at Kompleks Sukan Sandakan and is part of JomRun's 2027 Sabah half marathon series.",
+   "text_de": "Neu: Sandakan Half Marathon 2027 (18. Apr.) - Start ist am Kompleks Sukan Sandakan, das Rennen gehört zur Sabah-Halbmarathonserie 2027 von JomRun."
+  },
+  {
+   "date": "2026-12-13",
+   "type": "results",
+   "raceId": "abu-dhabi-marathon-2026",
+   "text": "Ethiopia's Chala Ketema Regasa won the 2026 ADNOC Abu Dhabi Marathon in 2:06:07, regaining his 2024 title, while Yeshi Kalayu Chekole led an Ethiopian women's podium sweep in 2:21:15.",
+   "text_de": "Der Äthiopier Chala Ketema Regasa gewann den ADNOC Abu Dhabi Marathon 2026 in 2:06:07 und holte sich damit seinen Titel von 2024 zurück; bei den Frauen siegte Yeshi Kalayu Chekole in 2:21:15 an der Spitze eines rein äthiopischen Podiums."
   }
  ]
 }

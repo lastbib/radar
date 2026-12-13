@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:00:00+07:00",
+ "updated": "2026-12-13T07:00:00+07:00",
  "note": "Past winners per race. Keyed by race id prefix (without year). Places listed as published by organisers or press; fill up to top 10 per gender when official results are readable.",
  "results": {
   "hcmc-marathon": {
@@ -1181,10 +1181,132 @@
    }
   },
   "abu-dhabi-marathon": {
-   "edition": "2025 (7th edition)",
-   "date": "2025-12-13",
-   "source": "https://www.watchathletics.com/page/7204/results-adnoc-abu-dhabi-marathon-2025",
-   "fullResults": "https://www.adnocabudhabimarathon.com",
+   "edition": "2026",
+   "date": "2026-12-12",
+   "source": "https://world-track.org/2026/12/abu-dhabi-marathon-2026-results-regasa-chekole/",
+   "fullResults": "https://mybestruns.com/results/ADNOCAbuDhabiMarathon",
+   "distances": {
+    "42K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Chala Ketema Regasa",
+       "c": "Ethiopia",
+       "t": "2:06:07"
+      },
+      {
+       "p": 2,
+       "n": "Boaz Kipkemei",
+       "c": "Kenya",
+       "t": "2:06:32"
+      },
+      {
+       "p": 3,
+       "n": "Negasa Dekeba Bikela",
+       "c": "Ethiopia",
+       "t": "2:07:12"
+      },
+      {
+       "p": 4,
+       "n": "Vitalis Kibiwott",
+       "c": "Kenya",
+       "t": "2:07:48"
+      },
+      {
+       "p": 5,
+       "n": "Kenneth Kiprop Kipkemoi",
+       "c": "Kenya",
+       "t": "2:08:06"
+      },
+      {
+       "p": 6,
+       "n": "Joel Kemboi Kimurer",
+       "c": "Kenya",
+       "t": "2:08:57"
+      },
+      {
+       "p": 7,
+       "n": "Abayneh Ayele Woldegiorgis",
+       "c": "Ethiopia",
+       "t": "2:09:31"
+      },
+      {
+       "p": 8,
+       "n": "Eliasa Kibet",
+       "c": "Kenya",
+       "t": "2:10:29"
+      },
+      {
+       "p": 9,
+       "n": "Edmealem Tadesse Kassa",
+       "c": "Ethiopia",
+       "t": "2:10:44"
+      },
+      {
+       "p": 10,
+       "n": "Kipkemoi Kiprono",
+       "c": "Kenya",
+       "t": "2:11:10"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Yeshi Kalayu Chekole",
+       "c": "Ethiopia",
+       "t": "2:21:15"
+      },
+      {
+       "p": 2,
+       "n": "Debash Kelali Desta",
+       "c": "Ethiopia",
+       "t": "2:22:12"
+      },
+      {
+       "p": 3,
+       "n": "Fikrte Wereta Admasu",
+       "c": "Ethiopia",
+       "t": "2:26:32"
+      },
+      {
+       "p": 4,
+       "n": "Vivian Jerono Kiplagat",
+       "c": "Kenya",
+       "t": "2:27:47"
+      },
+      {
+       "p": 5,
+       "n": "Aberu Mekuria Zennebe",
+       "c": "Ethiopia",
+       "t": "2:28:57"
+      },
+      {
+       "p": 6,
+       "n": "Linet Chepkwemoi Masai",
+       "c": "Kenya",
+       "t": "2:29:34"
+      },
+      {
+       "p": 8,
+       "n": "Helah Jelagat Kiprop",
+       "c": "Kenya",
+       "t": "2:35:46"
+      },
+      {
+       "p": 9,
+       "n": "Mestu Sirabzu Zega",
+       "c": "Ethiopia",
+       "t": "2:41:53"
+      },
+      {
+       "p": 10,
+       "n": "Veronica Nyaruai Wanjiru",
+       "c": "Kenya",
+       "t": "2:46:51"
+      }
+     ]
+    }
+   },
    "records": {
     "men": {
      "t": "2:04:40",
@@ -1197,134 +1319,6 @@
      "n": "Brigid Kosgei",
      "c": "Kenya",
      "y": 2023
-    }
-   },
-   "distances": {
-    "42K": {
-     "men": [
-      {
-       "p": 1,
-       "n": "Kaan Kigen Özbilen",
-       "c": "Turkey",
-       "t": "2:07:27"
-      },
-      {
-       "p": 2,
-       "n": "Asrar Hiyrden Abderehman",
-       "c": "Ethiopia",
-       "t": "2:08:09"
-      },
-      {
-       "p": 3,
-       "n": "Kenneth Kiprop Kipkemoi",
-       "c": "Kenya",
-       "t": "2:08:32"
-      },
-      {
-       "p": 4,
-       "n": "Mike Kiptum Boit",
-       "c": "Kenya",
-       "t": "2:09:58"
-      },
-      {
-       "p": 5,
-       "n": "Melesa Solomon Kibret",
-       "c": "Ethiopia",
-       "t": "2:10:26"
-      },
-      {
-       "p": 6,
-       "n": "Thabang Mosiako",
-       "c": "South Africa",
-       "t": "2:10:49"
-      },
-      {
-       "p": 7,
-       "n": "Abayneh Degu Tsehay",
-       "c": "Ethiopia",
-       "t": "2:10:56"
-      },
-      {
-       "p": 8,
-       "n": "Derese Reta Tsega",
-       "c": "Ethiopia",
-       "t": "2:10:59"
-      },
-      {
-       "p": 9,
-       "n": "Zebene Bekele",
-       "c": "Ethiopia",
-       "t": "2:11:00"
-      },
-      {
-       "p": 10,
-       "n": "Birhanu Demisie",
-       "c": "Ethiopia",
-       "t": "2:11:03"
-      }
-     ],
-     "women": [
-      {
-       "p": 1,
-       "n": "Catherine Reline Amanang'ole",
-       "c": "Kenya",
-       "t": "2:21:17"
-      },
-      {
-       "p": 2,
-       "n": "Edna Kiplagat",
-       "c": "Kenya",
-       "t": "2:25:07"
-      },
-      {
-       "p": 3,
-       "n": "Burtukan Yifru Bekele",
-       "c": "Ethiopia",
-       "t": "2:25:25"
-      },
-      {
-       "p": 4,
-       "n": "Dolshi Tesfu Teklegergish",
-       "c": "Eritrea",
-       "t": "2:26:55"
-      },
-      {
-       "p": 5,
-       "n": "Fatima Ezzahra Gardadi",
-       "c": "Morocco",
-       "t": "2:27:01"
-      },
-      {
-       "p": 6,
-       "n": "Azmera Abreha Gdey",
-       "c": "Ethiopia",
-       "t": "2:27:50"
-      },
-      {
-       "p": 7,
-       "n": "Pascalia Chepkogei",
-       "c": "Kenya",
-       "t": "2:28:07"
-      },
-      {
-       "p": 8,
-       "n": "Sandrafelis Chebet Tuei",
-       "c": "Kenya",
-       "t": "2:28:15"
-      },
-      {
-       "p": 9,
-       "n": "Meskerem Assefa Wondimagegn",
-       "c": "Ethiopia",
-       "t": "2:28:41"
-      },
-      {
-       "p": 10,
-       "n": "Emmah Cheruto Ndiwa",
-       "c": "Kenya",
-       "t": "2:29:02"
-      }
-     ]
     }
    }
   },
@@ -7347,6 +7341,140 @@
        "n": "綾木 由美加",
        "c": "",
        "t": "3:27:11"
+      }
+     ]
+    }
+   }
+  },
+  "gifu-half-marathon": {
+   "edition": "2026",
+   "date": "2026-04-26",
+   "source": "https://athleticsillustrated.com/kenya-sweeps-gifu-half-marathon-as-nyaboke-omare-and-patrick-mosin-win/",
+   "fullResults": "https://athleticsillustrated.com/kenya-sweeps-gifu-half-marathon-as-nyaboke-omare-and-patrick-mosin-win/",
+   "distances": {
+    "21K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Patrick Mosin",
+       "c": "Kenya",
+       "t": "1:00:35"
+      },
+      {
+       "p": 2,
+       "n": "Boniface Mulwa",
+       "c": "Kenya",
+       "t": "1:00:36"
+      },
+      {
+       "p": 3,
+       "n": "Geofry Toroitich Kipchumba",
+       "c": "Kenya",
+       "t": "1:00:37"
+      },
+      {
+       "p": 4,
+       "n": "Kiprono Sitonik",
+       "c": "Kenya",
+       "t": "1:00:38"
+      },
+      {
+       "p": 5,
+       "n": "Stephen Muthini",
+       "c": "Kenya",
+       "t": "1:00:38"
+      },
+      {
+       "p": 6,
+       "n": "Shoki Yamaguchi",
+       "c": "Japan",
+       "t": "1:00:46"
+      },
+      {
+       "p": 7,
+       "n": "James Mwanzia Mutuku",
+       "c": "Kenya",
+       "t": "1:01:17"
+      },
+      {
+       "p": 8,
+       "n": "Richard Yator",
+       "c": "Kenya",
+       "t": "1:01:18"
+      },
+      {
+       "p": 9,
+       "n": "Brian Kiptoo",
+       "c": "Kenya",
+       "t": "1:01:35"
+      },
+      {
+       "p": 10,
+       "n": "Festus Kiprono Cheruiyot",
+       "c": "Kenya",
+       "t": "1:01:42"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Dolphine Nyaboke Omare",
+       "c": "Kenya",
+       "t": "1:07:04"
+      },
+      {
+       "p": 2,
+       "n": "Janeth Nyiva Mutungi",
+       "c": "Kenya",
+       "t": "1:07:06"
+      },
+      {
+       "p": 3,
+       "n": "Agnes Mwikali Mutuku",
+       "c": "Kenya",
+       "t": "1:07:24"
+      },
+      {
+       "p": 4,
+       "n": "Winnie Jepkosgei Kimutai",
+       "c": "Kenya",
+       "t": "1:08:10"
+      },
+      {
+       "p": 5,
+       "n": "Virginia Nyambura",
+       "c": "Kenya",
+       "t": "1:08:31"
+      },
+      {
+       "p": 6,
+       "n": "Gladys Chepkurui",
+       "c": "Kenya",
+       "t": "1:09:07"
+      },
+      {
+       "p": 7,
+       "n": "Soukaina Atanane",
+       "c": "Morocco",
+       "t": "1:09:55"
+      },
+      {
+       "p": 8,
+       "n": "Esther Muthoni",
+       "c": "Kenya",
+       "t": "1:10:05"
+      },
+      {
+       "p": 9,
+       "n": "Kana Kobayashi",
+       "c": "Japan",
+       "t": "1:10:43"
+      },
+      {
+       "p": 10,
+       "n": "Mizuki Matsuda",
+       "c": "Japan",
+       "t": "1:11:05"
       }
      ]
     }
