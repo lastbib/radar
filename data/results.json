@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:00:00+07:00",
+ "updated": "2026-12-15T07:00:00+07:00",
  "note": "Past winners per race. Keyed by race id prefix (without year). Places listed as published by organisers or press; fill up to top 10 per gender when official results are readable.",
  "results": {
   "hcmc-marathon": {
@@ -7495,6 +7495,140 @@
        "n": "H.M Shamini Herath",
        "c": "Sri Lanka",
        "t": ""
+      }
+     ]
+    }
+   }
+  },
+  "bodh-gaya-marathon": {
+   "edition": "2026",
+   "date": "2026-02-01",
+   "source": "https://ibcworld.org/events/view/161",
+   "fullResults": "",
+   "distances": {
+    "42K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Aakash Kumar",
+       "c": "",
+       "t": "2:33:06"
+      },
+      {
+       "p": 2,
+       "n": "Gulshan Dungdung",
+       "c": "",
+       "t": "2:38:52"
+      },
+      {
+       "p": 3,
+       "n": "Kunal Arya",
+       "c": "",
+       "t": "2:46:27"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Asha Singh",
+       "c": "",
+       "t": "4:49:14"
+      },
+      {
+       "p": 2,
+       "n": "Jin Yu",
+       "c": "",
+       "t": "5:35:08"
+      },
+      {
+       "p": 3,
+       "n": "Elena Alekseevna Tarasova",
+       "c": "",
+       "t": "5:53:46"
+      }
+     ]
+    },
+    "21K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Pankaj Kumar",
+       "c": "",
+       "t": "1:07:31"
+      },
+      {
+       "p": 2,
+       "n": "Ravi Kumar Pal",
+       "c": "",
+       "t": "1:12:15"
+      },
+      {
+       "p": 3,
+       "n": "Pawan Singh",
+       "c": "",
+       "t": "1:15:39"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Puja Singh",
+       "c": "",
+       "t": "1:23:32"
+      },
+      {
+       "p": 2,
+       "n": "Shivani Kumari",
+       "c": "",
+       "t": "1:30:54"
+      },
+      {
+       "p": 3,
+       "n": "Anvita Verma",
+       "c": "",
+       "t": "1:37:30"
+      }
+     ]
+    },
+    "10K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Abhishek",
+       "c": "",
+       "t": "33:00"
+      },
+      {
+       "p": 2,
+       "n": "Bikash Kumar",
+       "c": "",
+       "t": "33:58"
+      },
+      {
+       "p": 3,
+       "n": "Vikash Kumar",
+       "c": "",
+       "t": "36:50"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Sadhana Yadav",
+       "c": "",
+       "t": "39:45"
+      },
+      {
+       "p": 2,
+       "n": "Kamani Kumari",
+       "c": "",
+       "t": "43:59"
+      },
+      {
+       "p": 3,
+       "n": "Tanuja Kumari",
+       "c": "",
+       "t": "50:35"
       }
      ]
     }
