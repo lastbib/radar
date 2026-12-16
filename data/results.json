@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:00:00+07:00",
+ "updated": "2026-12-16T07:00:00+07:00",
  "note": "Past winners per race. Keyed by race id prefix (without year). Places listed as published by organisers or press; fill up to top 10 per gender when official results are readable.",
  "results": {
   "hcmc-marathon": {
@@ -1748,10 +1748,138 @@
    "distances": {}
   },
   "ras-al-khaimah-half": {
-   "edition": "",
-   "date": "",
-   "source": "https://fatmarathoner.com/ras-al-khaimah-half-marathon-guide/",
-   "fullResults": "",
+   "edition": "2026 (19th edition)",
+   "date": "2026-02-14",
+   "source": "https://www.watchathletics.com/article/13610/kamworor-dominates-rak-half-marathon-in-triumphant-return",
+   "fullResults": "https://worldathletics.org/competition/calendar-results/results/7237781",
+   "distances": {
+    "21K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Geoffrey Kamworor",
+       "c": "Kenya",
+       "t": "58:14"
+      },
+      {
+       "p": 2,
+       "n": "Birhanu Balew",
+       "c": "Bahrain",
+       "t": "58:23"
+      },
+      {
+       "p": 3,
+       "n": "Gideon Rono",
+       "c": "Kenya",
+       "t": "58:38"
+      },
+      {
+       "p": 4,
+       "n": "Jemal Mekonen",
+       "c": "Ethiopia",
+       "t": "58:55"
+      },
+      {
+       "p": 5,
+       "n": "Samwel Masai",
+       "c": "Kenya",
+       "t": "58:59"
+      },
+      {
+       "p": 6,
+       "n": "Benjamin Ratsim",
+       "c": "Tanzania",
+       "t": "59:56"
+      },
+      {
+       "p": 7,
+       "n": "Jirata Dinki",
+       "c": "Ethiopia",
+       "t": "59:57"
+      },
+      {
+       "p": 8,
+       "n": "Yismaw Dillu",
+       "c": "Ethiopia",
+       "t": "1:00:05"
+      },
+      {
+       "p": 9,
+       "n": "Brian Kibor",
+       "c": "Kenya",
+       "t": "1:00:07"
+      },
+      {
+       "p": 10,
+       "n": "Mao Ako",
+       "c": "Tanzania",
+       "t": "1:00:20"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Asmarech Anley",
+       "c": "Ethiopia",
+       "t": "1:07:22"
+      },
+      {
+       "p": 2,
+       "n": "Melknat Wudu",
+       "c": "Ethiopia",
+       "t": "1:07:27"
+      },
+      {
+       "p": 3,
+       "n": "Magdalena Shauri",
+       "c": "Tanzania",
+       "t": "1:07:32"
+      },
+      {
+       "p": 4,
+       "n": "Jesca Chelangat",
+       "c": "Kenya",
+       "t": "1:07:33"
+      },
+      {
+       "p": 5,
+       "n": "Cynthia Chepkwony",
+       "c": "Kenya",
+       "t": "1:07:35"
+      },
+      {
+       "p": 6,
+       "n": "Aselef Kassie",
+       "c": "Ethiopia",
+       "t": "1:07:47"
+      },
+      {
+       "p": 7,
+       "n": "Gete Alemayehu",
+       "c": "Ethiopia",
+       "t": "1:08:43"
+      },
+      {
+       "p": 8,
+       "n": "Margret Chacha",
+       "c": "Kenya",
+       "t": "1:08:57"
+      },
+      {
+       "p": 9,
+       "n": "Emebet Kebede",
+       "c": "Ethiopia",
+       "t": "1:09:11"
+      },
+      {
+       "p": 10,
+       "n": "Addise Cheklu",
+       "c": "Ethiopia",
+       "t": "1:10:01"
+      }
+     ]
+    }
+   },
    "records": {
     "men": {
      "t": "57:56",
@@ -1765,8 +1893,7 @@
      "c": "Ethiopia",
      "y": 2022
     }
-   },
-   "distances": {}
+   }
   },
   "singapore-marathon": {
    "edition": "2026",
@@ -7629,6 +7756,244 @@
        "n": "Tanuja Kumari",
        "c": "",
        "t": "50:35"
+      }
+     ]
+    }
+   }
+  },
+  "langkawi-international-half-marathon": {
+   "edition": "2026 (5th edition)",
+   "date": "2026-12-12",
+   "source": "https://fatmarathoner.com/langkawi-half-marathon-2026-results/",
+   "fullResults": "https://my.raceresult.com/435986/results",
+   "distances": {
+    "21K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "James Ndung'u Kahura",
+       "c": "Kenya",
+       "t": "1:06:42"
+      },
+      {
+       "p": 2,
+       "n": "Samson Karega Kamau",
+       "c": "Kenya",
+       "t": "1:10:18"
+      },
+      {
+       "p": 3,
+       "n": "Onesmus Muasya Martin",
+       "c": "Kenya",
+       "t": "1:10:42"
+      },
+      {
+       "p": 4,
+       "n": "Sanjay Manimaran",
+       "c": "Malaysia",
+       "t": "1:10:49"
+      },
+      {
+       "p": 5,
+       "n": "Muhammad AR Daniswara B",
+       "c": "Indonesia",
+       "t": "1:12:22"
+      },
+      {
+       "p": 6,
+       "n": "Mizan Zundulloh",
+       "c": "Indonesia",
+       "t": "1:13:30"
+      },
+      {
+       "p": 7,
+       "n": "Ruzaini Mahadi",
+       "c": "Brunei",
+       "t": "1:13:36"
+      },
+      {
+       "p": 8,
+       "n": "Sardianus Sanam",
+       "c": "Indonesia",
+       "t": "1:13:42"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Anabell Cordero Rovelo",
+       "c": "Mexico",
+       "t": "1:30:10"
+      },
+      {
+       "p": 2,
+       "n": "Lee Siok Chin",
+       "c": "Malaysia",
+       "t": "1:36:45"
+      },
+      {
+       "p": 3,
+       "n": "Nor Halizah Md Yusup",
+       "c": "Malaysia",
+       "t": "1:37:31"
+      },
+      {
+       "p": 4,
+       "n": "Jing Jing Tiew",
+       "c": "Malaysia",
+       "t": "1:37:47"
+      },
+      {
+       "p": 5,
+       "n": "Yee Ling Yap",
+       "c": "Malaysia",
+       "t": "1:39:53"
+      },
+      {
+       "p": 6,
+       "n": "Lim Set Hiang",
+       "c": "Malaysia",
+       "t": "1:43:52"
+      },
+      {
+       "p": 7,
+       "n": "Su Ai Jing",
+       "c": "Malaysia",
+       "t": "1:44:48"
+      },
+      {
+       "p": 8,
+       "n": "Amber McIlraith",
+       "c": "United States",
+       "t": "1:45:26"
+      }
+     ]
+    }
+   }
+  },
+  "jakarta-running-festival": {
+   "edition": "2026",
+   "date": "2026-10-24",
+   "source": "https://www.watchathletics.com/page/8218/results-jakarta-half-marathon-2026",
+   "fullResults": "",
+   "distances": {
+    "21K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Vincent Kipkemoi Ngetich",
+       "c": "Kenya",
+       "t": "1:01:04"
+      },
+      {
+       "p": 2,
+       "n": "Gideon Kiprotich Rop",
+       "c": "Kenya",
+       "t": "1:02:30"
+      },
+      {
+       "p": 3,
+       "n": "Bernard Wambua",
+       "c": "Kenya",
+       "t": "1:05:05"
+      },
+      {
+       "p": 4,
+       "n": "James Kahura",
+       "c": "Kenya",
+       "t": "1:05:22"
+      },
+      {
+       "p": 5,
+       "n": "Sammy Kiprop Kitwara",
+       "c": "Kenya",
+       "t": "1:06:03"
+      },
+      {
+       "p": 6,
+       "n": "Rikki Marthin Luther Simbolon",
+       "c": "Indonesia",
+       "t": "1:08:05"
+      },
+      {
+       "p": 7,
+       "n": "Semir Naser Sherif",
+       "c": "Ethiopia",
+       "t": "1:08:20"
+      },
+      {
+       "p": 8,
+       "n": "Pandu Sukarya",
+       "c": "Indonesia",
+       "t": "1:08:56"
+      },
+      {
+       "p": 9,
+       "n": "Syamsuddin Massa",
+       "c": "Indonesia",
+       "t": "1:08:59"
+      },
+      {
+       "p": 10,
+       "n": "Nur Shodiq",
+       "c": "Indonesia",
+       "t": "1:11:04"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Margaret Chelimo Kipkemboi",
+       "c": "Kenya",
+       "t": "1:08:09"
+      },
+      {
+       "p": 2,
+       "n": "Stella Chesang",
+       "c": "Uganda",
+       "t": "1:10:29"
+      },
+      {
+       "p": 3,
+       "n": "Naomi Chepngeno",
+       "c": "Kenya",
+       "t": "1:11:37"
+      },
+      {
+       "p": 4,
+       "n": "Rebecca Chelangat",
+       "c": "Uganda",
+       "t": "1:12:46"
+      },
+      {
+       "p": 5,
+       "n": "Linet Chepkwemoi Barasa Masai",
+       "c": "Kenya",
+       "t": "1:13:03"
+      },
+      {
+       "p": 6,
+       "n": "Odekta Elvina Naibaho",
+       "c": "Indonesia",
+       "t": "1:13:55"
+      },
+      {
+       "p": 7,
+       "n": "Nefriana Ariance Daik",
+       "c": "Indonesia",
+       "t": "1:19:59"
+      },
+      {
+       "p": 8,
+       "n": "Martina Ayu Pratiwi",
+       "c": "Indonesia",
+       "t": "1:25:08"
+      },
+      {
+       "p": 9,
+       "n": "Gladys Fabiola Christanto",
+       "c": "Indonesia",
+       "t": "1:26:51"
       }
      ]
     }
