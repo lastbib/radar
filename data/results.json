@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:00:00+07:00",
+ "updated": "2026-12-17T07:00:00+07:00",
  "note": "Past winners per race. Keyed by race id prefix (without year). Places listed as published by organisers or press; fill up to top 10 per gender when official results are readable.",
  "results": {
   "hcmc-marathon": {
@@ -7994,6 +7994,49 @@
        "n": "Gladys Fabiola Christanto",
        "c": "Indonesia",
        "t": "1:26:51"
+      }
+     ]
+    }
+   }
+  },
+  "twincity-marathon": {
+   "edition": "2026",
+   "date": "2026-01-17",
+   "source": "https://www.utusan.com.my/terkini/2026/01/lebih-21000-sertai-twincity-marathon-2026/",
+   "fullResults": "",
+   "note": "Held 17-18 January 2026 in Putrajaya and Cyberjaya. Open-category winners only, as published by Utusan Malaysia and Kosmo; separate International category won by Kazuto Sato and Vu Khanh Linh (42K) and David Kibet and Nami Kanai (21K), no times given. Nationalities and 21K times not stated in the sources.",
+   "distances": {
+    "42K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Muhamad Haziq Hamzah",
+       "c": "",
+       "t": "2:41:41"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Noor Pamela Musa",
+       "c": "",
+       "t": "3:13:05"
+      }
+     ]
+    },
+    "21K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Wan Azizul Wan Rosley",
+       "c": ""
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Chua Khit Yeng",
+       "c": ""
       }
      ]
     }
