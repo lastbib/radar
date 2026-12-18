@@ -8041,6 +8041,52 @@
      ]
     }
    }
+  },
+  "jammu-half-marathon": {
+   "edition": "2026",
+   "date": "2026-03-29",
+   "source": "https://theprint.in/sport/jammu-marathon-reflects-transformative-changes-witnessed-in-j-k-since-2019-lg/2891632",
+   "fullResults": "https://jammuvirasat.com/?p=11943",
+   "distances": {
+    "21K": {
+     "men": [
+      {
+       "p": 1,
+       "n": "Yeneblo Biyazen Alehegn",
+       "c": "Ethiopia",
+       "t": "1:05:04"
+      },
+      {
+       "p": 2,
+       "n": "Gadisa Assefa Ragasa",
+       "t": "1:05:05"
+      },
+      {
+       "p": 3,
+       "n": "Enos Kipruto Saat",
+       "t": "1:05:08"
+      }
+     ],
+     "women": [
+      {
+       "p": 1,
+       "n": "Croline Jeruto Chesir",
+       "c": "Kenya",
+       "t": "1:14:50"
+      },
+      {
+       "p": 2,
+       "n": "Selamawit Tena Geda",
+       "t": "1:14:53"
+      },
+      {
+       "p": 3,
+       "n": "Lelise Tegegne Wakweya",
+       "t": "1:14:59"
+      }
+     ]
+    }
+   }
   }
  }
 }
