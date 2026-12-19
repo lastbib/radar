@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-19T07:00:00+07:00",
+ "updated": "2026-12-20T07:45:00+07:00",
  "items": [
-  {
-   "date": "2026-10-20",
-   "type": "new",
-   "raceId": "amazing-chiang-rai-marathon-2027",
-   "text": "New: Amazing Chiang Rai Marathon (31 Jan) - flat course past the White and Blue Temples in cool northern mornings, entries from about €16.",
-   "text_de": "Neu: Amazing Chiang Rai Marathon (31. Jan.) - flache Strecke vorbei am Weißen und Blauen Tempel bei kühlen Morgentemperaturen im Norden, Startplätze ab ca. 16 €."
-  },
-  {
-   "date": "2026-10-20",
-   "type": "new",
-   "raceId": "tcs-world-10k-bengaluru-2027",
-   "text": "New: TCS World 10K Bengaluru (25 Apr) - India's World Athletics Gold Label 10K, registration opens later.",
-   "text_de": "Neu: TCS World 10K Bengaluru (25. Apr.) - Indiens 10-km-Lauf mit World-Athletics-Gold-Label, die Anmeldung öffnet später."
-  },
   {
    "date": "2026-10-21",
    "type": "opened",
@@ -1827,6 +1813,69 @@
    "raceId": "run2cure-marathon-2027",
    "text": "New: Run2Cure Marathon Mumbai (31 Jan 2027) - registration is open on District with entries from ₹240.",
    "text_de": "Neu: Run2Cure Marathon Mumbai (31. Jan. 2027) - die Anmeldung auf District ist offen, Startplätze ab 240 ₹."
+  },
+  {
+   "date": "2026-12-20",
+   "type": "closing",
+   "raceId": "dubai-marathon-2027",
+   "text": "Registration for the Dubai Marathon (17 January 2027) is listed as closing on 3 January 2027 on World's Marathons, so enter soon via the official site.",
+   "text_de": "Die Anmeldung zum Dubai Marathon (17. Januar 2027) endet laut World's Marathons am 3. Januar 2027, also melde dich bald über die offizielle Website an."
+  },
+  {
+   "date": "2026-12-20",
+   "type": "closing",
+   "raceId": "i-run-goa-marathon-2027",
+   "text": "Registration for the I-Run Goa Marathon (10 Jan 2027) closes on 3 Jan 2027; tickets are sold through District from ₹799.",
+   "text_de": "Die Anmeldung zum I-Run Goa Marathon (10. Jan. 2027) schließt am 3. Jan. 2027; Tickets gibt es über District ab 799 ₹."
+  },
+  {
+   "date": "2026-12-20",
+   "type": "price",
+   "raceId": "bac-ninh-legacy-marathon-2027",
+   "text": "Bắc Ninh Legacy Marathon (10 Jan 2027) has a 'Welcome 2027' promo until 31 Dec 2026: ₫589,000 for the marathon or half and ₫489,000 for the 10K or 5K, below the late fees.",
+   "text_de": "Der Bắc Ninh Legacy Marathon (10. Jan. 2027) bietet bis 31. Dez. 2026 einen „Willkommen 2027“-Aktionspreis: ₫589.000 für Marathon oder Halbmarathon und ₫489.000 für 10 km oder 5 km, günstiger als die Spätmeldegebühren."
+  },
+  {
+   "date": "2026-12-20",
+   "type": "closing",
+   "raceId": "danang-international-marathon-2027",
+   "text": "The current World's Marathons price step for the Danang International Marathon (21 Mar 2027) now ends on 21 Dec 2026 (€75 marathon, €66 half, €42 10K, €16 5K), and registration there closes on 23 Feb 2027.",
+   "text_de": "Die aktuelle Preisstufe bei World's Marathons für den Danang International Marathon (21. März 2027) endet jetzt am 21. Dez. 2026 (€75 Marathon, €66 Halbmarathon, €42 für 10 km, €16 für 5 km), die Anmeldung dort schließt am 23. Feb. 2027."
+  },
+  {
+   "date": "2026-12-20",
+   "type": "new",
+   "raceId": "ahmedabad-half-marathon-2027",
+   "text": "New: Ahmedabad Half Marathon (7 Mar) - inaugural riverfront race on the Sabarmati, entries open now from ₹1,424 with the current discount.",
+   "text_de": "Neu: Ahmedabad Half Marathon (7. März) - erste Ausgabe an der Sabarmati-Uferpromenade, Anmeldung offen, mit aktuellem Rabatt ab ₹1.424."
+  },
+  {
+   "date": "2026-12-20",
+   "type": "new",
+   "raceId": "namma-hejje-bengaluru-half-marathon-2027",
+   "text": "New: Namma Hejje Bengaluru Half Marathon (21 Feb) - first edition by Turahalli Forest, ticket sales open soon.",
+   "text_de": "Neu: Namma Hejje Bengaluru Half Marathon (21. Feb.) - erste Ausgabe am Turahalli-Wald, der Ticketverkauf startet bald."
+  },
+  {
+   "date": "2026-12-20",
+   "type": "new",
+   "raceId": "gmi-mini-marathon-2027",
+   "text": "New: GMI Mini Marathon (28 Feb) - small campus 10K in southern Bangkok, entries from ฿600 until 31 Jan.",
+   "text_de": "Neu: GMI Mini Marathon (28. Feb.) - kleiner Campus-Zehner im Süden Bangkoks, Startplätze ab ฿600 bis 31. Jan."
+  },
+  {
+   "date": "2026-12-20",
+   "type": "new",
+   "raceId": "miri-half-marathon-2027",
+   "text": "New: Miri Half Marathon (4 Jul) - pre-dawn half in Sarawak's oil town, super early bird entries on sale now.",
+   "text_de": "Neu: Miri Half Marathon (4. Juli) - Halbmarathon vor Sonnenaufgang in Sarawaks Ölstadt, Super-Early-Bird-Startplätze jetzt erhältlich."
+  },
+  {
+   "date": "2026-12-20",
+   "type": "new",
+   "raceId": "cybercity-half-marathon-2027",
+   "text": "New: Cybercity Half Marathon (4 Apr) - 4am start in Cyberjaya south of Kuala Lumpur, entries open on JomRun.",
+   "text_de": "Neu: Cybercity Half Marathon (4. Apr.) - Start um 4 Uhr in Cyberjaya südlich von Kuala Lumpur, Anmeldung bei JomRun offen."
   }
  ]
 }
