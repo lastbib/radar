@@ -1,76 +1,6 @@
 {
- "updated": "2026-12-18T07:00:00+07:00",
+ "updated": "2026-12-19T07:00:00+07:00",
  "items": [
-  {
-   "date": "2026-10-19",
-   "type": "closing",
-   "raceId": "osaka-marathon-2027",
-   "text": "Osaka Marathon overseas charity entry closes today, 19 October at 17:00 JST, or sooner if the places run out.",
-   "text_de": "Die Charity-Anmeldung für ausländische Läufer beim Osaka-Marathon endet heute, am 19. Oktober um 17:00 Uhr japanischer Zeit, oder früher, wenn die Plätze vergeben sind."
-  },
-  {
-   "date": "2026-10-19",
-   "type": "closing",
-   "raceId": "angkor-wat-half-2026",
-   "text": "Registration for the Angkor Wat International Half Marathon closes on 23 October, with no late or race-day entries.",
-   "text_de": "Die Anmeldung zum Angkor Wat International Half Marathon endet am 23. Oktober – Nachmeldungen am Renntag gibt es nicht."
-  },
-  {
-   "date": "2026-10-19",
-   "type": "closing",
-   "raceId": "kaohsiung-fubon-marathon-2027",
-   "text": "Registration for the Kaohsiung Fubon Marathon closes on 23 October, or earlier if the places run out.",
-   "text_de": "Die Anmeldung zum Kaohsiung Fubon Marathon endet am 23. Oktober oder schon früher, wenn alle Plätze vergeben sind."
-  },
-  {
-   "date": "2026-10-19",
-   "type": "closing",
-   "raceId": "sydney-marathon-2027",
-   "text": "The TCS Sydney Marathon 2027 ballot closed on 19 October; selected runners will be told on 3 November.",
-   "text_de": "Die Losverlosung für den TCS Sydney Marathon 2027 ist am 19. Oktober zu Ende gegangen; die Ausgelosten erfahren es am 3. November."
-  },
-  {
-   "date": "2026-10-19",
-   "type": "closing",
-   "raceId": "bangkok-marathon-2027",
-   "text": "Registration for the Bangkok Marathon on 10 January 2027 closes on 31 October, or earlier if entries fill up.",
-   "text_de": "Die Anmeldung zum Bangkok Marathon am 10. Januar 2027 endet am 31. Oktober, bei vorzeitiger Ausbuchung auch früher."
-  },
-  {
-   "date": "2026-10-19",
-   "type": "closing",
-   "raceId": "nagano-marathon-2027",
-   "text": "Entries for the Nagano Marathon on 18 April 2027 close on 1 November, or earlier once all 10,000 places are taken.",
-   "text_de": "Die Anmeldung zum Nagano-Marathon am 18. April 2027 endet am 1. November, oder früher, sobald alle 10.000 Plätze vergeben sind."
-  },
-  {
-   "date": "2026-10-19",
-   "type": "new",
-   "raceId": "rock-n-roll-manila-2026",
-   "text": "New: Rock 'n' Roll Manila (29 Nov) - AIMS-certified loop through old Manila from Luneta Park, entries from PHP 1,998.",
-   "text_de": "Neu: Rock 'n' Roll Manila (29. Nov) - AIMS-zertifizierte Runde durch das alte Manila ab dem Luneta Park, Startplätze ab 1.998 PHP."
-  },
-  {
-   "date": "2026-10-19",
-   "type": "new",
-   "raceId": "federal-bank-kochi-marathon-2027",
-   "text": "New: Federal Bank Kochi Marathon (14 Feb) - flat pre-dawn race on Kerala's coast, entries from ₹630.",
-   "text_de": "Neu: Federal Bank Kochi Marathon (14. Feb) - flaches Rennen vor Sonnenaufgang an Keralas Küste, Startplätze ab 630 ₹."
-  },
-  {
-   "date": "2026-10-19",
-   "type": "new",
-   "raceId": "kasumigaura-marathon-2027",
-   "text": "New: Kasumigaura Marathon (18 Apr) - lakeside spring marathon near Tokyo, entries from ¥6,000.",
-   "text_de": "Neu: Kasumigaura-Marathon (18. Apr) - Frühlingsmarathon am See nahe Tokio, Startplätze ab 6.000 ¥."
-  },
-  {
-   "date": "2026-10-19",
-   "type": "new",
-   "raceId": "tenzing-hillary-everest-marathon-2027",
-   "text": "New: Everest Marathon (29 May) - from Everest Base Camp down to Namche Bazaar, entries from US$999.",
-   "text_de": "Neu: Everest-Marathon (29. Mai) - vom Everest Base Camp hinunter nach Namche Bazaar, Startplätze ab 999 US$."
-  },
   {
    "date": "2026-10-20",
    "type": "new",
@@ -1855,6 +1785,48 @@
    "raceId": "shanghai-marathon-2027",
    "text": "New: Shanghai Marathon (5 Dec) - the free-to-enter lottery is due to open by the end of April 2027.",
    "text_de": "Neu: Shanghai Marathon (5. Dez.) - die kostenlose Startplatzverlosung soll spätestens Ende April 2027 öffnen."
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "raceId": "kozhikode-marathon-2027",
+   "text": "Early-bird entry for the VKC Kozhikode Marathon (10 Jan 2027) has gone up: the half marathon now costs ₹900, the 10K ₹775 and the 5K ₹720.",
+   "text_de": "Beim VKC Kozhikode Marathon (10. Januar 2027) sind die Frühbucherpreise gestiegen: Der Halbmarathon kostet jetzt ₹900, die 10 km ₹775 und die 5 km ₹720."
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "raceId": "agra-taj-half-marathon-2027",
+   "text": "The Agra Taj Half Marathon (14 Feb 2027) now lists the half marathon at ₹1,100 and the 10K at ₹1,000, up from ₹1,000 and ₹900.",
+   "text_de": "Der Agra Taj Half Marathon (14. Februar 2027) verlangt jetzt ₹1.100 für den Halbmarathon und ₹1.000 für die 10 km, statt bisher ₹1.000 und ₹900."
+  },
+  {
+   "date": "2026-12-19",
+   "type": "closing",
+   "raceId": "tata-steel-kapilash-half-marathon-2027",
+   "text": "Registration for the Tata Steel Kapilash Half Marathon (9 Jan 2027) closes on 5 Jan 2027, or earlier if all 5,000 places are taken.",
+   "text_de": "Die Anmeldung zum Tata Steel Kapilash Half Marathon (9. Januar 2027) endet am 5. Januar 2027 – oder früher, falls alle 5.000 Startplätze vergeben sind."
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "raceId": "bromo-marathon-2027",
+   "text": "Bromo Marathon (5 Sep 2027): World's Marathons now lists the half marathon at €49 and the 10K at €36, up from €48 and €35.",
+   "text_de": "Bromo Marathon (5. September 2027): World's Marathons führt den Halbmarathon jetzt mit 49 € und den 10-km-Lauf mit 36 €, zuvor 48 € bzw. 35 €."
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "raceId": "scenic-half-marathon-chanthaburi-2027",
+   "text": "Scenic Half Marathon Chanthaburi (6 Jun 2027): discounted early prices are still available, with World's Marathons listing the half at €28 until 19 January 2027 instead of ending on 18 December.",
+   "text_de": "Scenic Half Marathon Chanthaburi (6. Juni 2027): Die vergünstigten Frühbucherpreise gelten weiter – World's Marathons bietet den Halbmarathon bis 19. Januar 2027 für 28 € an, statt wie angekündigt nur bis 18. Dezember."
+  },
+  {
+   "date": "2026-12-19",
+   "type": "new",
+   "raceId": "run2cure-marathon-2027",
+   "text": "New: Run2Cure Marathon Mumbai (31 Jan 2027) - registration is open on District with entries from ₹240.",
+   "text_de": "Neu: Run2Cure Marathon Mumbai (31. Jan. 2027) - die Anmeldung auf District ist offen, Startplätze ab 240 ₹."
   }
  ]
 }
