@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:00:00+07:00",
+ "updated": "2026-12-21T07:30:00+07:00",
  "note": "Past winners per race. Keyed by race id prefix (without year). Places listed as published by organisers or press; fill up to top 10 per gender when official results are readable.",
  "results": {
   "hcmc-marathon": {
@@ -2963,134 +2963,76 @@
    }
   },
   "taipei-marathon": {
-   "edition": "2025",
-   "date": "2025-12-21",
-   "source": "https://world-track.org/2025/12/2025-taipei-marathon-results-kenyas-bethwel-kibet-and-ethiopias-gadise-mulu-take-titles/",
-   "fullResults": "https://www.watchathletics.com/article/13555/results-taipei-marathon-2025",
+   "edition": "2026",
+   "date": "2026-12-20",
+   "source": "https://udn.com/news/story/7005/9951336",
+   "fullResults": "https://mybestruns.com/TaipeiMarathon?b=reat",
+   "records": {
+    "women": {
+     "t": "2:22:43",
+     "n": "Tigist Gashaw Belay",
+     "c": "Bahrain",
+     "y": 2026
+    }
+   },
    "distances": {
     "42K": {
      "men": [
       {
        "p": 1,
-       "n": "Bethwel Kibet",
+       "n": "Collins Kipkurui Kipkorir",
        "c": "Kenya",
-       "t": "2:09:31"
+       "t": "2:12:46"
       },
       {
        "p": 2,
-       "n": "Jonathan Samanayo Korir",
+       "n": "Alex Korio",
        "c": "Kenya",
-       "t": "2:09:51"
+       "t": "2:13:25"
       },
       {
        "p": 3,
-       "n": "Wilfred Kirwa Kigen",
-       "c": "Kenya",
-       "t": "2:10:30"
+       "n": "Aredom Degefa",
+       "c": "Ethiopia",
+       "t": "2:13:38"
       },
       {
        "p": 4,
-       "n": "Tafese Delelegn",
-       "c": "Ethiopia",
-       "t": "2:11:04"
-      },
-      {
-       "p": 5,
-       "n": "Aredom Degefa",
-       "c": "Ethiopia",
-       "t": "2:11:14"
-      },
-      {
-       "p": 6,
-       "n": "Maru Teferi",
-       "c": "Israel",
-       "t": "2:11:48"
-      },
-      {
-       "p": 7,
-       "n": "David Barmasai Tumo",
+       "n": "Bethwel Kibet",
        "c": "Kenya",
-       "t": "2:13:43"
+       "t": "2:14:50"
       },
       {
        "p": 8,
-       "n": "Jeremia Njeri",
-       "c": "Kenya",
-       "t": "2:14:17"
-      },
-      {
-       "p": 9,
-       "n": "Samuel Kamiti",
-       "c": "Kenya",
-       "t": "2:14:30"
-      },
-      {
-       "p": 10,
-       "n": "Okubay Tsegay",
-       "c": "Eritrea",
-       "t": "2:17:00"
+       "n": "Chou Ting-yin",
+       "c": "Taiwan",
+       "t": "2:21:32"
       }
      ],
      "women": [
       {
        "p": 1,
-       "n": "Gadise Mulu",
-       "c": "Ethiopia",
-       "t": "2:24:17"
+       "n": "Tigist Gashaw Belay",
+       "c": "Bahrain",
+       "t": "2:22:43"
       },
       {
        "p": 2,
-       "n": "Tirfi Tsegaye",
-       "c": "Ethiopia",
-       "t": "2:24:49"
+       "n": "Winfridah Moraa Moseti",
+       "c": "Kenya",
+       "t": "2:26:45"
       },
       {
        "p": 3,
-       "n": "Volha Mazuronak",
-       "c": "Belarus",
-       "t": "2:29:39"
+       "n": "Fridah Ndinda",
+       "c": "Kenya",
+       "t": "2:28:23"
       },
       {
        "p": 4,
-       "n": "Sharon Kiptugen",
-       "c": "Kenya",
-       "t": "2:33:52"
-      },
-      {
-       "p": 5,
-       "n": "Visiline Jepkesho",
-       "c": "Kenya",
-       "t": "2:36:10"
-      },
-      {
-       "p": 6,
-       "n": "Truphena Chepchirchir",
-       "c": "Kenya",
-       "t": "2:39:22"
-      },
-      {
-       "p": 7,
-       "n": "Jemimah Wayua",
-       "c": "Kenya",
-       "t": "2:40:51"
-      },
-      {
-       "p": 8,
-       "n": "Tomomi Nakajima",
-       "c": "Japan",
-       "t": "2:41:00"
-      },
-      {
-       "p": 9,
-       "n": "Yoshimi Tanaka",
-       "c": "Japan",
-       "t": "2:46:26"
-      },
-      {
-       "p": 10,
-       "n": "Chih-Hsuan Chang",
-       "c": "Taiwan",
-       "t": "2:47:14"
+       "n": "Emebet Niguse",
+       "c": "Ethiopia",
+       "t": "2:29:12"
       }
      ]
     }
@@ -3231,134 +3173,62 @@
    }
   },
   "guangzhou-marathon": {
-   "edition": "2025",
-   "date": "2025-12-21",
-   "source": "https://worldathletics.org/competition/calendar-results/results/7220889",
-   "fullResults": "https://worldathletics.org/competition/calendar-results/results/7220889",
+   "edition": "2026",
+   "date": "2026-12-20",
+   "source": "https://www.21jingji.com/article/20261220/herald/40fffb269d1d02ca16a373ac62e63840.html",
+   "fullResults": "",
    "distances": {
     "42K": {
      "men": [
       {
        "p": 1,
-       "n": "Afewerk Mesfin",
+       "n": "Sufaro Woliyi",
        "c": "Ethiopia",
-       "t": "2:12:23"
+       "t": "2:10:01"
       },
       {
        "p": 2,
-       "n": "Felix Kirwa",
-       "c": "Kenya",
-       "t": "2:12:25"
+       "n": "Il Ryong Han",
+       "c": "North Korea",
+       "t": "2:10:02"
       },
       {
        "p": 3,
-       "n": "Xiciren Zha",
-       "c": "China",
-       "t": "2:14:06"
+       "n": "Bazezew Asmare",
+       "c": "Ethiopia",
+       "t": "2:10:11"
       },
       {
        "p": 4,
-       "n": "Kenneth Keter",
-       "c": "Kenya",
-       "t": "2:15:02"
-      },
-      {
-       "p": 5,
-       "n": "Chunlong Yang",
+       "n": "Ciren Zhaxi",
        "c": "China",
-       "t": "2:17:57"
-      },
-      {
-       "p": 6,
-       "n": "Cairen Suolang",
-       "c": "China",
-       "t": "2:18:34"
-      },
-      {
-       "p": 7,
-       "n": "Youfa Zhou",
-       "c": "China",
-       "t": "2:20:15"
-      },
-      {
-       "p": 8,
-       "n": "Guomin Deng",
-       "c": "China",
-       "t": "2:20:22"
-      },
-      {
-       "p": 9,
-       "n": "Bingxian Cai",
-       "c": "China",
-       "t": "2:22:11"
-      },
-      {
-       "p": 10,
-       "n": "Pumou Li",
-       "c": "China",
-       "t": "2:23:06"
+       "t": "2:12:45"
       }
      ],
      "women": [
       {
        "p": 1,
-       "n": "Joyce Chepkemoi Tele",
-       "c": "Kenya",
-       "t": "2:22:40"
+       "n": "Pak Sol Gyong",
+       "c": "North Korea",
+       "t": "2:25:22"
       },
       {
        "p": 2,
-       "n": "Betelihem Afenigus",
-       "c": "Ethiopia",
-       "t": "2:27:52"
+       "n": "Kim Hye Song",
+       "c": "North Korea",
+       "t": "2:26:30"
       },
       {
        "p": 3,
-       "n": "Chimdesa Kumsa",
-       "c": "Ethiopia",
-       "t": "2:31:37"
+       "n": "Jon Su Gyong",
+       "c": "North Korea",
+       "t": "2:28:14"
       },
       {
        "p": 4,
-       "n": "Veronica Maina",
-       "c": "Kenya",
-       "t": "2:32:55"
-      },
-      {
-       "p": 5,
-       "n": "Changqin Ding",
+       "n": "Qing Zhu",
        "c": "China",
-       "t": "2:35:40"
-      },
-      {
-       "p": 6,
-       "n": "Xiaofang Tang",
-       "c": "China",
-       "t": "2:40:26"
-      },
-      {
-       "p": 7,
-       "n": "Jinting Song",
-       "c": "China",
-       "t": "2:41:41"
-      },
-      {
-       "p": 8,
-       "n": "Yingcui Li",
-       "c": "China",
-       "t": "2:45:36"
-      },
-      {
-       "p": 9,
-       "n": "Xiaoli Yang",
-       "c": "China",
-       "t": "2:47:57"
-      },
-      {
-       "p": 10,
-       "n": "Ling Wu",
-       "c": "China",
-       "t": "2:51:03"
+       "t": "2:28:28"
       }
      ]
     }
@@ -4465,9 +4335,9 @@
    }
   },
   "bangsaen21": {
-   "edition": "2025",
-   "date": "2025-12-21",
-   "source": "https://mybestruns.com/running-news.php/14040",
+   "edition": "2026",
+   "date": "2026-12-20",
+   "source": "https://mybestruns.com/Bangsaen21?b=reat",
    "fullResults": "https://mybestruns.com/results/Bangsaen21",
    "records": {
     "men": {
@@ -4488,119 +4358,53 @@
      "men": [
       {
        "p": 1,
-       "n": "Samwel Nyamai Mailu",
+       "n": "Canton Kiplimo",
        "c": "Kenya",
-       "t": "1:02:59"
+       "t": "1:02:46"
       },
       {
        "p": 2,
-       "n": "Teresa Nyakola",
+       "n": "Aklilu Gebremariam Asfaw",
        "c": "Ethiopia",
-       "t": "1:03:22"
+       "t": "1:04:04"
       },
       {
        "p": 3,
-       "n": "Regasa Seyoum Beharu",
-       "c": "Ethiopia",
-       "t": "1:03:36"
+       "n": "Weldon Langat",
+       "c": "Kenya",
+       "t": "1:04:22"
       },
       {
        "p": 4,
-       "n": "Gelana Teshome",
-       "c": "Ethiopia",
-       "t": "1:04:20"
-      },
-      {
-       "p": 5,
-       "n": "Eyob Faniel",
-       "c": "Italy",
-       "t": "1:05:54"
-      },
-      {
-       "p": 6,
-       "n": "Abdi Kebede",
-       "c": "Ethiopia",
-       "t": "1:05:55"
-      },
-      {
-       "p": 7,
-       "n": "Nattawut Innum",
-       "c": "Thailand",
-       "t": "1:10:10"
-      },
-      {
-       "p": 8,
-       "n": "Arthit Soda",
-       "c": "Thailand",
-       "t": "1:10:50"
-      },
-      {
-       "p": 9,
-       "n": "Pongsakorn Suksawat",
-       "c": "Thailand",
-       "t": "1:11:32"
+       "n": "Hillary Koech",
+       "c": "Kenya",
+       "t": "1:07:00"
       }
      ],
      "women": [
       {
        "p": 1,
-       "n": "Dolphine Nyaboke Omare",
+       "n": "Loice Chemnung",
        "c": "Kenya",
-       "t": "1:10:14"
+       "t": "1:09:40"
       },
       {
        "p": 2,
-       "n": "Beriha Gebreslasie",
-       "c": "Ethiopia",
-       "t": "1:11:12"
+       "n": "Dolphine Omare",
+       "c": "Kenya",
+       "t": "1:09:54"
       },
       {
        "p": 3,
-       "n": "Mehret Gemeda",
-       "c": "Ethiopia",
-       "t": "1:12:30"
+       "n": "Faith Cherono",
+       "c": "Kenya",
+       "t": "1:11:58"
       },
       {
        "p": 4,
-       "n": "Lelise Bekele",
-       "c": "Ethiopia",
-       "t": "1:13:49"
-      },
-      {
-       "p": 5,
-       "n": "Kalkidan Debeb",
-       "c": "Ethiopia",
-       "t": "1:17:59"
-      },
-      {
-       "p": 6,
-       "n": "Pareeya Sonsem",
-       "c": "Thailand",
-       "t": "1:22:05"
-      },
-      {
-       "p": 7,
-       "n": "Ornanong Wongsorn",
-       "c": "Thailand",
-       "t": "1:22:14"
-      },
-      {
-       "p": 8,
-       "n": "Linda Chantachit",
-       "c": "Thailand",
-       "t": "1:24:13"
-      },
-      {
-       "p": 9,
-       "n": "Kawinthida Thadased",
-       "c": "Thailand",
-       "t": "1:25:35"
-      },
-      {
-       "p": 10,
-       "n": "Thanaporn Phatthanothai",
-       "c": "Thailand",
-       "t": "1:25:37"
+       "n": "Sheila Chepkirui",
+       "c": "Kenya",
+       "t": "1:13:36"
       }
      ]
     }
@@ -5322,8 +5126,8 @@
    }
   },
   "chiang-mai-marathon": {
-   "edition": "2025",
-   "date": "2025-12-21",
+   "edition": "2026",
+   "date": "2026-12-20",
    "source": "https://mybestruns.com/ChiangMaiMarathon?b=reat",
    "fullResults": "",
    "distances": {
@@ -5331,53 +5135,53 @@
      "men": [
       {
        "p": 1,
-       "n": "Wojciech Kopec",
-       "c": "Poland",
-       "t": "2:29:21"
+       "n": "Shohei Moriyama",
+       "c": "Japan",
+       "t": "2:31:18"
       },
       {
        "p": 2,
-       "n": "Seigo Yoshimi",
-       "c": "Japan",
-       "t": "2:41:40"
+       "n": "Bryan Grindrod",
+       "c": "United States",
+       "t": "2:37:38"
       },
       {
        "p": 3,
-       "n": "Anurag Konkar",
-       "c": "India",
-       "t": "2:47:57"
+       "n": "ภัทรพล น้อยหมอ",
+       "c": "Thailand",
+       "t": "2:43:07"
       },
       {
        "p": 4,
-       "n": "ปฏิภาณ ยอดขุนทด",
-       "c": "Thailand",
-       "t": "2:48:02"
+       "n": "Nicholas Dillon",
+       "c": "United Kingdom",
+       "t": "2:43:33"
       }
      ],
      "women": [
       {
        "p": 1,
-       "n": "มนเทียน Fravi",
-       "c": "Thailand",
-       "t": "3:03:04"
+       "n": "Noriko Kanakubo",
+       "c": "Japan",
+       "t": "3:03:40"
       },
       {
        "p": 2,
-       "n": "กัลย์สุดา กิตติเดชา",
+       "n": "อริสา บัวอินทร์",
        "c": "Thailand",
-       "t": "3:12:58"
+       "t": "3:12:25"
       },
       {
        "p": 3,
        "n": "สุจิตรา สิงห์ทอง",
        "c": "Thailand",
-       "t": "3:16:11"
+       "t": "3:15:26"
       },
       {
        "p": 4,
-       "n": "ช่อทิพย์ กันอ่วม",
-       "c": "Thailand",
-       "t": "3:16:50"
+       "n": "Emily Rose",
+       "c": "United Kingdom",
+       "t": "3:17:32"
       }
      ]
     }

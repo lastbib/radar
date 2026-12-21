@@ -1,48 +1,6 @@
 {
- "updated": "2026-12-20T07:45:00+07:00",
+ "updated": "2026-12-21T07:30:00+07:00",
  "items": [
-  {
-   "date": "2026-10-21",
-   "type": "opened",
-   "raceId": "ras-al-khaimah-half-2027",
-   "text": "Ras Al Khaimah Half Marathon (30 Jan 2027) registration is now open online, with the half marathon at US$80, the 10K at US$50 and the 5K at US$30.",
-   "text_de": "Die Anmeldung zum Ras Al Khaimah Half Marathon (30. Jan. 2027) ist jetzt online geöffnet: Halbmarathon 80 US$, 10K 50 US$ und 5K 30 US$."
-  },
-  {
-   "date": "2026-10-21",
-   "type": "closing",
-   "raceId": "vnexpress-marathon-hai-phong-2026",
-   "text": "VnExpress Marathon Hai Phong (27 Dec): early-bird prices, from ₫550,000 (5K) to ₫1,050,000 (marathon), end on 28 Oct.",
-   "text_de": "VnExpress Marathon Hai Phong (27. Dez.): Die Frühbucherpreise von ₫550.000 (5 km) bis ₫1.050.000 (Marathon) enden am 28. Okt."
-  },
-  {
-   "date": "2026-10-21",
-   "type": "new",
-   "raceId": "kinmen-marathon-2027",
-   "text": "New: Kinmen Marathon (17 Jan) - 20th edition loops the former frontline island past lakes and war tunnels, entries close 30 Oct or when full.",
-   "text_de": "Neu: Kinmen Marathon (17. Jan.) - die 20. Ausgabe umrundet die frühere Frontinsel vorbei an Seen und Kriegstunneln, Anmeldung bis 30. Okt. oder bis ausgebucht."
-  },
-  {
-   "date": "2026-10-21",
-   "type": "new",
-   "raceId": "kozhikode-marathon-2027",
-   "text": "New: India VKC Kozhikode Marathon (10 Jan) - beach-start half marathon on Kerala's Malabar coast, entries open now.",
-   "text_de": "Neu: India VKC Kozhikode Marathon (10. Jan.) - Halbmarathon mit Start am Strand an Keralas Malabarküste, Anmeldung jetzt offen."
-  },
-  {
-   "date": "2026-10-21",
-   "type": "new",
-   "raceId": "scenic-half-marathon-pranburi-2027",
-   "text": "New: Scenic Half Marathon Pranburi (14 Feb) - World Athletics Label half on the coast south of Hua Hin, entries opening soon.",
-   "text_de": "Neu: Scenic Half Marathon Pranburi (14. Feb.) - Halbmarathon mit World-Athletics-Label an der Küste südlich von Hua Hin, Anmeldung öffnet bald."
-  },
-  {
-   "date": "2026-10-21",
-   "type": "new",
-   "raceId": "vientiane-international-half-marathon-2027",
-   "text": "New: Vientiane International Half Marathon (7 Mar) - pre-dawn AIMS half through the Lao capital, entries opening soon.",
-   "text_de": "Neu: Vientiane International Half Marathon (7. März) - AIMS-Halbmarathon vor Sonnenaufgang durch die laotische Hauptstadt, Anmeldung öffnet bald."
-  },
   {
    "date": "2026-10-23",
    "type": "closing",
@@ -1876,6 +1834,83 @@
    "raceId": "cybercity-half-marathon-2027",
    "text": "New: Cybercity Half Marathon (4 Apr) - 4am start in Cyberjaya south of Kuala Lumpur, entries open on JomRun.",
    "text_de": "Neu: Cybercity Half Marathon (4. Apr.) - Start um 4 Uhr in Cyberjaya südlich von Kuala Lumpur, Anmeldung bei JomRun offen."
+  },
+  {
+   "date": "2026-12-21",
+   "type": "closing",
+   "raceId": "khoi-song-binh-minh-half-marathon-2027",
+   "text": "Registration for the ANKER Half Marathon Khơi Sóng Bình Minh in Vũng Tàu (3 Jan 2027) closes on 30 Dec 2026; late-registration entries cost ₫1,199,000 for the 21K, ₫899,000 for the 10K and ₫749,000 for the 5K.",
+   "text_de": "Die Anmeldung zum ANKER Half Marathon Khơi Sóng Bình Minh in Vũng Tàu (3. Jan. 2027) endet am 30. Dez. 2026; Nachmeldungen kosten ₫1.199.000 für 21 km, ₫899.000 für 10 km und ₫749.000 für 5 km."
+  },
+  {
+   "date": "2026-12-21",
+   "type": "price",
+   "raceId": "federal-bank-kochi-marathon-2027",
+   "text": "Federal Bank Kochi Marathon (14 Feb 2027): the discounted District entry price has ended, and entries now start at ₹700 instead of ₹630.",
+   "text_de": "Federal Bank Kochi Marathon (14. Feb. 2027): Der vergünstigte Startpreis auf District ist vorbei, Startplätze kosten jetzt ab ₹700 statt ₹630."
+  },
+  {
+   "date": "2026-12-21",
+   "type": "new",
+   "raceId": "green-noida-half-marathon-2027",
+   "text": "New: Green Noida Half Marathon 2.0 (31 Jan 2027) - chip-timed 21K, 10K and 5K at Urbtech NPX in Noida, entries from ₹560 on District.",
+   "text_de": "Neu: Green Noida Half Marathon 2.0 (31. Jan. 2027) – 21 km, 10 km und 5 km mit Zeitmessung am Urbtech NPX in Noida, Startplätze ab ₹560 bei District."
+  },
+  {
+   "date": "2026-12-21",
+   "type": "new",
+   "raceId": "bhagat-singh-haryana-marathon-2027",
+   "text": "New: Shaheed-e-Azam Bhagat Singh Haryana Marathon (21 Mar 2027) - half marathon, 10K and 5K from Tau Devi Lal Stadium in Panchkula, 21K from ₹1,519.",
+   "text_de": "Neu: Shaheed-e-Azam Bhagat Singh Haryana Marathon (21. März 2027) – Halbmarathon, 10 km und 5 km ab dem Tau-Devi-Lal-Stadion in Panchkula, 21 km ab ₹1.519."
+  },
+  {
+   "date": "2026-12-21",
+   "type": "new",
+   "raceId": "india-republic-half-marathon-2027",
+   "text": "New: India Republic Half Marathon (17 Jan 2027) - chip-timed half marathon from Jawaharlal Nehru Stadium, New Delhi, entries from ₹699.",
+   "text_de": "Neu: India Republic Half Marathon (17. Jan. 2027) – Halbmarathon mit Zeitmessung ab dem Jawaharlal-Nehru-Stadion in Neu-Delhi, Startplätze ab ₹699."
+  },
+  {
+   "date": "2026-12-21",
+   "type": "new",
+   "raceId": "climate-awareness-run-kochi-2027",
+   "text": "New: Climate Awareness Run Kochi (17 Jan 2027) - chip-timed 10K (₹949) and 5K (₹849) from Kalamassery.",
+   "text_de": "Neu: Climate Awareness Run Kochi (17. Jan. 2027) – 10 km (₹949) und 5 km (₹849) mit Zeitmessung ab Kalamassery."
+  },
+  {
+   "date": "2026-12-21",
+   "type": "new",
+   "raceId": "feed-india-run-bengaluru-2027",
+   "text": "New: The Feed India Run (21 Mar 2027) - timed 10K and 5K charity run from the NICE Road toll plaza in Bengaluru, 10K from ₹1,169.",
+   "text_de": "Neu: The Feed India Run (21. März 2027) – Benefizlauf über 10 km und 5 km mit Zeitmessung ab der NICE-Road-Mautstelle in Bengaluru, 10 km ab ₹1.169."
+  },
+  {
+   "date": "2026-12-21",
+   "type": "new",
+   "raceId": "taipei-marathon-2026",
+   "text": "Taipei Marathon 2026 winners: Collins Kipkurui Kipkorir (Kenya) 2:12:46 and Tigist Gashaw Belay (Bahrain) 2:22:43, a new course record.",
+   "text_de": "Taipei-Marathon 2026: Es siegten Collins Kipkurui Kipkorir (Kenia) in 2:12:46 und Tigist Gashaw Belay (Bahrain) in 2:22:43, neuer Streckenrekord."
+  },
+  {
+   "date": "2026-12-21",
+   "type": "new",
+   "raceId": "guangzhou-marathon-2026",
+   "text": "Guangzhou Marathon 2026 winners: Sufaro Woliyi (Ethiopia) 2:10:01 and Pak Sol Gyong (North Korea) 2:25:22, leading a North Korean women's podium sweep.",
+   "text_de": "Guangzhou-Marathon 2026: Es siegten Sufaro Woliyi (Äthiopien) in 2:10:01 und Pak Sol Gyong (Nordkorea) in 2:25:22, die einen nordkoreanischen Dreifachsieg bei den Frauen anführte."
+  },
+  {
+   "date": "2026-12-21",
+   "type": "new",
+   "raceId": "chiang-mai-marathon-2026",
+   "text": "Chiang Mai Marathon 2026 winners: Shohei Moriyama (Japan) 2:31:18 and Noriko Kanakubo (Japan) 3:03:40.",
+   "text_de": "Chiang-Mai-Marathon 2026: Es siegten Shohei Moriyama (Japan) in 2:31:18 und Noriko Kanakubo (Japan) in 3:03:40."
+  },
+  {
+   "date": "2026-12-21",
+   "type": "new",
+   "raceId": "bangsaen21-2026",
+   "text": "Bangsaen21 2026 winners: Canton Kiplimo (Kenya) 1:02:46 and Loice Chemnung (Kenya) 1:09:40.",
+   "text_de": "Bangsaen21 2026: Es siegten Canton Kiplimo (Kenia) in 1:02:46 und Loice Chemnung (Kenia) in 1:09:40."
   }
  ]
 }
